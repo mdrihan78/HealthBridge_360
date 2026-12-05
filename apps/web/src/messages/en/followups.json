@@ -1,0 +1,45 @@
+{
+  "title": "Post-Visit Follow-ups",
+  "description": "Report your recovery progress back to your doctor to close the care loop.",
+  "activeSectionTitle": "Pending Health Check-ins",
+  "historySectionTitle": "Follow-up History",
+  "emptyActiveTitle": "No Pending Follow-ups",
+  "emptyActiveDescription": "You're all set! After you consult a doctor, follow-up check-ins will appear here 3 days after your visit.",
+  "emptyHistoryTitle": "No Past Follow-ups",
+  "emptyHistoryDescription": "Previous recovery reports and doctor feedback will be archived here.",
+  "checkInHeading": "How are you feeling now?",
+  "checkInSubheading": "Your doctor requested this check-in to monitor your recovery following your recent consultation.",
+  "visitDate": "Consultation date",
+  "dueDate": "Due date",
+  "doctor": "Doctor",
+  "options": {
+    "improved": "Better / Improved",
+    "improvedHint": "Symptoms have reduced and I feel recovery progressing.",
+    "same": "Same / Unchanged",
+    "sameHint": "Condition remains about the same as when I saw the doctor.",
+    "worse": "Worse / Declining",
+    "worseHint": "Symptoms have intensified or new uncomfortable symptoms appeared."
+  },
+  "noteLabel": "Additional comments or observations (optional)",
+  "notePlaceholder": "Describe any changes in your symptoms, medication tolerance, or daily activities...",
+  "submitButton": "Submit Recovery Report",
+  "submitting": "Submitting...",
+  "safetyAlert": {
+    "title": "Clinical Safety Advisory",
+    "message": "See your doctor soon; go to the nearest emergency department immediately if you have difficulty breathing, chest pain, persistent high fever, or confusion.",
+    "symptomCheckCta": "Start a new symptom check"
+  },
+  "status": {
+    "pending": "Pending Check-in",
+    "answered": "Answered",
+    "skipped": "Skipped"
+  },
+  "outcome": {
+    "improved": "Better",
+    "same": "Same",
+    "worse": "Worse"
+  },
+  "answeredOn": "Reported on",
+  "patientNote": "Your note",
+  "success": "Thank you! Your recovery status has been recorded and your doctor has been notified."
+}

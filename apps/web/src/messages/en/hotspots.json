@@ -1,0 +1,93 @@
+{
+  "pageTitle": "Disease Outbreak Hotspots",
+  "pageSubtitle": "Live district and upazila outbreak updates across Bangladesh.",
+  "filterDisease": "Disease",
+  "filterWeeks": "Time Range: {weeks} weeks",
+  "viewMap": "Map View",
+  "viewList": "Ranked List",
+  "searchPlaceholder": "Search district by name...",
+  "rankHeader": "#",
+  "districtHeader": "District",
+  "casesHeader": "Confirmed Cases",
+  "levelHeader": "Surveillance Level",
+  "trendHeader": "Trend",
+  "notEnoughData": "Not enough data (<3 cases)",
+  "legendTitle": "Confirmed Cases in Period",
+  "legend": {
+    "none": "Not enough data",
+    "low": "Low (3-9)",
+    "moderate": "Moderate (10-24)",
+    "elevated": "Elevated (25-49)",
+    "high": "High Alert (50+)"
+  },
+  "footnote": "Counts come only from doctor-confirmed cases, grouped by area and week.",
+  "sheet": {
+    "title": "{district} Surveillance Report",
+    "totalConfirmed": "Total Confirmed Cases",
+    "latestWeek": "Latest Week",
+    "weeklyTrend": "Confirmed Cases Trend",
+    "preventionTips": "Local Prevention Guidelines",
+    "close": "Close",
+    "cases": "Cases",
+    "week": "Week of {date}"
+  },
+  "tips": {
+    "dengue": "Eliminate stagnant water in pots, trays, and tires every 3 days. Sleep under mosquito nets day and night. Seek prompt medical care for high fevers.",
+    "diarrhoea": "Boil drinking water for at least 20 minutes. Maintain rigorous hand hygiene with soap before eating. Take Oral Rehydration Salts (ORS) at onset.",
+    "typhoid": "Consume only hot, thoroughly cooked meals. Avoid unsealed drinks or raw street foods. Consult a doctor for continuous fevers.",
+    "chikungunya": "Wear protective clothing and use insect repellent. Clear domestic drainage channels to eliminate breeding grounds.",
+    "malaria": "Sleep inside insecticide-treated bed nets. Clear perimeter bush areas and seek diagnosis for cyclical fever chills.",
+    "generic": "Practice diligent hygiene, ensure safe drinking water, and consult registered medical doctors promptly upon severe symptoms."
+  },
+  "admin": {
+    "title": "Outbreak Signals & Alert Broadcasting",
+    "subtitle": "Review statistical anomaly signals and authorize community alerts across districts.",
+    "runScanBtn": "Run Scan Now",
+    "scanning": "Scanning data...",
+    "tabs": {
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "sent": "Dispatched",
+      "rejected": "Rejected"
+    },
+    "signalCard": {
+      "weekLabel": "Week of {date}",
+      "casesCount": "{count} Cases",
+      "vsBaseline": "vs baseline {mean} (±{std})",
+      "howComputed": "How this was computed",
+      "howComputedExplanation": "A signal is generated when case count ≥ 5 and exceeds the 4-week moving baseline by more than 2 standard deviations (count > mean + 2·std with a std floor of 1.0). Partial weeks are rate-projected.",
+      "level": "Area Level: {level}",
+      "approveBtn": "Approve & Edit Message",
+      "rejectBtn": "Reject",
+      "sendBtn": "Send Now",
+      "sentAt": "Dispatched on {date}",
+      "recipients": "{count} subscribers notified"
+    },
+    "approveModal": {
+      "title": "Approve & Compose Community Advisory",
+      "subtitle": "Pre-filled with vetted public health advice. No individual case details or personal data are included.",
+      "tabEdit": "Compose Advisory",
+      "tabPreview": "Live Broadcast Preview",
+      "titleEnLabel": "Title (English)",
+      "titleBnLabel": "Title (Bangla)",
+      "bodyEnLabel": "Prevention Body (English)",
+      "bodyBnLabel": "Prevention Body (Bangla)",
+      "previewInApp": "In-App Notification Preview",
+      "previewEmail": "Email Advisory Preview",
+      "cancel": "Cancel",
+      "saveAndApprove": "Approve Alert",
+      "approving": "Approving..."
+    },
+    "rejectModal": {
+      "title": "Reject Outbreak Signal",
+      "prompt": "Provide the administrative reason for rejecting this anomaly signal:",
+      "reasonPlaceholder": "E.g. Verified data re-entry error, routine screening campaign, etc.",
+      "cancel": "Cancel",
+      "confirmReject": "Confirm Rejection",
+      "rejecting": "Rejecting..."
+    },
+    "emptyState": "No outbreak signals found in this category.",
+    "scanSuccess": "Outbreak scan completed successfully.",
+    "alertSentSuccess": "Community alert successfully dispatched."
+  }
+}

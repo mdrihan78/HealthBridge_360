@@ -1,0 +1,186 @@
+{
+  "overview": {
+    "title": "Administrative Overview",
+    "description": "High-level platform telemetry, case triage volume, doctor verification queues, and outbreak signals.",
+    "stats": {
+      "patients": "Registered Patients",
+      "approvedDoctors": "Approved Doctors",
+      "pendingDoctors": "Pending Approvals",
+      "rejectedDoctors": "Rejected Applications",
+      "casesThisWeek": "Cases This Week",
+      "redCasesThisWeek": "Emergency Red Cases",
+      "documentsProcessed": "Medical Documents"
+    },
+    "chart": {
+      "title": "8-Week Case Volume & Triage Trends",
+      "subtitle": "Weekly distribution of consultations across emergency levels",
+      "total": "Total Cases",
+      "red": "Emergency Red",
+      "yellow": "Urgent Yellow",
+      "green": "Routine Green"
+    },
+    "pending": {
+      "title": "Action Items Awaiting Review",
+      "subtitle": "Doctor verifications and active outbreak signals",
+      "empty": "No pending items requiring administrative review.",
+      "doctorApproval": "Doctor Credential Verification",
+      "outbreakSignal": "Outbreak Surveillance Signal",
+      "review": "Review",
+      "viewAll": "View All"
+    },
+    "quickLinks": {
+      "title": "Administrative Hub",
+      "doctors": "Doctor Approvals",
+      "doctorsDesc": "Verify BMDC licenses & NID cards",
+      "users": "User Directory",
+      "usersDesc": "Directory of patients & clinicians",
+      "audit": "Security & Audit Trail",
+      "auditDesc": "Inspect compliance & data events",
+      "rules": "Red-Flag Emergency Rules",
+      "rulesDesc": "Examine clinical decision logic",
+      "outbreaks": "Outbreak Signals",
+      "outbreaksDesc": "Surveillance alerts & epidemiology",
+      "questionTree": "Question Tree",
+      "questionTreeDesc": "Triage branching editor"
+    }
+  },
+  "doctors": {
+    "title": "Doctor Verification Approvals",
+    "description": "Review BMDC registration credentials and verify government-issued NID identification.",
+    "tabs": {
+      "all": "All Doctors",
+      "pending": "Pending Verification",
+      "approved": "Approved Practitioners",
+      "rejected": "Rejected Applications"
+    },
+    "search": "Search by name, BMDC number, specialty, or hospital...",
+    "table": {
+      "doctor": "Practitioner",
+      "bmdc": "BMDC Number",
+      "specialtyHospital": "Specialty & Institution",
+      "status": "Status",
+      "submitted": "Submitted",
+      "actions": "Actions"
+    },
+    "drawer": {
+      "title": "Practitioner Credential Review",
+      "subtitle": "Examine official credentials, verify BMDC database entry, and review identity document.",
+      "personal": "Personal & Professional Record",
+      "email": "Email Address",
+      "gender": "Gender",
+      "specialty": "Specialty",
+      "hospital": "Affiliated Hospital",
+      "chamber": "Chamber / Clinic Address",
+      "area": "Operating Region",
+      "bio": "Clinical Bio & Qualifications",
+      "nidTitle": "National Identification (NID)",
+      "nidBlurNotice": "Confidential Medical ID",
+      "nidClickToView": "Click to unblur and inspect NID document",
+      "bmdcCheck": "BMDC number verified on bmdc.org.bd",
+      "nidCheck": "NID name and photo match practitioner record",
+      "bmdcSearchLink": "Verify on Official BMDC Registry"
+    },
+    "actions": {
+      "review": "Review",
+      "approve": "Approve Doctor",
+      "reject": "Reject Application",
+      "revoke": "Revoke Accreditation",
+      "rejectReasonPlaceholder": "State the specific reason for rejection (e.g. invalid BMDC number, mismatching photo)...",
+      "rejectPromptTitle": "Reject Doctor Application",
+      "rejectPromptDesc": "Provide a clear clinical reason. The doctor will receive an in-app notice to re-apply with corrected credentials.",
+      "revokePromptTitle": "Revoke Doctor Credentials",
+      "revokePromptDesc": "Are you sure you want to revoke accreditation for this physician? They will immediately lose access to consultation queues.",
+      "approvePromptTitle": "Approve Doctor Registration",
+      "approvePromptDesc": "Confirm that BMDC registration and NID credentials have been verified. The doctor will immediately receive consultation access."
+    },
+    "toast": {
+      "approved": "Doctor credentials approved successfully",
+      "rejected": "Doctor application has been rejected",
+      "revoked": "Doctor accreditation has been revoked",
+      "error": "Failed to update practitioner status"
+    }
+  },
+  "users": {
+    "title": "User Directory",
+    "description": "Directory of registered patients, verified doctors, and system administrators.",
+    "search": "Search users by name, email, or user ID...",
+    "tabs": {
+      "all": "All Accounts",
+      "patient": "Patients",
+      "doctor": "Doctors",
+      "admin": "Administrators"
+    },
+    "table": {
+      "user": "User",
+      "email": "Email",
+      "role": "Role",
+      "joined": "Joined Platform",
+      "status": "Status"
+    },
+    "adminNotice": "System administrator roles are assigned via database security policies by the platform owner."
+  },
+  "audit": {
+    "title": "Security & Audit Logs",
+    "description": "Immutable audit trail of administrator decisions, verification changes, and system alerts.",
+    "search": "Search by action, entity, or actor...",
+    "filters": {
+      "allActions": "All Actions",
+      "allEntities": "All Entities"
+    },
+    "table": {
+      "timestamp": "Timestamp",
+      "actor": "Actor",
+      "action": "Action",
+      "entity": "Entity",
+      "entityId": "Entity ID",
+      "diff": "Changes",
+      "inspect": "Inspect Diff"
+    },
+    "diffModal": {
+      "title": "Audit Event Log Diff",
+      "subtitle": "Granular before & after delta of the state mutation",
+      "before": "Before State",
+      "after": "After State",
+      "raw": "Raw JSON Payload"
+    }
+  },
+  "rules": {
+    "title": "Red-Flag Emergency Rules",
+    "description": "Clinical safety rules evaluated during patient check-in to detect life-threatening presentations.",
+    "notice": "Rules are edited by clinicians in data/rules/red_flag_rules.json and reviewed before release.",
+    "filters": {
+      "all": "All Rules",
+      "red": "Red (Emergency)",
+      "yellow": "Yellow (Urgent)"
+    },
+    "search": "Search rules by symptom, condition, or keyword...",
+    "card": {
+      "ruleId": "Rule ID",
+      "conditions": "Trigger Conditions",
+      "whenAll": "When ALL of the following are met:",
+      "whenAny": "When ANY of the following is met:",
+      "whenAtLeast": "When AT LEAST {n} of the following are met:",
+      "severity": "Severity ≥ {n}/10",
+      "durationLte": "Duration ≤ {n} hours",
+      "durationGte": "Duration ≥ {n} hours",
+      "message": "Patient Safety Escalation",
+      "reason": "Clinical Rationale (Physician Context)",
+      "clinicianReviewed": "Clinician Reviewed"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "empty": "No records found",
+    "error": "An error occurred while loading data",
+    "retry": "Try again",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save Changes",
+    "page": "Page",
+    "of": "of",
+    "total": "total",
+    "prev": "Previous",
+    "next": "Next"
+  }
+}

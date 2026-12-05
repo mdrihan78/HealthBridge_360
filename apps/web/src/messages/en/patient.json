@@ -1,0 +1,199 @@
+{
+  "onboarding": {
+    "badge": "Patient Setup",
+    "title": "Welcome to HealthBridge 360",
+    "subtitle": "Set up your verified, lifelong personal health record in a few simple steps.",
+    "step": "Step {current} of {total}",
+    "stepConsent": "Consent",
+    "stepProfile": "Basic Profile",
+    "stepArea": "Home Area",
+    "stepHealth": "Medical Baseline",
+    "stepEmergency": "Emergency Contact",
+    "consent": {
+      "title": "Your Privacy & Medical Consent",
+      "subtitle": "Please read this plain-language agreement before continuing.",
+      "p1": "HealthBridge 360 is a patient-centric, doctor-validated digital health ecosystem. Your data is encrypted and strictly owned by you.",
+      "point1": "Decision support only: Symptom checks and AI summaries assist doctors and do not constitute a standalone medical diagnosis.",
+      "point2": "Patient-controlled access: No physician can view your health records, lab reports, or stories without your explicit consent.",
+      "point3": "Lifelong health history: Your diagnoses, medications, and allergies are stored securely so you never lose vital medical records.",
+      "point4": "Revocable anytime: You can revoke a doctor's access or download your full health dossier at any moment.",
+      "checkbox": "I have read and agree to the Terms of Care and consent to storing my personal health data (v1).",
+      "error": "You must check the consent box to proceed."
+    },
+    "profile": {
+      "title": "Basic Demographic Details",
+      "subtitle": "Accurate age and biological information help doctors tailor prescriptions safely.",
+      "birthDate": "Date of Birth",
+      "sex": "Biological Sex",
+      "sexMale": "Male",
+      "sexFemale": "Female",
+      "sexOther": "Other",
+      "bloodGroup": "Blood Group",
+      "bloodGroupPlaceholder": "Select blood group",
+      "height": "Height (cm) - Optional",
+      "weight": "Weight (kg) - Optional"
+    },
+    "area": {
+      "title": "Home Location",
+      "subtitle": "Helps allocate nearby verified physicians and alert you of regional health advisories."
+    },
+    "health": {
+      "title": "Allergies & Chronic Conditions",
+      "subtitle": "Select any conditions or allergies you currently manage, or type custom entries.",
+      "allergiesLabel": "Known Allergies",
+      "allergiesHelp": "Tap common suggestions or add custom tags",
+      "chronicLabel": "Chronic Health Conditions",
+      "chronicHelp": "Diabetes, hypertension, asthma, thyroid disorders, etc.",
+      "addCustom": "Add custom",
+      "placeholder": "Type and press enter..."
+    },
+    "emergency": {
+      "title": "Emergency Contact",
+      "subtitle": "A trusted family member or friend to contact during acute emergencies.",
+      "name": "Contact Full Name",
+      "relationship": "Relationship",
+      "relationshipPlaceholder": "e.g. Spouse, Parent, Sibling, Friend",
+      "phone": "Mobile Phone Number",
+      "phonePlaceholder": "e.g. 017XXXXXXXX"
+    },
+    "actions": {
+      "continue": "Save & Continue",
+      "back": "Back",
+      "finish": "Complete Setup",
+      "saving": "Saving Profile...",
+      "successTitle": "Onboarding Complete!",
+      "successDesc": "Your health profile is active. Routing to your personal dashboard..."
+    }
+  },
+  "dashboard": {
+    "greetingMorning": "Good morning,",
+    "greetingAfternoon": "Good afternoon,",
+    "greetingEvening": "Good evening,",
+    "greetingGeneral": "Welcome back,",
+    "tagline": "Your doctor-validated lifelong health companion",
+    "checkCta": {
+      "badge": "Intelligent Symptom Checker",
+      "title": "Feeling unwell or experiencing new symptoms?",
+      "description": "Start an interactive, adaptive clinical check to receive structured guidance and prepare a briefing for your doctor.",
+      "button": "Check My Symptoms Now"
+    },
+    "myDoctor": {
+      "title": "My Attending Doctor",
+      "noDoctor": "No primary physician allocated yet.",
+      "noDoctorDesc": "Choose a verified physician to review your symptoms and monitor your lifelong health record.",
+      "chooseBtn": "Browse Verified Doctors",
+      "viewBtn": "Manage Doctor Access"
+    },
+    "latestVisit": {
+      "title": "Recent Doctor Consultation",
+      "noVisits": "No previous consultations on record.",
+      "viewDetails": "View Visit Summary & Prescriptions"
+    },
+    "alerts": {
+      "followupsTitle": "Pending Follow-up",
+      "followupsDesc": "You have a health check due",
+      "viewFollowups": "Answer Follow-up",
+      "unreadAlertsTitle": "Active Health Alerts",
+      "unreadAlertsDesc": "Regional advisory updates in your area",
+      "viewAlerts": "View Notifications"
+    },
+    "quickAdd": "Add to My Record"
+  },
+  "record": {
+    "title": "Lifelong Health Record",
+    "subtitle": "Comprehensive medical record, diagnostic timeline, uploaded documents, and clinical history.",
+    "tabs": {
+      "overview": "Overview",
+      "timeline": "Timeline",
+      "documents": "Documents",
+      "history": "History & Entries"
+    },
+    "overview": {
+      "personalSummary": "Personal Health Summary",
+      "bloodGroup": "Blood Group",
+      "age": "Age",
+      "allergies": "Active Allergies",
+      "chronicConditions": "Chronic Conditions",
+      "currentMedicines": "Current Maintenance Medications",
+      "recentTests": "Recent Lab Markers",
+      "noAllergies": "No known allergies documented.",
+      "noConditions": "No chronic conditions recorded.",
+      "noMedicines": "No active maintenance medications logged.",
+      "noTests": "No recent lab tests found."
+    }
+  },
+  "history": {
+    "title": "Health History & Clinical Entries",
+    "subtitle": "Track chronic conditions, past surgeries, vaccinations, and lab values.",
+    "addBtn": "Add Health Entry",
+    "editBtn": "Edit",
+    "deleteBtn": "Delete",
+    "undo": "Undo",
+    "filterAll": "All Entries",
+    "byDoctorBadge": "Added by Doctor",
+    "readOnlyDoctor": "Entries recorded by a verified doctor are read-only for medical safety.",
+    "noEntries": "No entries recorded in this category.",
+    "deletedToast": "Entry deleted.",
+    "types": {
+      "condition": "Conditions",
+      "allergy": "Allergies",
+      "surgery": "Surgeries",
+      "medication": "Medications",
+      "vaccination": "Vaccinations",
+      "family_history": "Family History",
+      "lab_value": "Lab Values & Vitals",
+      "note": "Notes"
+    }
+  },
+  "documents": {
+    "title": "Medical Documents & Reports",
+    "subtitle": "Securely store prescriptions, laboratory diagnostics, and hospital discharge certificates.",
+    "uploadBtn": "Upload New Document",
+    "filterAll": "All Documents",
+    "gridView": "Grid View",
+    "listView": "List View",
+    "searchPlaceholder": "Search documents by title...",
+    "aiReading": "AI is reading...",
+    "aiReady": "AI Summary Ready",
+    "aiFailed": "AI Processing Failed",
+    "aiDisclaimer": "AI summaries may contain mistakes. Your doctor is always the final validator.",
+    "noDocs": "No documents uploaded yet. Add your first prescription or test report."
+  },
+  "doctors": {
+    "title": "Verified Doctors & Care Team",
+    "subtitle": "Add multiple specialists to your Care Team, sort by verified patient ratings, and book office visits at least 1 hour before arriving.",
+    "searchPlaceholder": "Search doctor by name, hospital, or specialty...",
+    "allSpecialties": "All Specialties",
+    "allAreas": "All Locations",
+    "femaleOnly": "Female Doctors Only",
+    "currentDoctor": "Your Care Team Physicians",
+    "chooseDoctor": "Add to Care Team",
+    "revokeAccess": "Revoke Access",
+    "sortLabel": "Sort by",
+    "sortHighestRated": "Highest Rated",
+    "sortMostReviewed": "Most Reviewed",
+    "sortMostExperienced": "Most Experienced",
+    "sortNameAsc": "Name (A-Z)",
+    "minRatingAll": "All Ratings",
+    "bookVisit": "Book Office Visit (1h+)",
+    "rateDoctor": "Rate Doctor",
+    "noDoctors": "No doctors found matching your search criteria."
+  },
+  "accessLog": {
+    "title": "Access & Privacy Audit Log",
+    "subtitle": "Cryptographically auditable record of every physician and system access to your medical dossier.",
+    "filterDate": "Filter by Date",
+    "allDates": "All History",
+    "noLogs": "No access events recorded."
+  },
+  "visits": {
+    "title": "Consultation Details",
+    "subtitle": "Doctor-confirmed diagnosis, clinical notes, prescriptions, and follow-up guidance.",
+    "confirmedDiagnosis": "Doctor-Confirmed Diagnosis",
+    "prescriptions": "Prescribed Medications",
+    "testsOrdered": "Diagnostic Tests Ordered",
+    "summary": "Plain-Language Visit Summary",
+    "warningSigns": "Emergency Warning Signs",
+    "disclaimer": "Decision support only. Not a diagnosis."
+  }
+}

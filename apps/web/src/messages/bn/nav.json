@@ -1,0 +1,35 @@
+{
+  "patient": {
+    "home": "হোম",
+    "check": "লক্ষণ পরীক্ষা",
+    "record": "স্বাস্থ্য বই",
+    "doctors": "ডাক্তারগণ",
+    "more": "আরও"
+  },
+  "clinic": {
+    "portal": "রিপোর্ট পাঠান",
+    "history": "প্রেরিত রিপোর্ট",
+    "more": "আরও"
+  },
+  "doctor": {
+    "queue": "রোগীর তালিকা",
+    "patients": "রোগীগণ",
+    "profile": "প্রোফাইল",
+    "more": "আরও"
+  },
+  "admin": {
+    "overview": "সারসংক্ষেপ",
+    "doctors": "চিকিৎসকবৃন্দ",
+    "questionTree": "প্রশ্নমালা",
+    "outbreaks": "প্রাদুর্ভাব",
+    "more": "আরও"
+  },
+  "shared": {
+    "settings": "সেটিংস",
+    "notifications": "বিজ্ঞপ্তি",
+    "profile": "প্রোফাইল",
+    "logout": "লগআউট",
+    "hotspots": "হটস্পট",
+    "back": "ফিরে যান"
+  }
+}

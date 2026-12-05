@@ -1,0 +1,68 @@
+{
+  "appName": "HealthBridge 360",
+  "appTagline": "Doctor-validated health record & intelligent symptom check",
+  "disclaimer": "Decision support only. Not a diagnosis.",
+  "disclaimerShort": "Decision support only",
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "close": "Close",
+    "retry": "Try again",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "logout": "Sign out",
+    "login": "Sign in",
+    "signup": "Sign up",
+    "loading": "Loading..."
+  },
+  "triage": {
+    "green": {
+      "label": "Mild / Routine",
+      "desc": "Symptoms appear routine. Schedule a consultation as needed."
+    },
+    "yellow": {
+      "label": "Attention Needed",
+      "desc": "Consult a registered doctor promptly."
+    },
+    "red": {
+      "label": "Emergency Alert",
+      "desc": "Seek immediate emergency medical care."
+    }
+  },
+  "emptyState": {
+    "title": "No records found",
+    "description": "There is nothing here yet.",
+    "comingSoonTitle": "Coming Soon",
+    "comingSoonDesc": "This section is currently under development."
+  },
+  "errorState": {
+    "title": "Something went wrong",
+    "description": "Unable to load data. Please check your connection and try again."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "bn": "বাংলা",
+    "en": "English"
+  },
+  "roles": {
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "admin": "Admin"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No unread notifications",
+    "viewAll": "View all notifications"
+  }
+}
