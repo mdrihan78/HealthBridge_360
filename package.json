@@ -1,0 +1,14 @@
+{
+    "name":  "healthbridge360",
+    "private":  true,
+    "packageManager": "pnpm@9.15.4",
+    "scripts":  {
+                    "web:dev":  "pnpm -C apps/web dev",
+                    "web:build":  "pnpm -C apps/web build",
+                    "web:start":  "pnpm -C apps/web start",
+                    "web:lint":  "pnpm -C apps/web lint",
+                    "web:typecheck":  "pnpm -C apps/web typecheck",
+                    "web:test":  "pnpm -C apps/web test",
+                    "web:e2e":  "pnpm -C apps/web e2e"
+                }
+}
