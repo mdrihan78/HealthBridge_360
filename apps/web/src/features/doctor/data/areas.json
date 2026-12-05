@@ -1,0 +1,5105 @@
+[
+  {
+    "code": "BD20",
+    "level": "division",
+    "name_en": "Chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "parent_code": null,
+    "lat": 22.701308,
+    "lng": 91.705861
+  },
+  {
+    "code": "BD50",
+    "level": "division",
+    "name_en": "Rajshahi",
+    "name_bn": "রাজশাহী",
+    "parent_code": null,
+    "lat": 24.589338,
+    "lng": 89.046363
+  },
+  {
+    "code": "BD40",
+    "level": "division",
+    "name_en": "Khulna",
+    "name_bn": "খুলনা",
+    "parent_code": null,
+    "lat": 22.837718,
+    "lng": 89.304779
+  },
+  {
+    "code": "BD10",
+    "level": "division",
+    "name_en": "Barishal",
+    "name_bn": "বরিশাল",
+    "parent_code": null,
+    "lat": 22.392843,
+    "lng": 90.406395
+  },
+  {
+    "code": "BD60",
+    "level": "division",
+    "name_en": "Sylhet",
+    "name_bn": "সিলেট",
+    "parent_code": null,
+    "lat": 24.715289,
+    "lng": 91.664713
+  },
+  {
+    "code": "BD30",
+    "level": "division",
+    "name_en": "Dhaka",
+    "name_bn": "ঢাকা",
+    "parent_code": null,
+    "lat": 23.839021,
+    "lng": 90.242159
+  },
+  {
+    "code": "BD55",
+    "level": "division",
+    "name_en": "Rangpur",
+    "name_bn": "রংপুর",
+    "parent_code": null,
+    "lat": 25.780421,
+    "lng": 89.054095
+  },
+  {
+    "code": "BD45",
+    "level": "division",
+    "name_en": "Mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "parent_code": null,
+    "lat": 24.84783,
+    "lng": 90.381745
+  },
+  {
+    "code": "BD2019",
+    "level": "district",
+    "name_en": "Cumilla",
+    "name_bn": "কুমিল্লা",
+    "parent_code": "BD20",
+    "lat": 23.4682747,
+    "lng": 91.1788135
+  },
+  {
+    "code": "BD2030",
+    "level": "district",
+    "name_en": "Feni",
+    "name_bn": "ফেনী",
+    "parent_code": "BD20",
+    "lat": 23.023231,
+    "lng": 91.3840844
+  },
+  {
+    "code": "BD2012",
+    "level": "district",
+    "name_en": "Brahmanbaria",
+    "name_bn": "ব্রাহ্মণবাড়িয়া",
+    "parent_code": "BD20",
+    "lat": 23.9570904,
+    "lng": 91.1119286
+  },
+  {
+    "code": "BD2084",
+    "level": "district",
+    "name_en": "Rangamati",
+    "name_bn": "রাঙ্গামাটি",
+    "parent_code": "BD20",
+    "lat": 22.65561018,
+    "lng": 92.17541121
+  },
+  {
+    "code": "BD2075",
+    "level": "district",
+    "name_en": "Noakhali",
+    "name_bn": "নোয়াখালী",
+    "parent_code": "BD20",
+    "lat": 22.869563,
+    "lng": 91.099398
+  },
+  {
+    "code": "BD2013",
+    "level": "district",
+    "name_en": "Chandpur",
+    "name_bn": "চাঁদপুর",
+    "parent_code": "BD20",
+    "lat": 23.2332585,
+    "lng": 90.6712912
+  },
+  {
+    "code": "BD2051",
+    "level": "district",
+    "name_en": "Lakshmipur",
+    "name_bn": "লক্ষ্মীপুর",
+    "parent_code": "BD20",
+    "lat": 22.942477,
+    "lng": 90.841184
+  },
+  {
+    "code": "BD2015",
+    "level": "district",
+    "name_en": "Chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "parent_code": "BD20",
+    "lat": 22.335109,
+    "lng": 91.834073
+  },
+  {
+    "code": "BD2022",
+    "level": "district",
+    "name_en": "Cox's Bazar",
+    "name_bn": "কক্সবাজার",
+    "parent_code": "BD20",
+    "lat": 21.44315751,
+    "lng": 91.97381741
+  },
+  {
+    "code": "BD2046",
+    "level": "district",
+    "name_en": "Khagrachhari",
+    "name_bn": "খাগড়াছড়ি",
+    "parent_code": "BD20",
+    "lat": 23.119285,
+    "lng": 91.984663
+  },
+  {
+    "code": "BD2003",
+    "level": "district",
+    "name_en": "Bandarban",
+    "name_bn": "বান্দরবান",
+    "parent_code": "BD20",
+    "lat": 22.1953275,
+    "lng": 92.2183773
+  },
+  {
+    "code": "BD5088",
+    "level": "district",
+    "name_en": "Sirajganj",
+    "name_bn": "সিরাজগঞ্জ",
+    "parent_code": "BD50",
+    "lat": 24.4533978,
+    "lng": 89.7006815
+  },
+  {
+    "code": "BD5076",
+    "level": "district",
+    "name_en": "Pabna",
+    "name_bn": "পাবনা",
+    "parent_code": "BD50",
+    "lat": 23.998524,
+    "lng": 89.233645
+  },
+  {
+    "code": "BD5010",
+    "level": "district",
+    "name_en": "Bogura",
+    "name_bn": "বগুড়া",
+    "parent_code": "BD50",
+    "lat": 24.8465228,
+    "lng": 89.377755
+  },
+  {
+    "code": "BD5081",
+    "level": "district",
+    "name_en": "Rajshahi",
+    "name_bn": "রাজশাহী",
+    "parent_code": "BD50",
+    "lat": 24.37230298,
+    "lng": 88.56307623
+  },
+  {
+    "code": "BD5069",
+    "level": "district",
+    "name_en": "Natore",
+    "name_bn": "নাটোর",
+    "parent_code": "BD50",
+    "lat": 24.420556,
+    "lng": 89.000282
+  },
+  {
+    "code": "BD5038",
+    "level": "district",
+    "name_en": "Joypurhat",
+    "name_bn": "জয়পুরহাট",
+    "parent_code": "BD50",
+    "lat": 25.09636876,
+    "lng": 89.0400428
+  },
+  {
+    "code": "BD5070",
+    "level": "district",
+    "name_en": "Chapainababganj",
+    "name_bn": "চাঁপাইনবাবগঞ্জ",
+    "parent_code": "BD50",
+    "lat": 24.5965034,
+    "lng": 88.2775122
+  },
+  {
+    "code": "BD5064",
+    "level": "district",
+    "name_en": "Naogaon",
+    "name_bn": "নওগাঁ",
+    "parent_code": "BD50",
+    "lat": 24.83256191,
+    "lng": 88.92485205
+  },
+  {
+    "code": "BD4041",
+    "level": "district",
+    "name_en": "Jashore",
+    "name_bn": "যশোর",
+    "parent_code": "BD40",
+    "lat": 23.16643,
+    "lng": 89.2081126
+  },
+  {
+    "code": "BD4087",
+    "level": "district",
+    "name_en": "Satkhira",
+    "name_bn": "সাতক্ষীরা",
+    "parent_code": "BD40",
+    "lat": 22.7180905,
+    "lng": 89.0687033
+  },
+  {
+    "code": "BD4057",
+    "level": "district",
+    "name_en": "Meherpur",
+    "name_bn": "মেহেরপুর",
+    "parent_code": "BD40",
+    "lat": 23.762213,
+    "lng": 88.631821
+  },
+  {
+    "code": "BD4065",
+    "level": "district",
+    "name_en": "Narail",
+    "name_bn": "নড়াইল",
+    "parent_code": "BD40",
+    "lat": 23.172534,
+    "lng": 89.512672
+  },
+  {
+    "code": "BD4018",
+    "level": "district",
+    "name_en": "Chuadanga",
+    "name_bn": "চুয়াডাঙ্গা",
+    "parent_code": "BD40",
+    "lat": 23.6401961,
+    "lng": 88.841841
+  },
+  {
+    "code": "BD4050",
+    "level": "district",
+    "name_en": "Kushtia",
+    "name_bn": "কুষ্টিয়া",
+    "parent_code": "BD40",
+    "lat": 23.901258,
+    "lng": 89.120482
+  },
+  {
+    "code": "BD4055",
+    "level": "district",
+    "name_en": "Magura",
+    "name_bn": "মাগুরা",
+    "parent_code": "BD40",
+    "lat": 23.487337,
+    "lng": 89.419956
+  },
+  {
+    "code": "BD4047",
+    "level": "district",
+    "name_en": "Khulna",
+    "name_bn": "খুলনা",
+    "parent_code": "BD40",
+    "lat": 22.815774,
+    "lng": 89.568679
+  },
+  {
+    "code": "BD4001",
+    "level": "district",
+    "name_en": "Bagerhat",
+    "name_bn": "বাগেরহাট",
+    "parent_code": "BD40",
+    "lat": 22.651568,
+    "lng": 89.785938
+  },
+  {
+    "code": "BD4044",
+    "level": "district",
+    "name_en": "Jhenaidah",
+    "name_bn": "ঝিনাইদহ",
+    "parent_code": "BD40",
+    "lat": 23.5448176,
+    "lng": 89.1539213
+  },
+  {
+    "code": "BD1042",
+    "level": "district",
+    "name_en": "Jhalokati",
+    "name_bn": "ঝালকাঠি",
+    "parent_code": "BD10",
+    "lat": 22.6422689,
+    "lng": 90.2003932
+  },
+  {
+    "code": "BD1078",
+    "level": "district",
+    "name_en": "Patuakhali",
+    "name_bn": "পটুয়াখালী",
+    "parent_code": "BD10",
+    "lat": 22.3596316,
+    "lng": 90.3298712
+  },
+  {
+    "code": "BD1079",
+    "level": "district",
+    "name_en": "Pirojpur",
+    "name_bn": "পিরোজপুর",
+    "parent_code": "BD10",
+    "lat": 22.5781398,
+    "lng": 89.9983909
+  },
+  {
+    "code": "BD1006",
+    "level": "district",
+    "name_en": "Barishal",
+    "name_bn": "বরিশাল",
+    "parent_code": "BD10",
+    "lat": 22.7004179,
+    "lng": 90.3731568
+  },
+  {
+    "code": "BD1009",
+    "level": "district",
+    "name_en": "Bhola",
+    "name_bn": "ভোলা",
+    "parent_code": "BD10",
+    "lat": 22.685923,
+    "lng": 90.648179
+  },
+  {
+    "code": "BD1004",
+    "level": "district",
+    "name_en": "Barguna",
+    "name_bn": "বরগুনা",
+    "parent_code": "BD10",
+    "lat": 22.159182,
+    "lng": 90.125581
+  },
+  {
+    "code": "BD6091",
+    "level": "district",
+    "name_en": "Sylhet",
+    "name_bn": "সিলেট",
+    "parent_code": "BD60",
+    "lat": 24.8897956,
+    "lng": 91.8697894
+  },
+  {
+    "code": "BD6058",
+    "level": "district",
+    "name_en": "Moulvibazar",
+    "name_bn": "মৌলভীবাজার",
+    "parent_code": "BD60",
+    "lat": 24.482934,
+    "lng": 91.777417
+  },
+  {
+    "code": "BD6036",
+    "level": "district",
+    "name_en": "Habiganj",
+    "name_bn": "হবিগঞ্জ",
+    "parent_code": "BD60",
+    "lat": 24.374945,
+    "lng": 91.41553
+  },
+  {
+    "code": "BD6090",
+    "level": "district",
+    "name_en": "Sunamganj",
+    "name_bn": "সুনামগঞ্জ",
+    "parent_code": "BD60",
+    "lat": 25.0658042,
+    "lng": 91.3950115
+  },
+  {
+    "code": "BD3068",
+    "level": "district",
+    "name_en": "Narsingdi",
+    "name_bn": "নরসিংদী",
+    "parent_code": "BD30",
+    "lat": 23.932233,
+    "lng": 90.71541
+  },
+  {
+    "code": "BD3033",
+    "level": "district",
+    "name_en": "Gazipur",
+    "name_bn": "গাজীপুর",
+    "parent_code": "BD30",
+    "lat": 24.0022858,
+    "lng": 90.4264283
+  },
+  {
+    "code": "BD3086",
+    "level": "district",
+    "name_en": "Shariatpur",
+    "name_bn": "শরীয়তপুর",
+    "parent_code": "BD30",
+    "lat": 23.2060195,
+    "lng": 90.3477725
+  },
+  {
+    "code": "BD3067",
+    "level": "district",
+    "name_en": "Narayanganj",
+    "name_bn": "নারায়ণগঞ্জ",
+    "parent_code": "BD30",
+    "lat": 23.63366,
+    "lng": 90.496482
+  },
+  {
+    "code": "BD3093",
+    "level": "district",
+    "name_en": "Tangail",
+    "name_bn": "টাঙ্গাইল",
+    "parent_code": "BD30",
+    "lat": 24.264145,
+    "lng": 89.918029
+  },
+  {
+    "code": "BD3048",
+    "level": "district",
+    "name_en": "Kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "parent_code": "BD30",
+    "lat": 24.444937,
+    "lng": 90.776575
+  },
+  {
+    "code": "BD3056",
+    "level": "district",
+    "name_en": "Manikganj",
+    "name_bn": "মানিকগঞ্জ",
+    "parent_code": "BD30",
+    "lat": 23.8602262,
+    "lng": 90.0018293
+  },
+  {
+    "code": "BD3026",
+    "level": "district",
+    "name_en": "Dhaka",
+    "name_bn": "ঢাকা",
+    "parent_code": "BD30",
+    "lat": 23.7115253,
+    "lng": 90.4111451
+  },
+  {
+    "code": "BD3059",
+    "level": "district",
+    "name_en": "Munshiganj",
+    "name_bn": "মুন্সিগঞ্জ",
+    "parent_code": "BD30",
+    "lat": 23.5435742,
+    "lng": 90.5354327
+  },
+  {
+    "code": "BD3082",
+    "level": "district",
+    "name_en": "Rajbari",
+    "name_bn": "রাজবাড়ী",
+    "parent_code": "BD30",
+    "lat": 23.7574305,
+    "lng": 89.6444665
+  },
+  {
+    "code": "BD3054",
+    "level": "district",
+    "name_en": "Madaripur",
+    "name_bn": "মাদারীপুর",
+    "parent_code": "BD30",
+    "lat": 23.164102,
+    "lng": 90.1896805
+  },
+  {
+    "code": "BD3035",
+    "level": "district",
+    "name_en": "Gopalganj",
+    "name_bn": "গোপালগঞ্জ",
+    "parent_code": "BD30",
+    "lat": 23.0050857,
+    "lng": 89.8266059
+  },
+  {
+    "code": "BD3029",
+    "level": "district",
+    "name_en": "Faridpur",
+    "name_bn": "ফরিদপুর",
+    "parent_code": "BD30",
+    "lat": 23.6070822,
+    "lng": 89.8429406
+  },
+  {
+    "code": "BD5577",
+    "level": "district",
+    "name_en": "Panchagarh",
+    "name_bn": "পঞ্চগড়",
+    "parent_code": "BD55",
+    "lat": 26.3411,
+    "lng": 88.5541606
+  },
+  {
+    "code": "BD5527",
+    "level": "district",
+    "name_en": "Dinajpur",
+    "name_bn": "দিনাজপুর",
+    "parent_code": "BD55",
+    "lat": 25.6217061,
+    "lng": 88.6354504
+  },
+  {
+    "code": "BD5552",
+    "level": "district",
+    "name_en": "Lalmonirhat",
+    "name_bn": "লালমনিরহাট",
+    "parent_code": "BD55",
+    "lat": 25.9165451,
+    "lng": 89.4532409
+  },
+  {
+    "code": "BD5573",
+    "level": "district",
+    "name_en": "Nilphamari",
+    "name_bn": "নীলফামারী",
+    "parent_code": "BD55",
+    "lat": 25.931794,
+    "lng": 88.856006
+  },
+  {
+    "code": "BD5532",
+    "level": "district",
+    "name_en": "Gaibandha",
+    "name_bn": "গাইবান্ধা",
+    "parent_code": "BD55",
+    "lat": 25.328751,
+    "lng": 89.528088
+  },
+  {
+    "code": "BD5594",
+    "level": "district",
+    "name_en": "Thakurgaon",
+    "name_bn": "ঠাকুরগাঁও",
+    "parent_code": "BD55",
+    "lat": 26.0336945,
+    "lng": 88.4616834
+  },
+  {
+    "code": "BD5585",
+    "level": "district",
+    "name_en": "Rangpur",
+    "name_bn": "রংপুর",
+    "parent_code": "BD55",
+    "lat": 25.7558096,
+    "lng": 89.244462
+  },
+  {
+    "code": "BD5549",
+    "level": "district",
+    "name_en": "Kurigram",
+    "name_bn": "কুড়িগ্রাম",
+    "parent_code": "BD55",
+    "lat": 25.805445,
+    "lng": 89.636174
+  },
+  {
+    "code": "BD4589",
+    "level": "district",
+    "name_en": "Sherpur",
+    "name_bn": "শেরপুর",
+    "parent_code": "BD45",
+    "lat": 25.0204933,
+    "lng": 90.0152966
+  },
+  {
+    "code": "BD4561",
+    "level": "district",
+    "name_en": "Mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "parent_code": "BD45",
+    "lat": 24.746567,
+    "lng": 90.4072093
+  },
+  {
+    "code": "BD4539",
+    "level": "district",
+    "name_en": "Jamalpur",
+    "name_bn": "জামালপুর",
+    "parent_code": "BD45",
+    "lat": 24.937533,
+    "lng": 89.937775
+  },
+  {
+    "code": "BD4572",
+    "level": "district",
+    "name_en": "Netrakona",
+    "name_bn": "নেত্রকোণা",
+    "parent_code": "BD45",
+    "lat": 24.870955,
+    "lng": 90.727887
+  },
+  {
+    "code": "BD20190040",
+    "level": "upazila",
+    "name_en": "Debidwar",
+    "name_bn": "দেবিদ্বার",
+    "parent_code": "BD2019",
+    "lat": 23.579748,
+    "lng": 90.998086
+  },
+  {
+    "code": "BD20190009",
+    "level": "upazila",
+    "name_en": "Barura",
+    "name_bn": "বরুড়া",
+    "parent_code": "BD2019",
+    "lat": 23.356885,
+    "lng": 91.040026
+  },
+  {
+    "code": "BD20190015",
+    "level": "upazila",
+    "name_en": "Brahmanpara",
+    "name_bn": "ব্রাহ্মণপাড়া",
+    "parent_code": "BD2019",
+    "lat": 23.647011,
+    "lng": 91.095958
+  },
+  {
+    "code": "BD20190027",
+    "level": "upazila",
+    "name_en": "Chandina",
+    "name_bn": "চান্দিনা",
+    "parent_code": "BD2019",
+    "lat": 23.446279,
+    "lng": 90.944815
+  },
+  {
+    "code": "BD20190031",
+    "level": "upazila",
+    "name_en": "Chauddagram",
+    "name_bn": "চৌদ্দগ্রাম",
+    "parent_code": "BD2019",
+    "lat": 23.221837,
+    "lng": 91.279694
+  },
+  {
+    "code": "BD20190036",
+    "level": "upazila",
+    "name_en": "Daudkandi",
+    "name_bn": "দাউদকান্দি",
+    "parent_code": "BD2019",
+    "lat": 23.502938,
+    "lng": 90.773102
+  },
+  {
+    "code": "BD20190054",
+    "level": "upazila",
+    "name_en": "Homna",
+    "name_bn": "হোমনা",
+    "parent_code": "BD2019",
+    "lat": 23.680002,
+    "lng": 90.811499
+  },
+  {
+    "code": "BD20190072",
+    "level": "upazila",
+    "name_en": "Laksam",
+    "name_bn": "লাকসাম",
+    "parent_code": "BD2019",
+    "lat": 23.231444,
+    "lng": 91.104876
+  },
+  {
+    "code": "BD20190081",
+    "level": "upazila",
+    "name_en": "Muradnagar",
+    "name_bn": "মুরাদনগর",
+    "parent_code": "BD2019",
+    "lat": 23.678096,
+    "lng": 90.942812
+  },
+  {
+    "code": "BD20190087",
+    "level": "upazila",
+    "name_en": "Nangalkot",
+    "name_bn": "নাঙ্গলকোট",
+    "parent_code": "BD2019",
+    "lat": 23.140252,
+    "lng": 91.209099
+  },
+  {
+    "code": "BD20190067",
+    "level": "upazila",
+    "name_en": "Adarsha Sadar",
+    "name_bn": "কুমিল্লা আদর্শ সদর",
+    "parent_code": "BD2019",
+    "lat": 23.479775,
+    "lng": 91.156745
+  },
+  {
+    "code": "BD20190075",
+    "level": "upazila",
+    "name_en": "Meghna",
+    "name_bn": "মেঘনা",
+    "parent_code": "BD2019",
+    "lat": 23.62584,
+    "lng": 90.690212
+  },
+  {
+    "code": "BD20190074",
+    "level": "upazila",
+    "name_en": "Manoharganj",
+    "name_bn": "মনোহরগঞ্জ",
+    "parent_code": "BD2019",
+    "lat": 23.13847,
+    "lng": 91.066707
+  },
+  {
+    "code": "BD20190033",
+    "level": "upazila",
+    "name_en": "Sadar Dakkhin",
+    "name_bn": "সদর দক্ষিণ",
+    "parent_code": "BD2019",
+    "lat": 23.388335,
+    "lng": 91.202211
+  },
+  {
+    "code": "BD20190094",
+    "level": "upazila",
+    "name_en": "Titas",
+    "name_bn": "তিতাস",
+    "parent_code": "BD2019",
+    "lat": 23.590906,
+    "lng": 90.79551
+  },
+  {
+    "code": "BD20190018",
+    "level": "upazila",
+    "name_en": "Burichang",
+    "name_bn": "বুড়িচং",
+    "parent_code": "BD2019",
+    "lat": 23.535183,
+    "lng": 91.116872
+  },
+  {
+    "code": "BD20190073",
+    "level": "upazila",
+    "name_en": "Lalmai",
+    "name_bn": "লালমাই",
+    "parent_code": "BD2019",
+    "lat": 23.297666,
+    "lng": 91.159441
+  },
+  {
+    "code": "BD20300014",
+    "level": "upazila",
+    "name_en": "Chhagalnaiya",
+    "name_bn": "ছাগলনাইয়া",
+    "parent_code": "BD2030",
+    "lat": 23.020169,
+    "lng": 91.506511
+  },
+  {
+    "code": "BD20300029",
+    "level": "upazila",
+    "name_en": "Feni Sadar",
+    "name_bn": "ফেনী সদর",
+    "parent_code": "BD2030",
+    "lat": 22.990713,
+    "lng": 91.415857
+  },
+  {
+    "code": "BD20300094",
+    "level": "upazila",
+    "name_en": "Sonagazi",
+    "name_bn": "সোনাগাজী",
+    "parent_code": "BD2030",
+    "lat": 22.85375,
+    "lng": 91.396878
+  },
+  {
+    "code": "BD20300041",
+    "level": "upazila",
+    "name_en": "Fulgazi",
+    "name_bn": "ফুলগাজী",
+    "parent_code": "BD2030",
+    "lat": 23.118465,
+    "lng": 91.441644
+  },
+  {
+    "code": "BD20300051",
+    "level": "upazila",
+    "name_en": "Parashuram",
+    "name_bn": "পরশুরাম",
+    "parent_code": "BD2030",
+    "lat": 23.202442,
+    "lng": 91.438492
+  },
+  {
+    "code": "BD20300025",
+    "level": "upazila",
+    "name_en": "Daganbhuiyan",
+    "name_bn": "দাগনভূঞা",
+    "parent_code": "BD2030",
+    "lat": 22.972026,
+    "lng": 91.299971
+  },
+  {
+    "code": "BD20120013",
+    "level": "upazila",
+    "name_en": "Brahmanbaria Sadar",
+    "name_bn": "ব্রাহ্মণবাড়িয়া সদর",
+    "parent_code": "BD2012",
+    "lat": 23.949931,
+    "lng": 91.115945
+  },
+  {
+    "code": "BD20120063",
+    "level": "upazila",
+    "name_en": "Kasba",
+    "name_bn": "কসবা",
+    "parent_code": "BD2012",
+    "lat": 23.760868,
+    "lng": 91.131324
+  },
+  {
+    "code": "BD20120090",
+    "level": "upazila",
+    "name_en": "Nasirnagar",
+    "name_bn": "নাসিরনগর",
+    "parent_code": "BD2012",
+    "lat": 24.18226,
+    "lng": 91.187125
+  },
+  {
+    "code": "BD20120094",
+    "level": "upazila",
+    "name_en": "Sarail",
+    "name_bn": "সরাইল",
+    "parent_code": "BD2012",
+    "lat": 24.102509,
+    "lng": 91.113238
+  },
+  {
+    "code": "BD20120033",
+    "level": "upazila",
+    "name_en": "Ashuganj",
+    "name_bn": "আশুগঞ্জ",
+    "parent_code": "BD2012",
+    "lat": 24.018142,
+    "lng": 91.018337
+  },
+  {
+    "code": "BD20120002",
+    "level": "upazila",
+    "name_en": "Akhaura",
+    "name_bn": "আখাউড়া",
+    "parent_code": "BD2012",
+    "lat": 23.840669,
+    "lng": 91.190189
+  },
+  {
+    "code": "BD20120085",
+    "level": "upazila",
+    "name_en": "Nabinagar",
+    "name_bn": "নবীনগর",
+    "parent_code": "BD2012",
+    "lat": 23.86327,
+    "lng": 90.979673
+  },
+  {
+    "code": "BD20120004",
+    "level": "upazila",
+    "name_en": "Banchharampur",
+    "name_bn": "বাঞ্ছারামপুর",
+    "parent_code": "BD2012",
+    "lat": 23.780534,
+    "lng": 90.807323
+  },
+  {
+    "code": "BD20120007",
+    "level": "upazila",
+    "name_en": "Bijoynagar",
+    "name_bn": "বিজয়নগর",
+    "parent_code": "BD2012",
+    "lat": 23.99153,
+    "lng": 91.227368
+  },
+  {
+    "code": "BD20840087",
+    "level": "upazila",
+    "name_en": "Rangamati Sadar",
+    "name_bn": "রাঙ্গামাটি সদর",
+    "parent_code": "BD2084",
+    "lat": 22.645122,
+    "lng": 92.201364
+  },
+  {
+    "code": "BD20840036",
+    "level": "upazila",
+    "name_en": "Kaptai",
+    "name_bn": "কাপ্তাই",
+    "parent_code": "BD2084",
+    "lat": 22.462367,
+    "lng": 92.201663
+  },
+  {
+    "code": "BD20840025",
+    "level": "upazila",
+    "name_en": "Kawkhali",
+    "name_bn": "কাউখালী",
+    "parent_code": "BD2084",
+    "lat": 22.623489,
+    "lng": 92.012271
+  },
+  {
+    "code": "BD20840007",
+    "level": "upazila",
+    "name_en": "Baghaichhari",
+    "name_bn": "বাঘাইছড়ি",
+    "parent_code": "BD2084",
+    "lat": 23.382807,
+    "lng": 92.237143
+  },
+  {
+    "code": "BD20840021",
+    "level": "upazila",
+    "name_en": "Barkal",
+    "name_bn": "বরকল",
+    "parent_code": "BD2084",
+    "lat": 22.830959,
+    "lng": 92.346133
+  },
+  {
+    "code": "BD20840058",
+    "level": "upazila",
+    "name_en": "Langadu",
+    "name_bn": "লংগদু",
+    "parent_code": "BD2084",
+    "lat": 22.97009,
+    "lng": 92.216655
+  },
+  {
+    "code": "BD20840078",
+    "level": "upazila",
+    "name_en": "Rajasthali",
+    "name_bn": "রাজস্থলী",
+    "parent_code": "BD2084",
+    "lat": 22.371584,
+    "lng": 92.244579
+  },
+  {
+    "code": "BD20840029",
+    "level": "upazila",
+    "name_en": "Belaichhari",
+    "name_bn": "বিলাইছড়ি",
+    "parent_code": "BD2084",
+    "lat": 22.257413,
+    "lng": 92.48314
+  },
+  {
+    "code": "BD20840047",
+    "level": "upazila",
+    "name_en": "Jurachhari",
+    "name_bn": "জুরাছড়ি",
+    "parent_code": "BD2084",
+    "lat": 22.559309,
+    "lng": 92.455496
+  },
+  {
+    "code": "BD20840075",
+    "level": "upazila",
+    "name_en": "Naniarchar",
+    "name_bn": "নানিয়ারচর",
+    "parent_code": "BD2084",
+    "lat": 22.833655,
+    "lng": 92.072635
+  },
+  {
+    "code": "BD20750087",
+    "level": "upazila",
+    "name_en": "Noakhali Sadar",
+    "name_bn": "নোয়াখালী সদর",
+    "parent_code": "BD2075",
+    "lat": 22.808327,
+    "lng": 91.048709
+  },
+  {
+    "code": "BD20750021",
+    "level": "upazila",
+    "name_en": "Companiganj",
+    "name_bn": "কোম্পানীগঞ্জ",
+    "parent_code": "BD2075",
+    "lat": 22.75866,
+    "lng": 91.300759
+  },
+  {
+    "code": "BD20750007",
+    "level": "upazila",
+    "name_en": "Begumganj",
+    "name_bn": "বেগমগঞ্জ",
+    "parent_code": "BD2075",
+    "lat": 22.93091,
+    "lng": 91.094259
+  },
+  {
+    "code": "BD20750036",
+    "level": "upazila",
+    "name_en": "Hatiya",
+    "name_bn": "হাতিয়া",
+    "parent_code": "BD2075",
+    "lat": 22.348162,
+    "lng": 91.091405
+  },
+  {
+    "code": "BD20750085",
+    "level": "upazila",
+    "name_en": "Subarnachar",
+    "name_bn": "সুবর্ণচর",
+    "parent_code": "BD2075",
+    "lat": 22.619235,
+    "lng": 91.156402
+  },
+  {
+    "code": "BD20750047",
+    "level": "upazila",
+    "name_en": "Kabirhat",
+    "name_bn": "কবিরহাট",
+    "parent_code": "BD2075",
+    "lat": 22.810876,
+    "lng": 91.199332
+  },
+  {
+    "code": "BD20750080",
+    "level": "upazila",
+    "name_en": "Senbag",
+    "name_bn": "সেনবাগ",
+    "parent_code": "BD2075",
+    "lat": 22.990639,
+    "lng": 91.212674
+  },
+  {
+    "code": "BD20750010",
+    "level": "upazila",
+    "name_en": "Chatkhil",
+    "name_bn": "চাটখিল",
+    "parent_code": "BD2075",
+    "lat": 23.053334,
+    "lng": 90.963723
+  },
+  {
+    "code": "BD20750083",
+    "level": "upazila",
+    "name_en": "Sonaimuri",
+    "name_bn": "সোনাইমুড়ী",
+    "parent_code": "BD2075",
+    "lat": 23.026294,
+    "lng": 91.077832
+  },
+  {
+    "code": "BD20130047",
+    "level": "upazila",
+    "name_en": "Haimchar",
+    "name_bn": "হাইমচর",
+    "parent_code": "BD2013",
+    "lat": 23.076609,
+    "lng": 90.617166
+  },
+  {
+    "code": "BD20130058",
+    "level": "upazila",
+    "name_en": "Kachua",
+    "name_bn": "কচুয়া",
+    "parent_code": "BD2013",
+    "lat": 23.359265,
+    "lng": 90.882893
+  },
+  {
+    "code": "BD20130095",
+    "level": "upazila",
+    "name_en": "Shahrasti",
+    "name_bn": "শাহরাস্তি",
+    "parent_code": "BD2013",
+    "lat": 23.205879,
+    "lng": 90.956917
+  },
+  {
+    "code": "BD20130022",
+    "level": "upazila",
+    "name_en": "Chandpur Sadar",
+    "name_bn": "চাঁদপুর সদর",
+    "parent_code": "BD2013",
+    "lat": 23.231752,
+    "lng": 90.65137
+  },
+  {
+    "code": "BD20130076",
+    "level": "upazila",
+    "name_en": "Matlab Dakkhin",
+    "name_bn": "মতলব দক্ষিণ",
+    "parent_code": "BD2013",
+    "lat": 23.348151,
+    "lng": 90.747309
+  },
+  {
+    "code": "BD20130049",
+    "level": "upazila",
+    "name_en": "Hajiganj",
+    "name_bn": "হাজীগঞ্জ",
+    "parent_code": "BD2013",
+    "lat": 23.257796,
+    "lng": 90.837478
+  },
+  {
+    "code": "BD20130079",
+    "level": "upazila",
+    "name_en": "Matlab Uttar",
+    "name_bn": "মতলব উত্তর",
+    "parent_code": "BD2013",
+    "lat": 23.410135,
+    "lng": 90.641063
+  },
+  {
+    "code": "BD20130045",
+    "level": "upazila",
+    "name_en": "Faridganj",
+    "name_bn": "ফরিদগঞ্জ",
+    "parent_code": "BD2013",
+    "lat": 23.144155,
+    "lng": 90.761904
+  },
+  {
+    "code": "BD20510043",
+    "level": "upazila",
+    "name_en": "Lakshmipur Sadar",
+    "name_bn": "লক্ষ্মীপুর সদর",
+    "parent_code": "BD2051",
+    "lat": 22.911274,
+    "lng": 90.843898
+  },
+  {
+    "code": "BD20510033",
+    "level": "upazila",
+    "name_en": "Kamalnagar",
+    "name_bn": "কমলনগর",
+    "parent_code": "BD2051",
+    "lat": 22.757436,
+    "lng": 90.853751
+  },
+  {
+    "code": "BD20510058",
+    "level": "upazila",
+    "name_en": "Raipur",
+    "name_bn": "রায়পুর",
+    "parent_code": "BD2051",
+    "lat": 23.004694,
+    "lng": 90.731526
+  },
+  {
+    "code": "BD20510073",
+    "level": "upazila",
+    "name_en": "Ramgati",
+    "name_bn": "রামগতি",
+    "parent_code": "BD2051",
+    "lat": 22.624904,
+    "lng": 90.922237
+  },
+  {
+    "code": "BD20510065",
+    "level": "upazila",
+    "name_en": "Ramganj",
+    "name_bn": "রামগঞ্জ",
+    "parent_code": "BD2051",
+    "lat": 23.096754,
+    "lng": 90.872726
+  },
+  {
+    "code": "BD20150070",
+    "level": "upazila",
+    "name_en": "Rangunia",
+    "name_bn": "রাঙ্গুনিয়া",
+    "parent_code": "BD2015",
+    "lat": 22.466178,
+    "lng": 92.068347
+  },
+  {
+    "code": "BD20150086",
+    "level": "upazila",
+    "name_en": "Sitakunda",
+    "name_bn": "সীতাকুন্ড",
+    "parent_code": "BD2015",
+    "lat": 22.543032,
+    "lng": 91.656901
+  },
+  {
+    "code": "BD20150053",
+    "level": "upazila",
+    "name_en": "Mirsarai",
+    "name_bn": "মীরসরাই",
+    "parent_code": "BD2015",
+    "lat": 22.80385,
+    "lng": 91.547561
+  },
+  {
+    "code": "BD20150061",
+    "level": "upazila",
+    "name_en": "Patiya",
+    "name_bn": "পটিয়া",
+    "parent_code": "BD2015",
+    "lat": 22.293142,
+    "lng": 91.987421
+  },
+  {
+    "code": "BD20150078",
+    "level": "upazila",
+    "name_en": "Sandwip",
+    "name_bn": "সন্দ্বীপ",
+    "parent_code": "BD2015",
+    "lat": 22.510617,
+    "lng": 91.457879
+  },
+  {
+    "code": "BD20150008",
+    "level": "upazila",
+    "name_en": "Banshkhali",
+    "name_bn": "বাঁশখালী",
+    "parent_code": "BD2015",
+    "lat": 22.017271,
+    "lng": 91.938099
+  },
+  {
+    "code": "BD20150012",
+    "level": "upazila",
+    "name_en": "Boalkhali",
+    "name_bn": "বোয়ালখালী",
+    "parent_code": "BD2015",
+    "lat": 22.377295,
+    "lng": 91.966221
+  },
+  {
+    "code": "BD20150004",
+    "level": "upazila",
+    "name_en": "Anwara",
+    "name_bn": "আনোয়ারা",
+    "parent_code": "BD2015",
+    "lat": 22.197574,
+    "lng": 91.878693
+  },
+  {
+    "code": "BD20150018",
+    "level": "upazila",
+    "name_en": "Chandanaish",
+    "name_bn": "চন্দনাইশ",
+    "parent_code": "BD2015",
+    "lat": 22.212399,
+    "lng": 92.06454
+  },
+  {
+    "code": "BD20150082",
+    "level": "upazila",
+    "name_en": "Satkania",
+    "name_bn": "সাতকানিয়া",
+    "parent_code": "BD2015",
+    "lat": 22.105926,
+    "lng": 92.059509
+  },
+  {
+    "code": "BD20150047",
+    "level": "upazila",
+    "name_en": "Lohagara",
+    "name_bn": "লোহাগাড়া",
+    "parent_code": "BD2015",
+    "lat": 21.986074,
+    "lng": 92.112049
+  },
+  {
+    "code": "BD20150037",
+    "level": "upazila",
+    "name_en": "Hathazari",
+    "name_bn": "হাটহাজারী",
+    "parent_code": "BD2015",
+    "lat": 22.526199,
+    "lng": 91.79785
+  },
+  {
+    "code": "BD20150033",
+    "level": "upazila",
+    "name_en": "Fatikchhari",
+    "name_bn": "ফটিকছড়ি",
+    "parent_code": "BD2015",
+    "lat": 22.755458,
+    "lng": 91.748867
+  },
+  {
+    "code": "BD20150074",
+    "level": "upazila",
+    "name_en": "Raozan",
+    "name_bn": "রাউজান",
+    "parent_code": "BD2015",
+    "lat": 22.519651,
+    "lng": 91.917279
+  },
+  {
+    "code": "BD20150039",
+    "level": "upazila",
+    "name_en": "Karnaphuli",
+    "name_bn": "কর্ণফুলী",
+    "parent_code": "BD2015",
+    "lat": 22.287196,
+    "lng": 91.846012
+  },
+  {
+    "code": "BD20220024",
+    "level": "upazila",
+    "name_en": "Coxs Bazar Sadar",
+    "name_bn": "কক্সবাজার সদর",
+    "parent_code": "BD2022",
+    "lat": 21.466115,
+    "lng": 92.015643
+  },
+  {
+    "code": "BD20220016",
+    "level": "upazila",
+    "name_en": "Chakaria",
+    "name_bn": "চকরিয়া",
+    "parent_code": "BD2022",
+    "lat": 21.741109,
+    "lng": 92.051734
+  },
+  {
+    "code": "BD20220045",
+    "level": "upazila",
+    "name_en": "Kutubdia",
+    "name_bn": "কুতুবদিয়া",
+    "parent_code": "BD2022",
+    "lat": 21.838007,
+    "lng": 91.862545
+  },
+  {
+    "code": "BD20220094",
+    "level": "upazila",
+    "name_en": "Ukhia",
+    "name_bn": "উখিয়া",
+    "parent_code": "BD2022",
+    "lat": 21.228063,
+    "lng": 92.115336
+  },
+  {
+    "code": "BD20220049",
+    "level": "upazila",
+    "name_en": "Maheshkhali",
+    "name_bn": "মহেশখালী",
+    "parent_code": "BD2022",
+    "lat": 21.607189,
+    "lng": 91.919559
+  },
+  {
+    "code": "BD20220056",
+    "level": "upazila",
+    "name_en": "Pekua",
+    "name_bn": "পেকুয়া",
+    "parent_code": "BD2022",
+    "lat": 21.815939,
+    "lng": 91.944745
+  },
+  {
+    "code": "BD20220066",
+    "level": "upazila",
+    "name_en": "Ramu",
+    "name_bn": "রামু",
+    "parent_code": "BD2022",
+    "lat": 21.438788,
+    "lng": 92.120364
+  },
+  {
+    "code": "BD20220090",
+    "level": "upazila",
+    "name_en": "Teknaf",
+    "name_bn": "টেকনাফ",
+    "parent_code": "BD2022",
+    "lat": 20.969251,
+    "lng": 92.237068
+  },
+  {
+    "code": "BD20460049",
+    "level": "upazila",
+    "name_en": "Khagrachhari Sadar",
+    "name_bn": "খাগড়াছড়ি সদর",
+    "parent_code": "BD2046",
+    "lat": 23.158403,
+    "lng": 91.998341
+  },
+  {
+    "code": "BD20460043",
+    "level": "upazila",
+    "name_en": "Dighinala",
+    "name_bn": "দিঘীনালা",
+    "parent_code": "BD2046",
+    "lat": 23.415796,
+    "lng": 92.059004
+  },
+  {
+    "code": "BD20460077",
+    "level": "upazila",
+    "name_en": "Panchhari",
+    "name_bn": "পানছড়ি",
+    "parent_code": "BD2046",
+    "lat": 23.342187,
+    "lng": 91.924587
+  },
+  {
+    "code": "BD20460061",
+    "level": "upazila",
+    "name_en": "Lakkhichhari",
+    "name_bn": "লক্ষীছড়ি",
+    "parent_code": "BD2046",
+    "lat": 22.783616,
+    "lng": 91.931079
+  },
+  {
+    "code": "BD20460065",
+    "level": "upazila",
+    "name_en": "Mahalchhari",
+    "name_bn": "মহালছড়ি",
+    "parent_code": "BD2046",
+    "lat": 22.983506,
+    "lng": 92.049455
+  },
+  {
+    "code": "BD20460067",
+    "level": "upazila",
+    "name_en": "Manikchhari",
+    "name_bn": "মানিকছড়ি",
+    "parent_code": "BD2046",
+    "lat": 22.851869,
+    "lng": 91.82678
+  },
+  {
+    "code": "BD20460080",
+    "level": "upazila",
+    "name_en": "Ramgarh",
+    "name_bn": "রামগড়",
+    "parent_code": "BD2046",
+    "lat": 22.954037,
+    "lng": 91.77613
+  },
+  {
+    "code": "BD20460070",
+    "level": "upazila",
+    "name_en": "Matiranga",
+    "name_bn": "মাটিরাঙ্গা",
+    "parent_code": "BD2046",
+    "lat": 23.162685,
+    "lng": 91.854911
+  },
+  {
+    "code": "BD20460047",
+    "level": "upazila",
+    "name_en": "Guimara",
+    "name_bn": "গুইমারা",
+    "parent_code": "BD2046",
+    "lat": 22.958161,
+    "lng": 91.922641
+  },
+  {
+    "code": "BD20030014",
+    "level": "upazila",
+    "name_en": "Bandarban Sadar",
+    "name_bn": "বান্দরবান সদর",
+    "parent_code": "BD2003",
+    "lat": 22.065455,
+    "lng": 92.232666
+  },
+  {
+    "code": "BD20030004",
+    "level": "upazila",
+    "name_en": "Alikadam",
+    "name_bn": "আলীকদম",
+    "parent_code": "BD2003",
+    "lat": 21.596186,
+    "lng": 92.403371
+  },
+  {
+    "code": "BD20030073",
+    "level": "upazila",
+    "name_en": "Naikkhongchhari",
+    "name_bn": "নাইক্ষ্যংছড়ি",
+    "parent_code": "BD2003",
+    "lat": 21.471396,
+    "lng": 92.242977
+  },
+  {
+    "code": "BD20030089",
+    "level": "upazila",
+    "name_en": "Rowangchhari",
+    "name_bn": "রোয়াংছড়ি",
+    "parent_code": "BD2003",
+    "lat": 22.199403,
+    "lng": 92.35191
+  },
+  {
+    "code": "BD20030051",
+    "level": "upazila",
+    "name_en": "Lama",
+    "name_bn": "লামা",
+    "parent_code": "BD2003",
+    "lat": 21.810288,
+    "lng": 92.211562
+  },
+  {
+    "code": "BD20030091",
+    "level": "upazila",
+    "name_en": "Ruma",
+    "name_bn": "রুমা",
+    "parent_code": "BD2003",
+    "lat": 22.007778,
+    "lng": 92.448552
+  },
+  {
+    "code": "BD20030095",
+    "level": "upazila",
+    "name_en": "Thanchi",
+    "name_bn": "থানচি",
+    "parent_code": "BD2003",
+    "lat": 21.642617,
+    "lng": 92.533262
+  },
+  {
+    "code": "BD50880011",
+    "level": "upazila",
+    "name_en": "Belkuchi",
+    "name_bn": "বেলকুচি",
+    "parent_code": "BD5088",
+    "lat": 24.29793,
+    "lng": 89.701479
+  },
+  {
+    "code": "BD50880027",
+    "level": "upazila",
+    "name_en": "Chouhali",
+    "name_bn": "চৌহালি",
+    "parent_code": "BD5088",
+    "lat": 24.139446,
+    "lng": 89.757439
+  },
+  {
+    "code": "BD50880044",
+    "level": "upazila",
+    "name_en": "Kamarkhanda",
+    "name_bn": "কামারখন্দ",
+    "parent_code": "BD5088",
+    "lat": 24.377508,
+    "lng": 89.64226
+  },
+  {
+    "code": "BD50880050",
+    "level": "upazila",
+    "name_en": "Kazipur",
+    "name_bn": "কাজীপুর",
+    "parent_code": "BD5088",
+    "lat": 24.67159,
+    "lng": 89.688907
+  },
+  {
+    "code": "BD50880061",
+    "level": "upazila",
+    "name_en": "Rayganj",
+    "name_bn": "রায়গঞ্জ",
+    "parent_code": "BD5088",
+    "lat": 24.492211,
+    "lng": 89.515264
+  },
+  {
+    "code": "BD50880067",
+    "level": "upazila",
+    "name_en": "Shahjadpur",
+    "name_bn": "শাহজাদপুর",
+    "parent_code": "BD5088",
+    "lat": 24.162972,
+    "lng": 89.630721
+  },
+  {
+    "code": "BD50880078",
+    "level": "upazila",
+    "name_en": "Sirajganj Sadar",
+    "name_bn": "সিরাজগঞ্জ সদর",
+    "parent_code": "BD5088",
+    "lat": 24.49427,
+    "lng": 89.68961
+  },
+  {
+    "code": "BD50880089",
+    "level": "upazila",
+    "name_en": "Tarash",
+    "name_bn": "তাড়াশ",
+    "parent_code": "BD5088",
+    "lat": 24.445375,
+    "lng": 89.357803
+  },
+  {
+    "code": "BD50880094",
+    "level": "upazila",
+    "name_en": "Ullapara",
+    "name_bn": "উল্লাপাড়া",
+    "parent_code": "BD5088",
+    "lat": 24.327849,
+    "lng": 89.518233
+  },
+  {
+    "code": "BD50760083",
+    "level": "upazila",
+    "name_en": "Sujanagar",
+    "name_bn": "সুজানগর",
+    "parent_code": "BD5076",
+    "lat": 23.89783,
+    "lng": 89.514014
+  },
+  {
+    "code": "BD50760039",
+    "level": "upazila",
+    "name_en": "Ishwardi",
+    "name_bn": "ঈশ্বরদী",
+    "parent_code": "BD5076",
+    "lat": 24.080171,
+    "lng": 89.094338
+  },
+  {
+    "code": "BD50760019",
+    "level": "upazila",
+    "name_en": "Bhangura",
+    "name_bn": "ভাঙ্গুড়া",
+    "parent_code": "BD5076",
+    "lat": 24.238927,
+    "lng": 89.396387
+  },
+  {
+    "code": "BD50760055",
+    "level": "upazila",
+    "name_en": "Pabna Sadar",
+    "name_bn": "পাবনা সদর",
+    "parent_code": "BD5076",
+    "lat": 23.994894,
+    "lng": 89.281122
+  },
+  {
+    "code": "BD50760016",
+    "level": "upazila",
+    "name_en": "Bera",
+    "name_bn": "বেড়া",
+    "parent_code": "BD5076",
+    "lat": 23.942519,
+    "lng": 89.657185
+  },
+  {
+    "code": "BD50760005",
+    "level": "upazila",
+    "name_en": "Atgharia",
+    "name_bn": "আটঘরিয়া",
+    "parent_code": "BD5076",
+    "lat": 24.107416,
+    "lng": 89.282746
+  },
+  {
+    "code": "BD50760022",
+    "level": "upazila",
+    "name_en": "Chatmohar",
+    "name_bn": "চাটমোহর",
+    "parent_code": "BD5076",
+    "lat": 24.224102,
+    "lng": 89.303219
+  },
+  {
+    "code": "BD50760072",
+    "level": "upazila",
+    "name_en": "Santhia",
+    "name_bn": "সাঁথিয়া",
+    "parent_code": "BD5076",
+    "lat": 24.043428,
+    "lng": 89.5159
+  },
+  {
+    "code": "BD50760033",
+    "level": "upazila",
+    "name_en": "Faridpur",
+    "name_bn": "ফরিদপুর",
+    "parent_code": "BD5076",
+    "lat": 24.15813,
+    "lng": 89.449478
+  },
+  {
+    "code": "BD50100054",
+    "level": "upazila",
+    "name_en": "Kahaloo",
+    "name_bn": "কাহালু",
+    "parent_code": "BD5010",
+    "lat": 24.832509,
+    "lng": 89.251424
+  },
+  {
+    "code": "BD50100020",
+    "level": "upazila",
+    "name_en": "Bogura Sadar",
+    "name_bn": "বগুড়া সদর",
+    "parent_code": "BD5010",
+    "lat": 24.895399,
+    "lng": 89.356055
+  },
+  {
+    "code": "BD50100081",
+    "level": "upazila",
+    "name_en": "Sariakandi",
+    "name_bn": "সারিয়াকান্দি",
+    "parent_code": "BD5010",
+    "lat": 24.878908,
+    "lng": 89.616563
+  },
+  {
+    "code": "BD50100085",
+    "level": "upazila",
+    "name_en": "Shajahanpur",
+    "name_bn": "শাজাহানপুর",
+    "parent_code": "BD5010",
+    "lat": 24.760217,
+    "lng": 89.37556
+  },
+  {
+    "code": "BD50100033",
+    "level": "upazila",
+    "name_en": "Dupchachia",
+    "name_bn": "দুপচাচিঁয়া",
+    "parent_code": "BD5010",
+    "lat": 24.882366,
+    "lng": 89.13984
+  },
+  {
+    "code": "BD50100006",
+    "level": "upazila",
+    "name_en": "Adamdighi",
+    "name_bn": "আদমদিঘি",
+    "parent_code": "BD5010",
+    "lat": 24.80009,
+    "lng": 89.059681
+  },
+  {
+    "code": "BD50100067",
+    "level": "upazila",
+    "name_en": "Nandigram",
+    "name_bn": "নন্দিগ্রাম",
+    "parent_code": "BD5010",
+    "lat": 24.681185,
+    "lng": 89.227157
+  },
+  {
+    "code": "BD50100095",
+    "level": "upazila",
+    "name_en": "Sonatala",
+    "name_bn": "সোনাতলা",
+    "parent_code": "BD5010",
+    "lat": 24.997365,
+    "lng": 89.51418
+  },
+  {
+    "code": "BD50100027",
+    "level": "upazila",
+    "name_en": "Dhunat",
+    "name_bn": "ধুনট",
+    "parent_code": "BD5010",
+    "lat": 24.682603,
+    "lng": 89.550157
+  },
+  {
+    "code": "BD50100040",
+    "level": "upazila",
+    "name_en": "Gabtali",
+    "name_bn": "গাবতলী",
+    "parent_code": "BD5010",
+    "lat": 24.887241,
+    "lng": 89.46483
+  },
+  {
+    "code": "BD50100088",
+    "level": "upazila",
+    "name_en": "Sherpur",
+    "name_bn": "শেরপুর",
+    "parent_code": "BD5010",
+    "lat": 24.628676,
+    "lng": 89.422571
+  },
+  {
+    "code": "BD50100094",
+    "level": "upazila",
+    "name_en": "Shibganj",
+    "name_bn": "শিবগঞ্জ",
+    "parent_code": "BD5010",
+    "lat": 25.016835,
+    "lng": 89.306493
+  },
+  {
+    "code": "BD50810072",
+    "level": "upazila",
+    "name_en": "Paba",
+    "name_bn": "পবা",
+    "parent_code": "BD5081",
+    "lat": 24.338134,
+    "lng": 88.590744
+  },
+  {
+    "code": "BD50810031",
+    "level": "upazila",
+    "name_en": "Durgapur",
+    "name_bn": "দুর্গাপুর",
+    "parent_code": "BD5081",
+    "lat": 24.468277,
+    "lng": 88.760895
+  },
+  {
+    "code": "BD50810053",
+    "level": "upazila",
+    "name_en": "Mohanpur",
+    "name_bn": "মোহনপুর",
+    "parent_code": "BD5081",
+    "lat": 24.554751,
+    "lng": 88.640786
+  },
+  {
+    "code": "BD50810025",
+    "level": "upazila",
+    "name_en": "Charghat",
+    "name_bn": "চারঘাট",
+    "parent_code": "BD5081",
+    "lat": 24.301192,
+    "lng": 88.775107
+  },
+  {
+    "code": "BD50810082",
+    "level": "upazila",
+    "name_en": "Puthia",
+    "name_bn": "পুঠিয়া",
+    "parent_code": "BD5081",
+    "lat": 24.411487,
+    "lng": 88.827357
+  },
+  {
+    "code": "BD50810010",
+    "level": "upazila",
+    "name_en": "Bagha",
+    "name_bn": "বাঘা",
+    "parent_code": "BD5081",
+    "lat": 24.205945,
+    "lng": 88.833999
+  },
+  {
+    "code": "BD50810034",
+    "level": "upazila",
+    "name_en": "Godagari",
+    "name_bn": "গোদাগাড়ী",
+    "parent_code": "BD5081",
+    "lat": 24.483149,
+    "lng": 88.414924
+  },
+  {
+    "code": "BD50810094",
+    "level": "upazila",
+    "name_en": "Tanore",
+    "name_bn": "তানোর",
+    "parent_code": "BD5081",
+    "lat": 24.619859,
+    "lng": 88.530907
+  },
+  {
+    "code": "BD50810012",
+    "level": "upazila",
+    "name_en": "Bagmara",
+    "name_bn": "বাগমারা",
+    "parent_code": "BD5081",
+    "lat": 24.593641,
+    "lng": 88.809231
+  },
+  {
+    "code": "BD50690063",
+    "level": "upazila",
+    "name_en": "Natore Sadar",
+    "name_bn": "নাটোর সদর",
+    "parent_code": "BD5069",
+    "lat": 24.397098,
+    "lng": 88.989964
+  },
+  {
+    "code": "BD50690091",
+    "level": "upazila",
+    "name_en": "Singra",
+    "name_bn": "সিংড়া",
+    "parent_code": "BD5069",
+    "lat": 24.524408,
+    "lng": 89.184307
+  },
+  {
+    "code": "BD50690015",
+    "level": "upazila",
+    "name_en": "Baraigram",
+    "name_bn": "বড়াইগ্রাম",
+    "parent_code": "BD5069",
+    "lat": 24.273237,
+    "lng": 89.149973
+  },
+  {
+    "code": "BD50690009",
+    "level": "upazila",
+    "name_en": "Bagatipara",
+    "name_bn": "বাগাতিপাড়া",
+    "parent_code": "BD5069",
+    "lat": 24.31325,
+    "lng": 88.947902
+  },
+  {
+    "code": "BD50690044",
+    "level": "upazila",
+    "name_en": "Lalpur",
+    "name_bn": "লালপুর",
+    "parent_code": "BD5069",
+    "lat": 24.199787,
+    "lng": 88.985719
+  },
+  {
+    "code": "BD50690041",
+    "level": "upazila",
+    "name_en": "Gurudaspur",
+    "name_bn": "গুরুদাসপুর",
+    "parent_code": "BD5069",
+    "lat": 24.373727,
+    "lng": 89.205388
+  },
+  {
+    "code": "BD50690055",
+    "level": "upazila",
+    "name_en": "Naldanga",
+    "name_bn": "নলডাঙ্গা",
+    "parent_code": "BD5069",
+    "lat": 24.506002,
+    "lng": 88.975608
+  },
+  {
+    "code": "BD50380013",
+    "level": "upazila",
+    "name_en": "Akkelpur",
+    "name_bn": "আক্কেলপুর",
+    "parent_code": "BD5038",
+    "lat": 24.933485,
+    "lng": 89.042027
+  },
+  {
+    "code": "BD50380058",
+    "level": "upazila",
+    "name_en": "Kalai",
+    "name_bn": "কালাই",
+    "parent_code": "BD5038",
+    "lat": 25.078081,
+    "lng": 89.19884
+  },
+  {
+    "code": "BD50380061",
+    "level": "upazila",
+    "name_en": "Khetlal",
+    "name_bn": "ক্ষেতলাল",
+    "parent_code": "BD5038",
+    "lat": 25.02339,
+    "lng": 89.117669
+  },
+  {
+    "code": "BD50380074",
+    "level": "upazila",
+    "name_en": "Panchbibi",
+    "name_bn": "পাঁচবিবি",
+    "parent_code": "BD5038",
+    "lat": 25.204984,
+    "lng": 89.071865
+  },
+  {
+    "code": "BD50380047",
+    "level": "upazila",
+    "name_en": "Joypurhat Sadar",
+    "name_bn": "জয়পুরহাট সদর",
+    "parent_code": "BD5038",
+    "lat": 25.107655,
+    "lng": 89.021454
+  },
+  {
+    "code": "BD50700066",
+    "level": "upazila",
+    "name_en": "Chapainawabganj Sadar",
+    "name_bn": "চাঁপাইনবাবগঞ্জ সদর",
+    "parent_code": "BD5070",
+    "lat": 24.565342,
+    "lng": 88.258065
+  },
+  {
+    "code": "BD50700037",
+    "level": "upazila",
+    "name_en": "Gomastapur",
+    "name_bn": "গোমস্তাপুর",
+    "parent_code": "BD5070",
+    "lat": 24.858573,
+    "lng": 88.355447
+  },
+  {
+    "code": "BD50700056",
+    "level": "upazila",
+    "name_en": "Nachole",
+    "name_bn": "নাচোল",
+    "parent_code": "BD5070",
+    "lat": 24.727063,
+    "lng": 88.396318
+  },
+  {
+    "code": "BD50700018",
+    "level": "upazila",
+    "name_en": "Bholahat",
+    "name_bn": "ভোলাহাট",
+    "parent_code": "BD5070",
+    "lat": 24.897217,
+    "lng": 88.209493
+  },
+  {
+    "code": "BD50700088",
+    "level": "upazila",
+    "name_en": "Shibganj",
+    "name_bn": "শিবগঞ্জ",
+    "parent_code": "BD5070",
+    "lat": 24.705016,
+    "lng": 88.154879
+  },
+  {
+    "code": "BD50640050",
+    "level": "upazila",
+    "name_en": "Mahadebpur",
+    "name_bn": "মহাদেবপুর",
+    "parent_code": "BD5064",
+    "lat": 24.921842,
+    "lng": 88.76366
+  },
+  {
+    "code": "BD50640006",
+    "level": "upazila",
+    "name_en": "Badalgachhi",
+    "name_bn": "বদলগাছী",
+    "parent_code": "BD5064",
+    "lat": 24.967452,
+    "lng": 88.942538
+  },
+  {
+    "code": "BD50640075",
+    "level": "upazila",
+    "name_en": "Patnitala",
+    "name_bn": "পত্নিতলা",
+    "parent_code": "BD5064",
+    "lat": 25.077533,
+    "lng": 88.714593
+  },
+  {
+    "code": "BD50640028",
+    "level": "upazila",
+    "name_en": "Dhamoirhat",
+    "name_bn": "ধামইরহাট",
+    "parent_code": "BD5064",
+    "lat": 25.130513,
+    "lng": 88.824158
+  },
+  {
+    "code": "BD50640069",
+    "level": "upazila",
+    "name_en": "Niamatpur",
+    "name_bn": "নিয়ামতপুর",
+    "parent_code": "BD5064",
+    "lat": 24.830455,
+    "lng": 88.55021
+  },
+  {
+    "code": "BD50640047",
+    "level": "upazila",
+    "name_en": "Manda",
+    "name_bn": "মান্দা",
+    "parent_code": "BD5064",
+    "lat": 24.746305,
+    "lng": 88.711987
+  },
+  {
+    "code": "BD50640003",
+    "level": "upazila",
+    "name_en": "Atrai",
+    "name_bn": "আত্রাই",
+    "parent_code": "BD5064",
+    "lat": 24.624783,
+    "lng": 88.989075
+  },
+  {
+    "code": "BD50640085",
+    "level": "upazila",
+    "name_en": "Raninagar",
+    "name_bn": "রাণীনগর",
+    "parent_code": "BD5064",
+    "lat": 24.711726,
+    "lng": 89.020149
+  },
+  {
+    "code": "BD50640060",
+    "level": "upazila",
+    "name_en": "Naogaon Sadar",
+    "name_bn": "নওগাঁ সদর",
+    "parent_code": "BD5064",
+    "lat": 24.812014,
+    "lng": 88.898034
+  },
+  {
+    "code": "BD50640079",
+    "level": "upazila",
+    "name_en": "Porsha",
+    "name_bn": "পোরশা",
+    "parent_code": "BD5064",
+    "lat": 24.994976,
+    "lng": 88.517366
+  },
+  {
+    "code": "BD50640086",
+    "level": "upazila",
+    "name_en": "Sapahar",
+    "name_bn": "সাপাহার",
+    "parent_code": "BD5064",
+    "lat": 25.119359,
+    "lng": 88.530716
+  },
+  {
+    "code": "BD40410061",
+    "level": "upazila",
+    "name_en": "Manirampur",
+    "name_bn": "মণিরামপুর",
+    "parent_code": "BD4041",
+    "lat": 23.006456,
+    "lng": 89.219861
+  },
+  {
+    "code": "BD40410004",
+    "level": "upazila",
+    "name_en": "Abhaynagar",
+    "name_bn": "অভয়নগর",
+    "parent_code": "BD4041",
+    "lat": 23.017704,
+    "lng": 89.419682
+  },
+  {
+    "code": "BD40410009",
+    "level": "upazila",
+    "name_en": "Bagharpara",
+    "name_bn": "বাঘারপাড়া",
+    "parent_code": "BD4041",
+    "lat": 23.24253,
+    "lng": 89.33539
+  },
+  {
+    "code": "BD40410011",
+    "level": "upazila",
+    "name_en": "Chaugachha",
+    "name_bn": "চৌগাছা",
+    "parent_code": "BD4041",
+    "lat": 23.263253,
+    "lng": 89.023287
+  },
+  {
+    "code": "BD40410023",
+    "level": "upazila",
+    "name_en": "Jhikargachha",
+    "name_bn": "ঝিকরগাছা",
+    "parent_code": "BD4041",
+    "lat": 23.068731,
+    "lng": 89.054285
+  },
+  {
+    "code": "BD40410038",
+    "level": "upazila",
+    "name_en": "Keshabpur",
+    "name_bn": "কেশবপুর",
+    "parent_code": "BD4041",
+    "lat": 22.880374,
+    "lng": 89.231526
+  },
+  {
+    "code": "BD40410047",
+    "level": "upazila",
+    "name_en": "Jashore Sadar",
+    "name_bn": "যশোর সদর",
+    "parent_code": "BD4041",
+    "lat": 23.182478,
+    "lng": 89.218856
+  },
+  {
+    "code": "BD40410090",
+    "level": "upazila",
+    "name_en": "Sharsha",
+    "name_bn": "শার্শা",
+    "parent_code": "BD4041",
+    "lat": 23.044792,
+    "lng": 88.941097
+  },
+  {
+    "code": "BD40870004",
+    "level": "upazila",
+    "name_en": "Ashashuni",
+    "name_bn": "আশাশুনি",
+    "parent_code": "BD4087",
+    "lat": 22.519247,
+    "lng": 89.187432
+  },
+  {
+    "code": "BD40870025",
+    "level": "upazila",
+    "name_en": "Debhata",
+    "name_bn": "দেবহাটা",
+    "parent_code": "BD4087",
+    "lat": 22.596522,
+    "lng": 89.013463
+  },
+  {
+    "code": "BD40870043",
+    "level": "upazila",
+    "name_en": "Kalaroa",
+    "name_bn": "কলারোয়া",
+    "parent_code": "BD4087",
+    "lat": 22.88034,
+    "lng": 89.030191
+  },
+  {
+    "code": "BD40870082",
+    "level": "upazila",
+    "name_en": "Satkhira Sadar",
+    "name_bn": "সাতক্ষীরা সদর",
+    "parent_code": "BD4087",
+    "lat": 22.72029,
+    "lng": 89.038269
+  },
+  {
+    "code": "BD40870086",
+    "level": "upazila",
+    "name_en": "Shyamnagar",
+    "name_bn": "শ্যামনগর",
+    "parent_code": "BD4087",
+    "lat": 22.012177,
+    "lng": 89.180602
+  },
+  {
+    "code": "BD40870090",
+    "level": "upazila",
+    "name_en": "Tala",
+    "name_bn": "তালা",
+    "parent_code": "BD4087",
+    "lat": 22.739896,
+    "lng": 89.210591
+  },
+  {
+    "code": "BD40870047",
+    "level": "upazila",
+    "name_en": "Kaliganj",
+    "name_bn": "কালিগঞ্জ",
+    "parent_code": "BD4087",
+    "lat": 22.447436,
+    "lng": 89.062381
+  },
+  {
+    "code": "BD40570060",
+    "level": "upazila",
+    "name_en": "Mujibnagar",
+    "name_bn": "মুজিবনগর",
+    "parent_code": "BD4057",
+    "lat": 23.668042,
+    "lng": 88.620669
+  },
+  {
+    "code": "BD40570087",
+    "level": "upazila",
+    "name_en": "Meherpur Sadar",
+    "name_bn": "মেহেরপুর সদর",
+    "parent_code": "BD4057",
+    "lat": 23.765279,
+    "lng": 88.661406
+  },
+  {
+    "code": "BD40570047",
+    "level": "upazila",
+    "name_en": "Gangni",
+    "name_bn": "গাংনী",
+    "parent_code": "BD4057",
+    "lat": 23.857424,
+    "lng": 88.770696
+  },
+  {
+    "code": "BD40650076",
+    "level": "upazila",
+    "name_en": "Narail Sadar",
+    "name_bn": "নড়াইল সদর",
+    "parent_code": "BD4065",
+    "lat": 23.154939,
+    "lng": 89.495096
+  },
+  {
+    "code": "BD40650052",
+    "level": "upazila",
+    "name_en": "Lohagara",
+    "name_bn": "লোহাগড়া",
+    "parent_code": "BD4065",
+    "lat": 23.204249,
+    "lng": 89.62418
+  },
+  {
+    "code": "BD40650028",
+    "level": "upazila",
+    "name_en": "Kalia",
+    "name_bn": "কালিয়া",
+    "parent_code": "BD4065",
+    "lat": 23.029248,
+    "lng": 89.641631
+  },
+  {
+    "code": "BD40180023",
+    "level": "upazila",
+    "name_en": "Chuadanga Sadar",
+    "name_bn": "চুয়াডাঙ্গা সদর",
+    "parent_code": "BD4018",
+    "lat": 23.589457,
+    "lng": 88.885448
+  },
+  {
+    "code": "BD40180007",
+    "level": "upazila",
+    "name_en": "Alamdanga",
+    "name_bn": "আলমডাঙ্গা",
+    "parent_code": "BD4018",
+    "lat": 23.729523,
+    "lng": 88.908246
+  },
+  {
+    "code": "BD40180031",
+    "level": "upazila",
+    "name_en": "Damurhuda",
+    "name_bn": "দামুড়হুদা",
+    "parent_code": "BD4018",
+    "lat": 23.592016,
+    "lng": 88.739782
+  },
+  {
+    "code": "BD40180055",
+    "level": "upazila",
+    "name_en": "Jibannagar",
+    "name_bn": "জীবননগর",
+    "parent_code": "BD4018",
+    "lat": 23.442976,
+    "lng": 88.850265
+  },
+  {
+    "code": "BD40500079",
+    "level": "upazila",
+    "name_en": "Kushtia Sadar",
+    "name_bn": "কুষ্টিয়া সদর",
+    "parent_code": "BD4050",
+    "lat": 23.824477,
+    "lng": 89.089785
+  },
+  {
+    "code": "BD40500071",
+    "level": "upazila",
+    "name_en": "Kumarkhali",
+    "name_bn": "কুমারখালী",
+    "parent_code": "BD4050",
+    "lat": 23.858176,
+    "lng": 89.210338
+  },
+  {
+    "code": "BD40500063",
+    "level": "upazila",
+    "name_en": "Khoksa",
+    "name_bn": "খোকসা",
+    "parent_code": "BD4050",
+    "lat": 23.810843,
+    "lng": 89.300404
+  },
+  {
+    "code": "BD40500094",
+    "level": "upazila",
+    "name_en": "Mirpur",
+    "name_bn": "মিরপুর",
+    "parent_code": "BD4050",
+    "lat": 23.897158,
+    "lng": 88.986172
+  },
+  {
+    "code": "BD40500039",
+    "level": "upazila",
+    "name_en": "Daulatpur",
+    "name_bn": "দৌলতপুর",
+    "parent_code": "BD4050",
+    "lat": 24.03426,
+    "lng": 88.83554
+  },
+  {
+    "code": "BD40500015",
+    "level": "upazila",
+    "name_en": "Bheramara",
+    "name_bn": "ভেড়ামারা",
+    "parent_code": "BD4050",
+    "lat": 24.056281,
+    "lng": 88.981155
+  },
+  {
+    "code": "BD40550085",
+    "level": "upazila",
+    "name_en": "Shalikha",
+    "name_bn": "শালিখা",
+    "parent_code": "BD4055",
+    "lat": 23.347692,
+    "lng": 89.359268
+  },
+  {
+    "code": "BD40550095",
+    "level": "upazila",
+    "name_en": "Sreepur",
+    "name_bn": "শ্রীপুর",
+    "parent_code": "BD4055",
+    "lat": 23.597662,
+    "lng": 89.424122
+  },
+  {
+    "code": "BD40550057",
+    "level": "upazila",
+    "name_en": "Magura Sadar",
+    "name_bn": "মাগুরা সদর",
+    "parent_code": "BD4055",
+    "lat": 23.451883,
+    "lng": 89.412427
+  },
+  {
+    "code": "BD40550066",
+    "level": "upazila",
+    "name_en": "Mohammadpur",
+    "name_bn": "মহম্মদপুর",
+    "parent_code": "BD4055",
+    "lat": 23.400094,
+    "lng": 89.550691
+  },
+  {
+    "code": "BD40470064",
+    "level": "upazila",
+    "name_en": "Paikgachha",
+    "name_bn": "পাইকগাছা",
+    "parent_code": "BD4047",
+    "lat": 22.590067,
+    "lng": 89.340202
+  },
+  {
+    "code": "BD40470069",
+    "level": "upazila",
+    "name_en": "Phultala",
+    "name_bn": "ফুলতলা",
+    "parent_code": "BD4047",
+    "lat": 22.948309,
+    "lng": 89.454168
+  },
+  {
+    "code": "BD40470040",
+    "level": "upazila",
+    "name_en": "Dighalia",
+    "name_bn": "দিঘলিয়া",
+    "parent_code": "BD4047",
+    "lat": 22.921514,
+    "lng": 89.553779
+  },
+  {
+    "code": "BD40470075",
+    "level": "upazila",
+    "name_en": "Rupsa",
+    "name_bn": "রূপসা",
+    "parent_code": "BD4047",
+    "lat": 22.819227,
+    "lng": 89.636234
+  },
+  {
+    "code": "BD40470094",
+    "level": "upazila",
+    "name_en": "Terokhada",
+    "name_bn": "তেরখাদা",
+    "parent_code": "BD4047",
+    "lat": 22.913974,
+    "lng": 89.655123
+  },
+  {
+    "code": "BD40470030",
+    "level": "upazila",
+    "name_en": "Dumuria",
+    "name_bn": "ডুমুরিয়া",
+    "parent_code": "BD4047",
+    "lat": 22.805763,
+    "lng": 89.398027
+  },
+  {
+    "code": "BD40470012",
+    "level": "upazila",
+    "name_en": "Batiaghata",
+    "name_bn": "বটিয়াঘাটা",
+    "parent_code": "BD4047",
+    "lat": 22.71334,
+    "lng": 89.514915
+  },
+  {
+    "code": "BD40470017",
+    "level": "upazila",
+    "name_en": "Dacope",
+    "name_bn": "দাকোপ",
+    "parent_code": "BD4047",
+    "lat": 22.242031,
+    "lng": 89.526376
+  },
+  {
+    "code": "BD40470053",
+    "level": "upazila",
+    "name_en": "Koyra",
+    "name_bn": "কয়রা",
+    "parent_code": "BD4047",
+    "lat": 22.077883,
+    "lng": 89.395057
+  },
+  {
+    "code": "BD40010034",
+    "level": "upazila",
+    "name_en": "Fakirhat",
+    "name_bn": "ফকিরহাট",
+    "parent_code": "BD4001",
+    "lat": 22.742619,
+    "lng": 89.666103
+  },
+  {
+    "code": "BD40010008",
+    "level": "upazila",
+    "name_en": "Bagerhat Sadar",
+    "name_bn": "বাগেরহাট সদর",
+    "parent_code": "BD4001",
+    "lat": 22.676129,
+    "lng": 89.762675
+  },
+  {
+    "code": "BD40010056",
+    "level": "upazila",
+    "name_en": "Mollahat",
+    "name_bn": "মোল্লাহাট",
+    "parent_code": "BD4001",
+    "lat": 22.884178,
+    "lng": 89.772989
+  },
+  {
+    "code": "BD40010077",
+    "level": "upazila",
+    "name_en": "Sharankhola",
+    "name_bn": "শরণখোলা",
+    "parent_code": "BD4001",
+    "lat": 22.063085,
+    "lng": 89.82172
+  },
+  {
+    "code": "BD40010073",
+    "level": "upazila",
+    "name_en": "Rampal",
+    "name_bn": "রামপাল",
+    "parent_code": "BD4001",
+    "lat": 22.590313,
+    "lng": 89.651358
+  },
+  {
+    "code": "BD40010060",
+    "level": "upazila",
+    "name_en": "Morelganj",
+    "name_bn": "মোড়েলগঞ্জ",
+    "parent_code": "BD4001",
+    "lat": 22.483321,
+    "lng": 89.834225
+  },
+  {
+    "code": "BD40010038",
+    "level": "upazila",
+    "name_en": "Kachua",
+    "name_bn": "কচুয়া",
+    "parent_code": "BD4001",
+    "lat": 22.652138,
+    "lng": 89.873945
+  },
+  {
+    "code": "BD40010058",
+    "level": "upazila",
+    "name_en": "Mongla",
+    "name_bn": "মোংলা",
+    "parent_code": "BD4001",
+    "lat": 22.116537,
+    "lng": 89.659665
+  },
+  {
+    "code": "BD40010014",
+    "level": "upazila",
+    "name_en": "Chitalmari",
+    "name_bn": "চিতলমারী",
+    "parent_code": "BD4001",
+    "lat": 22.81114,
+    "lng": 89.865254
+  },
+  {
+    "code": "BD40440019",
+    "level": "upazila",
+    "name_en": "Jhenaidah Sadar",
+    "name_bn": "ঝিনাইদহ সদর",
+    "parent_code": "BD4044",
+    "lat": 23.516387,
+    "lng": 89.157535
+  },
+  {
+    "code": "BD40440080",
+    "level": "upazila",
+    "name_en": "Shailkupa",
+    "name_bn": "শৈলকুপা",
+    "parent_code": "BD4044",
+    "lat": 23.663621,
+    "lng": 89.242619
+  },
+  {
+    "code": "BD40440014",
+    "level": "upazila",
+    "name_en": "Harinakundu",
+    "name_bn": "হরিণাকুন্ডু",
+    "parent_code": "BD4044",
+    "lat": 23.643509,
+    "lng": 89.07687
+  },
+  {
+    "code": "BD40440033",
+    "level": "upazila",
+    "name_en": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "parent_code": "BD4044",
+    "lat": 23.369595,
+    "lng": 89.152335
+  },
+  {
+    "code": "BD40440042",
+    "level": "upazila",
+    "name_en": "Kotchandpur",
+    "name_bn": "কোটচাঁদপুর",
+    "parent_code": "BD4044",
+    "lat": 23.44497,
+    "lng": 89.001417
+  },
+  {
+    "code": "BD40440071",
+    "level": "upazila",
+    "name_en": "Maheshpur",
+    "name_bn": "মহেশপুর",
+    "parent_code": "BD4044",
+    "lat": 23.320172,
+    "lng": 88.8597
+  },
+  {
+    "code": "BD10420040",
+    "level": "upazila",
+    "name_en": "Jhalokathi Sadar",
+    "name_bn": "ঝালকাঠি সদর",
+    "parent_code": "BD1042",
+    "lat": 22.679779,
+    "lng": 90.192753
+  },
+  {
+    "code": "BD10420043",
+    "level": "upazila",
+    "name_en": "Kanthalia",
+    "name_bn": "কাঠালিয়া",
+    "parent_code": "BD1042",
+    "lat": 22.419413,
+    "lng": 90.102061
+  },
+  {
+    "code": "BD10420073",
+    "level": "upazila",
+    "name_en": "Nalchhity",
+    "name_bn": "নলছিটি",
+    "parent_code": "BD1042",
+    "lat": 22.601028,
+    "lng": 90.27149
+  },
+  {
+    "code": "BD10420084",
+    "level": "upazila",
+    "name_en": "Rajapur",
+    "name_bn": "রাজাপুর",
+    "parent_code": "BD1042",
+    "lat": 22.549658,
+    "lng": 90.130944
+  },
+  {
+    "code": "BD10780038",
+    "level": "upazila",
+    "name_en": "Bauphal",
+    "name_bn": "বাউফল",
+    "parent_code": "BD1078",
+    "lat": 22.437347,
+    "lng": 90.546485
+  },
+  {
+    "code": "BD10780095",
+    "level": "upazila",
+    "name_en": "Patuakhali Sadar",
+    "name_bn": "পটুয়াখালী সদর",
+    "parent_code": "BD1078",
+    "lat": 22.334533,
+    "lng": 90.329315
+  },
+  {
+    "code": "BD10780055",
+    "level": "upazila",
+    "name_en": "Dumki",
+    "name_bn": "দুমকি",
+    "parent_code": "BD1078",
+    "lat": 22.448255,
+    "lng": 90.37305
+  },
+  {
+    "code": "BD10780052",
+    "level": "upazila",
+    "name_en": "Dashmina",
+    "name_bn": "দশমিনা",
+    "parent_code": "BD1078",
+    "lat": 22.250761,
+    "lng": 90.554286
+  },
+  {
+    "code": "BD10780066",
+    "level": "upazila",
+    "name_en": "Kalapara",
+    "name_bn": "কলাপাড়া",
+    "parent_code": "BD1078",
+    "lat": 21.933709,
+    "lng": 90.221687
+  },
+  {
+    "code": "BD10780076",
+    "level": "upazila",
+    "name_en": "Mirzaganj",
+    "name_bn": "মির্জাগঞ্জ",
+    "parent_code": "BD1078",
+    "lat": 22.355509,
+    "lng": 90.217406
+  },
+  {
+    "code": "BD10780057",
+    "level": "upazila",
+    "name_en": "Galachipa",
+    "name_bn": "গলাচিপা",
+    "parent_code": "BD1078",
+    "lat": 22.147805,
+    "lng": 90.460518
+  },
+  {
+    "code": "BD10780097",
+    "level": "upazila",
+    "name_en": "Rangabali",
+    "name_bn": "রাঙ্গাবালী",
+    "parent_code": "BD1078",
+    "lat": 21.93162,
+    "lng": 90.430461
+  },
+  {
+    "code": "BD10790080",
+    "level": "upazila",
+    "name_en": "Pirojpur Sadar",
+    "name_bn": "পিরোজপুর সদর",
+    "parent_code": "BD1079",
+    "lat": 22.609202,
+    "lng": 89.979347
+  },
+  {
+    "code": "BD10790076",
+    "level": "upazila",
+    "name_en": "Nazirpur",
+    "name_bn": "নাজিরপুর",
+    "parent_code": "BD1079",
+    "lat": 22.769937,
+    "lng": 89.974825
+  },
+  {
+    "code": "BD10790047",
+    "level": "upazila",
+    "name_en": "Kawkhali",
+    "name_bn": "কাউখালী",
+    "parent_code": "BD1079",
+    "lat": 22.606251,
+    "lng": 90.05726
+  },
+  {
+    "code": "BD10790090",
+    "level": "upazila",
+    "name_en": "Indurkani",
+    "name_bn": "ইন্দুরকানী",
+    "parent_code": "BD1079",
+    "lat": 22.46621,
+    "lng": 89.965249
+  },
+  {
+    "code": "BD10790014",
+    "level": "upazila",
+    "name_en": "Bhandaria",
+    "name_bn": "ভান্ডারিয়া",
+    "parent_code": "BD1079",
+    "lat": 22.451824,
+    "lng": 90.019748
+  },
+  {
+    "code": "BD10790058",
+    "level": "upazila",
+    "name_en": "Mathbaria",
+    "name_bn": "মঠবাড়ীয়া",
+    "parent_code": "BD1079",
+    "lat": 22.282909,
+    "lng": 89.94928
+  },
+  {
+    "code": "BD10790087",
+    "level": "upazila",
+    "name_en": "Nesarabad (Swarupkathi)",
+    "name_bn": "নেছারাবাদ",
+    "parent_code": "BD1079",
+    "lat": 22.721425,
+    "lng": 90.085644
+  },
+  {
+    "code": "BD10060051",
+    "level": "upazila",
+    "name_en": "Barishal Sadar (Kotwali)",
+    "name_bn": "বরিশাল সদর",
+    "parent_code": "BD1006",
+    "lat": 22.714811,
+    "lng": 90.4096
+  },
+  {
+    "code": "BD10060007",
+    "level": "upazila",
+    "name_en": "Bakerganj",
+    "name_bn": "বাকেরগঞ্জ",
+    "parent_code": "BD1006",
+    "lat": 22.554782,
+    "lng": 90.390075
+  },
+  {
+    "code": "BD10060003",
+    "level": "upazila",
+    "name_en": "Babuganj",
+    "name_bn": "বাবুগঞ্জ",
+    "parent_code": "BD1006",
+    "lat": 22.824616,
+    "lng": 90.312726
+  },
+  {
+    "code": "BD10060094",
+    "level": "upazila",
+    "name_en": "Ujirpur",
+    "name_bn": "উজিরপুর",
+    "parent_code": "BD1006",
+    "lat": 22.865749,
+    "lng": 90.164973
+  },
+  {
+    "code": "BD10060010",
+    "level": "upazila",
+    "name_en": "Banaripara",
+    "name_bn": "বানারীপাড়া",
+    "parent_code": "BD1006",
+    "lat": 22.811187,
+    "lng": 90.129167
+  },
+  {
+    "code": "BD10060032",
+    "level": "upazila",
+    "name_en": "Gaurnadi",
+    "name_bn": "গৌরনদী",
+    "parent_code": "BD1006",
+    "lat": 22.969815,
+    "lng": 90.242853
+  },
+  {
+    "code": "BD10060002",
+    "level": "upazila",
+    "name_en": "Agailjhara",
+    "name_bn": "আগৈলঝাড়া",
+    "parent_code": "BD1006",
+    "lat": 22.967643,
+    "lng": 90.140472
+  },
+  {
+    "code": "BD10060062",
+    "level": "upazila",
+    "name_en": "Mehendiganj",
+    "name_bn": "মেহেন্দিগঞ্জ",
+    "parent_code": "BD1006",
+    "lat": 22.815971,
+    "lng": 90.519015
+  },
+  {
+    "code": "BD10060069",
+    "level": "upazila",
+    "name_en": "Muladi",
+    "name_bn": "মুলাদী",
+    "parent_code": "BD1006",
+    "lat": 22.955149,
+    "lng": 90.376
+  },
+  {
+    "code": "BD10060036",
+    "level": "upazila",
+    "name_en": "Hijla",
+    "name_bn": "হিজলা",
+    "parent_code": "BD1006",
+    "lat": 22.962802,
+    "lng": 90.551824
+  },
+  {
+    "code": "BD10090018",
+    "level": "upazila",
+    "name_en": "Bhola Sadar",
+    "name_bn": "ভোলা সদর",
+    "parent_code": "BD1009",
+    "lat": 22.707235,
+    "lng": 90.63054
+  },
+  {
+    "code": "BD10090021",
+    "level": "upazila",
+    "name_en": "Borhanuddin",
+    "name_bn": "বোরহান উদ্দিন",
+    "parent_code": "BD1009",
+    "lat": 22.485409,
+    "lng": 90.71538
+  },
+  {
+    "code": "BD10090025",
+    "level": "upazila",
+    "name_en": "Charfasson",
+    "name_bn": "চরফ্যাশন",
+    "parent_code": "BD1009",
+    "lat": 22.044862,
+    "lng": 90.724599
+  },
+  {
+    "code": "BD10090029",
+    "level": "upazila",
+    "name_en": "Daulatkhan",
+    "name_bn": "দৌলতখান",
+    "parent_code": "BD1009",
+    "lat": 22.642087,
+    "lng": 90.745479
+  },
+  {
+    "code": "BD10090065",
+    "level": "upazila",
+    "name_en": "Monpura",
+    "name_bn": "মনপুরা",
+    "parent_code": "BD1009",
+    "lat": 22.222165,
+    "lng": 90.943081
+  },
+  {
+    "code": "BD10090091",
+    "level": "upazila",
+    "name_en": "Tazumuddin",
+    "name_bn": "তজুমদ্দিন",
+    "parent_code": "BD1009",
+    "lat": 22.452548,
+    "lng": 90.859818
+  },
+  {
+    "code": "BD10090054",
+    "level": "upazila",
+    "name_en": "Lalmohan",
+    "name_bn": "লালমোহন",
+    "parent_code": "BD1009",
+    "lat": 22.302344,
+    "lng": 90.77137
+  },
+  {
+    "code": "BD10040009",
+    "level": "upazila",
+    "name_en": "Amtali",
+    "name_bn": "আমতলী",
+    "parent_code": "BD1004",
+    "lat": 22.146503,
+    "lng": 90.270037
+  },
+  {
+    "code": "BD10040028",
+    "level": "upazila",
+    "name_en": "Barguna Sadar",
+    "name_bn": "বরগুনা সদর",
+    "parent_code": "BD1004",
+    "lat": 22.12685,
+    "lng": 90.101696
+  },
+  {
+    "code": "BD10040047",
+    "level": "upazila",
+    "name_en": "Betagi",
+    "name_bn": "বেতাগী",
+    "parent_code": "BD1004",
+    "lat": 22.348185,
+    "lng": 90.14936
+  },
+  {
+    "code": "BD10040019",
+    "level": "upazila",
+    "name_en": "Bamna",
+    "name_bn": "বামনা",
+    "parent_code": "BD1004",
+    "lat": 22.27233,
+    "lng": 90.057296
+  },
+  {
+    "code": "BD10040085",
+    "level": "upazila",
+    "name_en": "Patharghata",
+    "name_bn": "পাথরঘাটা",
+    "parent_code": "BD1004",
+    "lat": 22.08968,
+    "lng": 89.959429
+  },
+  {
+    "code": "BD10040090",
+    "level": "upazila",
+    "name_en": "Taltali",
+    "name_bn": "তালতলি",
+    "parent_code": "BD1004",
+    "lat": 21.967595,
+    "lng": 90.100588
+  },
+  {
+    "code": "BD60910008",
+    "level": "upazila",
+    "name_en": "Balaganj",
+    "name_bn": "বালাগঞ্জ",
+    "parent_code": "BD6091",
+    "lat": 24.688651,
+    "lng": 91.829921
+  },
+  {
+    "code": "BD60910017",
+    "level": "upazila",
+    "name_en": "Beanibazar",
+    "name_bn": "বিয়ানীবাজার",
+    "parent_code": "BD6091",
+    "lat": 24.849348,
+    "lng": 92.159571
+  },
+  {
+    "code": "BD60910020",
+    "level": "upazila",
+    "name_en": "Bishwanath",
+    "name_bn": "বিশ্বনাথ",
+    "parent_code": "BD6091",
+    "lat": 24.834708,
+    "lng": 91.728141
+  },
+  {
+    "code": "BD60910027",
+    "level": "upazila",
+    "name_en": "Companiganj",
+    "name_bn": "কোম্পানীগঞ্জ",
+    "parent_code": "BD6091",
+    "lat": 25.079918,
+    "lng": 91.773099
+  },
+  {
+    "code": "BD60910035",
+    "level": "upazila",
+    "name_en": "Fenchuganj",
+    "name_bn": "ফেঞ্চুগঞ্জ",
+    "parent_code": "BD6091",
+    "lat": 24.693582,
+    "lng": 91.96304
+  },
+  {
+    "code": "BD60910038",
+    "level": "upazila",
+    "name_en": "Golapganj",
+    "name_bn": "গোলাপগঞ্জ",
+    "parent_code": "BD6091",
+    "lat": 24.810475,
+    "lng": 92.018385
+  },
+  {
+    "code": "BD60910041",
+    "level": "upazila",
+    "name_en": "Gowainghat",
+    "name_bn": "গোয়াইনঘাট",
+    "parent_code": "BD6091",
+    "lat": 25.081455,
+    "lng": 91.958958
+  },
+  {
+    "code": "BD60910053",
+    "level": "upazila",
+    "name_en": "Jaintapur",
+    "name_bn": "জৈন্তাপুর",
+    "parent_code": "BD6091",
+    "lat": 25.057995,
+    "lng": 92.104514
+  },
+  {
+    "code": "BD60910059",
+    "level": "upazila",
+    "name_en": "Kanaighat",
+    "name_bn": "কানাইঘাট",
+    "parent_code": "BD6091",
+    "lat": 24.993222,
+    "lng": 92.219115
+  },
+  {
+    "code": "BD60910062",
+    "level": "upazila",
+    "name_en": "Sylhet Sadar",
+    "name_bn": "সিলেট সদর",
+    "parent_code": "BD6091",
+    "lat": 24.94434,
+    "lng": 91.845862
+  },
+  {
+    "code": "BD60910094",
+    "level": "upazila",
+    "name_en": "Zakiganj",
+    "name_bn": "জকিগঞ্জ",
+    "parent_code": "BD6091",
+    "lat": 24.925317,
+    "lng": 92.36786
+  },
+  {
+    "code": "BD60910031",
+    "level": "upazila",
+    "name_en": "Dakkhin Surma",
+    "name_bn": "দক্ষিণ সুরমা",
+    "parent_code": "BD6091",
+    "lat": 24.81712,
+    "lng": 91.877129
+  },
+  {
+    "code": "BD60910060",
+    "level": "upazila",
+    "name_en": "Osmaninagar",
+    "name_bn": "ওসমানী নগর",
+    "parent_code": "BD6091",
+    "lat": 24.703362,
+    "lng": 91.731946
+  },
+  {
+    "code": "BD60580014",
+    "level": "upazila",
+    "name_en": "Baralekha",
+    "name_bn": "বড়লেখা",
+    "parent_code": "BD6058",
+    "lat": 24.708546,
+    "lng": 92.176352
+  },
+  {
+    "code": "BD60580056",
+    "level": "upazila",
+    "name_en": "Kamalganj",
+    "name_bn": "কমলগঞ্জ",
+    "parent_code": "BD6058",
+    "lat": 24.316852,
+    "lng": 91.860152
+  },
+  {
+    "code": "BD60580065",
+    "level": "upazila",
+    "name_en": "Kulaura",
+    "name_bn": "কুলাউড়া",
+    "parent_code": "BD6058",
+    "lat": 24.489965,
+    "lng": 92.015113
+  },
+  {
+    "code": "BD60580074",
+    "level": "upazila",
+    "name_en": "Moulvibazar Sadar",
+    "name_bn": "মৌলভীবাজার সদর",
+    "parent_code": "BD6058",
+    "lat": 24.499397,
+    "lng": 91.713168
+  },
+  {
+    "code": "BD60580080",
+    "level": "upazila",
+    "name_en": "Rajnagar",
+    "name_bn": "রাজনগর",
+    "parent_code": "BD6058",
+    "lat": 24.565227,
+    "lng": 91.863523
+  },
+  {
+    "code": "BD60580083",
+    "level": "upazila",
+    "name_en": "Sreemangal",
+    "name_bn": "শ্রীমঙ্গল",
+    "parent_code": "BD6058",
+    "lat": 24.302205,
+    "lng": 91.699017
+  },
+  {
+    "code": "BD60580035",
+    "level": "upazila",
+    "name_en": "Juri",
+    "name_bn": "জুড়ী",
+    "parent_code": "BD6058",
+    "lat": 24.553922,
+    "lng": 92.145176
+  },
+  {
+    "code": "BD60360077",
+    "level": "upazila",
+    "name_en": "Nabiganj",
+    "name_bn": "নবীগঞ্জ",
+    "parent_code": "BD6036",
+    "lat": 24.570719,
+    "lng": 91.548185
+  },
+  {
+    "code": "BD60360005",
+    "level": "upazila",
+    "name_en": "Bahubal",
+    "name_bn": "বাহুবল",
+    "parent_code": "BD6036",
+    "lat": 24.361388,
+    "lng": 91.54464
+  },
+  {
+    "code": "BD60360002",
+    "level": "upazila",
+    "name_en": "Ajmiriganj",
+    "name_bn": "আজমিরীগঞ্জ",
+    "parent_code": "BD6036",
+    "lat": 24.553511,
+    "lng": 91.281394
+  },
+  {
+    "code": "BD60360011",
+    "level": "upazila",
+    "name_en": "Baniachong",
+    "name_bn": "বানিয়াচং",
+    "parent_code": "BD6036",
+    "lat": 24.49883,
+    "lng": 91.366856
+  },
+  {
+    "code": "BD60360068",
+    "level": "upazila",
+    "name_en": "Lakhai",
+    "name_bn": "লাখাই",
+    "parent_code": "BD6036",
+    "lat": 24.298515,
+    "lng": 91.260892
+  },
+  {
+    "code": "BD60360026",
+    "level": "upazila",
+    "name_en": "Chunarughat",
+    "name_bn": "চুনারুঘাট",
+    "parent_code": "BD6036",
+    "lat": 24.180004,
+    "lng": 91.515822
+  },
+  {
+    "code": "BD60360044",
+    "level": "upazila",
+    "name_en": "Habiganj Sadar",
+    "name_bn": "হবিগঞ্জ সদর",
+    "parent_code": "BD6036",
+    "lat": 24.350931,
+    "lng": 91.41578
+  },
+  {
+    "code": "BD60360071",
+    "level": "upazila",
+    "name_en": "Madhabpur",
+    "name_bn": "মাধবপুর",
+    "parent_code": "BD6036",
+    "lat": 24.120358,
+    "lng": 91.337394
+  },
+  {
+    "code": "BD60900089",
+    "level": "upazila",
+    "name_en": "Sunamganj Sadar",
+    "name_bn": "সুনামগঞ্জ সদর",
+    "parent_code": "BD6090",
+    "lat": 25.053876,
+    "lng": 91.399982
+  },
+  {
+    "code": "BD60900087",
+    "level": "upazila",
+    "name_en": "Shantiganj",
+    "name_bn": "শান্তিগঞ্জ",
+    "parent_code": "BD6090",
+    "lat": 24.91238,
+    "lng": 91.407776
+  },
+  {
+    "code": "BD60900018",
+    "level": "upazila",
+    "name_en": "Bishwambharpur",
+    "name_bn": "বিশ্বম্ভরপুর",
+    "parent_code": "BD6090",
+    "lat": 25.108884,
+    "lng": 91.315238
+  },
+  {
+    "code": "BD60900023",
+    "level": "upazila",
+    "name_en": "Chhatak",
+    "name_bn": "ছাতক",
+    "parent_code": "BD6090",
+    "lat": 24.948922,
+    "lng": 91.614542
+  },
+  {
+    "code": "BD60900047",
+    "level": "upazila",
+    "name_en": "Jagannathpur",
+    "name_bn": "জগন্নাথপুর",
+    "parent_code": "BD6090",
+    "lat": 24.750168,
+    "lng": 91.556723
+  },
+  {
+    "code": "BD60900033",
+    "level": "upazila",
+    "name_en": "Dowarabazar",
+    "name_bn": "দোয়ারাবাজার",
+    "parent_code": "BD6090",
+    "lat": 25.071647,
+    "lng": 91.561195
+  },
+  {
+    "code": "BD60900092",
+    "level": "upazila",
+    "name_en": "Tahirpur",
+    "name_bn": "তাহিরপুর",
+    "parent_code": "BD6090",
+    "lat": 25.129014,
+    "lng": 91.163696
+  },
+  {
+    "code": "BD60900032",
+    "level": "upazila",
+    "name_en": "Dharmapasha",
+    "name_bn": "ধর্মপাশা",
+    "parent_code": "BD6090",
+    "lat": 24.944252,
+    "lng": 91.0638
+  },
+  {
+    "code": "BD60900050",
+    "level": "upazila",
+    "name_en": "Jamalganj",
+    "name_bn": "জামালগঞ্জ",
+    "parent_code": "BD6090",
+    "lat": 24.955894,
+    "lng": 91.203257
+  },
+  {
+    "code": "BD60900086",
+    "level": "upazila",
+    "name_en": "Shalla",
+    "name_bn": "শাল্লা",
+    "parent_code": "BD6090",
+    "lat": 24.687471,
+    "lng": 91.258863
+  },
+  {
+    "code": "BD60900029",
+    "level": "upazila",
+    "name_en": "Derai",
+    "name_bn": "দিরাই",
+    "parent_code": "BD6090",
+    "lat": 24.787423,
+    "lng": 91.336081
+  },
+  {
+    "code": "BD30680007",
+    "level": "upazila",
+    "name_en": "Belabo",
+    "name_bn": "বেলাবো",
+    "parent_code": "BD3068",
+    "lat": 24.101457,
+    "lng": 90.848732
+  },
+  {
+    "code": "BD30680052",
+    "level": "upazila",
+    "name_en": "Manohardi",
+    "name_bn": "মনোহরদী",
+    "parent_code": "BD3068",
+    "lat": 24.1608,
+    "lng": 90.730763
+  },
+  {
+    "code": "BD30680060",
+    "level": "upazila",
+    "name_en": "Narsingdi Sadar",
+    "name_bn": "নরসিংদী সদর",
+    "parent_code": "BD3068",
+    "lat": 23.869119,
+    "lng": 90.708023
+  },
+  {
+    "code": "BD30680063",
+    "level": "upazila",
+    "name_en": "Palash",
+    "name_bn": "পলাশ",
+    "parent_code": "BD3068",
+    "lat": 23.95637,
+    "lng": 90.649908
+  },
+  {
+    "code": "BD30680064",
+    "level": "upazila",
+    "name_en": "Raipura",
+    "name_bn": "রায়পুরা",
+    "parent_code": "BD3068",
+    "lat": 23.961946,
+    "lng": 90.872091
+  },
+  {
+    "code": "BD30680076",
+    "level": "upazila",
+    "name_en": "Shibpur",
+    "name_bn": "শিবপুর",
+    "parent_code": "BD3068",
+    "lat": 24.027648,
+    "lng": 90.747013
+  },
+  {
+    "code": "BD30330034",
+    "level": "upazila",
+    "name_en": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "parent_code": "BD3033",
+    "lat": 23.964818,
+    "lng": 90.555228
+  },
+  {
+    "code": "BD30330032",
+    "level": "upazila",
+    "name_en": "Kaliakair",
+    "name_bn": "কালিয়াকৈর",
+    "parent_code": "BD3033",
+    "lat": 24.102214,
+    "lng": 90.265552
+  },
+  {
+    "code": "BD30330036",
+    "level": "upazila",
+    "name_en": "Kapasia",
+    "name_bn": "কাপাসিয়া",
+    "parent_code": "BD3033",
+    "lat": 24.147795,
+    "lng": 90.60046
+  },
+  {
+    "code": "BD30330030",
+    "level": "upazila",
+    "name_en": "Gazipur Sadar",
+    "name_bn": "গাজীপুর সদর",
+    "parent_code": "BD3033",
+    "lat": 24.084861,
+    "lng": 90.424756
+  },
+  {
+    "code": "BD30330086",
+    "level": "upazila",
+    "name_en": "Sreepur",
+    "name_bn": "শ্রীপুর",
+    "parent_code": "BD3033",
+    "lat": 24.205809,
+    "lng": 90.44363
+  },
+  {
+    "code": "BD30860069",
+    "level": "upazila",
+    "name_en": "Shariatpur Sadar",
+    "name_bn": "শরিয়তপুর সদর",
+    "parent_code": "BD3086",
+    "lat": 23.218842,
+    "lng": 90.316701
+  },
+  {
+    "code": "BD30860065",
+    "level": "upazila",
+    "name_en": "Naria",
+    "name_bn": "নড়িয়া",
+    "parent_code": "BD3086",
+    "lat": 23.305756,
+    "lng": 90.427662
+  },
+  {
+    "code": "BD30860094",
+    "level": "upazila",
+    "name_en": "Zajira",
+    "name_bn": "জাজিরা",
+    "parent_code": "BD3086",
+    "lat": 23.365584,
+    "lng": 90.323687
+  },
+  {
+    "code": "BD30860036",
+    "level": "upazila",
+    "name_en": "Gosairhat",
+    "name_bn": "গোসাইরহাট",
+    "parent_code": "BD3086",
+    "lat": 23.081678,
+    "lng": 90.456948
+  },
+  {
+    "code": "BD30860014",
+    "level": "upazila",
+    "name_en": "Bhedarganj",
+    "name_bn": "ভেদরগঞ্জ",
+    "parent_code": "BD3086",
+    "lat": 23.247739,
+    "lng": 90.513567
+  },
+  {
+    "code": "BD30860025",
+    "level": "upazila",
+    "name_en": "Damudya",
+    "name_bn": "ডামুড্যা",
+    "parent_code": "BD3086",
+    "lat": 23.1399,
+    "lng": 90.422641
+  },
+  {
+    "code": "BD30670002",
+    "level": "upazila",
+    "name_en": "Araihazar",
+    "name_bn": "আড়াইহাজার",
+    "parent_code": "BD3067",
+    "lat": 23.764323,
+    "lng": 90.669362
+  },
+  {
+    "code": "BD30670006",
+    "level": "upazila",
+    "name_en": "Bandar",
+    "name_bn": "বন্দর",
+    "parent_code": "BD3067",
+    "lat": 23.640942,
+    "lng": 90.545506
+  },
+  {
+    "code": "BD30670058",
+    "level": "upazila",
+    "name_en": "Narayanganj Sadar",
+    "name_bn": "নারায়নগঞ্জ সদর",
+    "parent_code": "BD3067",
+    "lat": 23.612703,
+    "lng": 90.469672
+  },
+  {
+    "code": "BD30670068",
+    "level": "upazila",
+    "name_en": "Rupganj",
+    "name_bn": "রূপগঞ্জ",
+    "parent_code": "BD3067",
+    "lat": 23.812425,
+    "lng": 90.540029
+  },
+  {
+    "code": "BD30670004",
+    "level": "upazila",
+    "name_en": "Sonargaon",
+    "name_bn": "সোনারগাঁ",
+    "parent_code": "BD3067",
+    "lat": 23.674654,
+    "lng": 90.594301
+  },
+  {
+    "code": "BD30930009",
+    "level": "upazila",
+    "name_en": "Basail",
+    "name_bn": "বাসাইল",
+    "parent_code": "BD3093",
+    "lat": 24.23384,
+    "lng": 90.040242
+  },
+  {
+    "code": "BD30930019",
+    "level": "upazila",
+    "name_en": "Bhuanpur",
+    "name_bn": "ভুয়াপুর",
+    "parent_code": "BD3093",
+    "lat": 24.477201,
+    "lng": 89.815889
+  },
+  {
+    "code": "BD30930023",
+    "level": "upazila",
+    "name_en": "Delduar",
+    "name_bn": "দেলদুয়ার",
+    "parent_code": "BD3093",
+    "lat": 24.147509,
+    "lng": 89.938957
+  },
+  {
+    "code": "BD30930028",
+    "level": "upazila",
+    "name_en": "Ghatail",
+    "name_bn": "ঘাটাইল",
+    "parent_code": "BD3093",
+    "lat": 24.4737,
+    "lng": 90.053046
+  },
+  {
+    "code": "BD30930038",
+    "level": "upazila",
+    "name_en": "Gopalpur",
+    "name_bn": "গোপালপুর",
+    "parent_code": "BD3093",
+    "lat": 24.572416,
+    "lng": 89.901816
+  },
+  {
+    "code": "BD30930057",
+    "level": "upazila",
+    "name_en": "Madhupur",
+    "name_bn": "মধুপুর",
+    "parent_code": "BD3093",
+    "lat": 24.650129,
+    "lng": 90.062281
+  },
+  {
+    "code": "BD30930066",
+    "level": "upazila",
+    "name_en": "Mirzapur",
+    "name_bn": "মির্জাপুর",
+    "parent_code": "BD3093",
+    "lat": 24.118059,
+    "lng": 90.107201
+  },
+  {
+    "code": "BD30930076",
+    "level": "upazila",
+    "name_en": "Nagarpur",
+    "name_bn": "নাগরপুর",
+    "parent_code": "BD3093",
+    "lat": 24.050627,
+    "lng": 89.875471
+  },
+  {
+    "code": "BD30930085",
+    "level": "upazila",
+    "name_en": "Sakhipur",
+    "name_bn": "সখিপুর",
+    "parent_code": "BD3093",
+    "lat": 24.306262,
+    "lng": 90.174861
+  },
+  {
+    "code": "BD30930095",
+    "level": "upazila",
+    "name_en": "Tangail Sadar",
+    "name_bn": "টাঙ্গাইল সদর",
+    "parent_code": "BD3093",
+    "lat": 24.259623,
+    "lng": 89.867051
+  },
+  {
+    "code": "BD30930047",
+    "level": "upazila",
+    "name_en": "Kalihati",
+    "name_bn": "কালিহাতী",
+    "parent_code": "BD3093",
+    "lat": 24.359688,
+    "lng": 89.946736
+  },
+  {
+    "code": "BD30930025",
+    "level": "upazila",
+    "name_en": "Dhanbari",
+    "name_bn": "ধনবাড়ী",
+    "parent_code": "BD3093",
+    "lat": 24.687534,
+    "lng": 89.933502
+  },
+  {
+    "code": "BD30480033",
+    "level": "upazila",
+    "name_en": "Itna",
+    "name_bn": "ইটনা",
+    "parent_code": "BD3048",
+    "lat": 24.550933,
+    "lng": 91.08405
+  },
+  {
+    "code": "BD30480045",
+    "level": "upazila",
+    "name_en": "Katiadi",
+    "name_bn": "কটিয়াদী",
+    "parent_code": "BD3048",
+    "lat": 24.295219,
+    "lng": 90.820847
+  },
+  {
+    "code": "BD30480011",
+    "level": "upazila",
+    "name_en": "Bhairab",
+    "name_bn": "ভৈরব",
+    "parent_code": "BD3048",
+    "lat": 24.102211,
+    "lng": 90.981204
+  },
+  {
+    "code": "BD30480092",
+    "level": "upazila",
+    "name_en": "Tarail",
+    "name_bn": "তাড়াইল",
+    "parent_code": "BD3048",
+    "lat": 24.550871,
+    "lng": 90.890539
+  },
+  {
+    "code": "BD30480027",
+    "level": "upazila",
+    "name_en": "Hossainpur",
+    "name_bn": "হোসেনপুর",
+    "parent_code": "BD3048",
+    "lat": 24.448328,
+    "lng": 90.663354
+  },
+  {
+    "code": "BD30480079",
+    "level": "upazila",
+    "name_en": "Pakundia",
+    "name_bn": "পাকুন্দিয়া",
+    "parent_code": "BD3048",
+    "lat": 24.321489,
+    "lng": 90.693661
+  },
+  {
+    "code": "BD30480054",
+    "level": "upazila",
+    "name_en": "Kuliarchar",
+    "name_bn": "কুলিয়ারচর",
+    "parent_code": "BD3048",
+    "lat": 24.153111,
+    "lng": 90.886613
+  },
+  {
+    "code": "BD30480049",
+    "level": "upazila",
+    "name_en": "Kishoreganj Sadar",
+    "name_bn": "কিশোরগঞ্জ সদর",
+    "parent_code": "BD3048",
+    "lat": 24.42595,
+    "lng": 90.783256
+  },
+  {
+    "code": "BD30480042",
+    "level": "upazila",
+    "name_en": "Karimganj",
+    "name_bn": "করিমগঞ্জ",
+    "parent_code": "BD3048",
+    "lat": 24.45434,
+    "lng": 90.896353
+  },
+  {
+    "code": "BD30480006",
+    "level": "upazila",
+    "name_en": "Bajitpur",
+    "name_bn": "বাজিতপুর",
+    "parent_code": "BD3048",
+    "lat": 24.226622,
+    "lng": 90.948464
+  },
+  {
+    "code": "BD30480002",
+    "level": "upazila",
+    "name_en": "Austagram",
+    "name_bn": "অষ্টগ্রাম",
+    "parent_code": "BD3048",
+    "lat": 24.323587,
+    "lng": 91.122496
+  },
+  {
+    "code": "BD30480059",
+    "level": "upazila",
+    "name_en": "Mithamain",
+    "name_bn": "মিঠামইন",
+    "parent_code": "BD3048",
+    "lat": 24.433149,
+    "lng": 91.110901
+  },
+  {
+    "code": "BD30480076",
+    "level": "upazila",
+    "name_en": "Nikli",
+    "name_bn": "নিকলী",
+    "parent_code": "BD3048",
+    "lat": 24.338281,
+    "lng": 90.960938
+  },
+  {
+    "code": "BD30560028",
+    "level": "upazila",
+    "name_en": "Harirampur",
+    "name_bn": "হরিরামপুর",
+    "parent_code": "BD3056",
+    "lat": 23.720667,
+    "lng": 89.945878
+  },
+  {
+    "code": "BD30560070",
+    "level": "upazila",
+    "name_en": "Saturia",
+    "name_bn": "সাটুরিয়া",
+    "parent_code": "BD3056",
+    "lat": 23.958479,
+    "lng": 90.001042
+  },
+  {
+    "code": "BD30560046",
+    "level": "upazila",
+    "name_en": "Manikganj Sadar",
+    "name_bn": "মানিকগঞ্জ সদর",
+    "parent_code": "BD3056",
+    "lat": 23.836655,
+    "lng": 90.029953
+  },
+  {
+    "code": "BD30560022",
+    "level": "upazila",
+    "name_en": "Ghior",
+    "name_bn": "ঘিওর",
+    "parent_code": "BD3056",
+    "lat": 23.874414,
+    "lng": 89.903882
+  },
+  {
+    "code": "BD30560078",
+    "level": "upazila",
+    "name_en": "Shibalay",
+    "name_bn": "শিবালয়",
+    "parent_code": "BD3056",
+    "lat": 23.838374,
+    "lng": 89.810829
+  },
+  {
+    "code": "BD30560010",
+    "level": "upazila",
+    "name_en": "Daulatpur",
+    "name_bn": "দৌলতপুর",
+    "parent_code": "BD3056",
+    "lat": 23.956194,
+    "lng": 89.798638
+  },
+  {
+    "code": "BD30560082",
+    "level": "upazila",
+    "name_en": "Singair",
+    "name_bn": "সিংগাইর",
+    "parent_code": "BD3056",
+    "lat": 23.783363,
+    "lng": 90.154041
+  },
+  {
+    "code": "BD30260072",
+    "level": "upazila",
+    "name_en": "Savar",
+    "name_bn": "সাভার",
+    "parent_code": "BD3026",
+    "lat": 23.879951,
+    "lng": 90.280571
+  },
+  {
+    "code": "BD30260014",
+    "level": "upazila",
+    "name_en": "Dhamrai",
+    "name_bn": "ধামরাই",
+    "parent_code": "BD3026",
+    "lat": 23.938978,
+    "lng": 90.140803
+  },
+  {
+    "code": "BD30260038",
+    "level": "upazila",
+    "name_en": "Keraniganj",
+    "name_bn": "কেরাণীগঞ্জ",
+    "parent_code": "BD3026",
+    "lat": 23.694331,
+    "lng": 90.343658
+  },
+  {
+    "code": "BD30260062",
+    "level": "upazila",
+    "name_en": "Nawabganj",
+    "name_bn": "নবাবগঞ্জ",
+    "parent_code": "BD3026",
+    "lat": 23.672426,
+    "lng": 90.160801
+  },
+  {
+    "code": "BD30260018",
+    "level": "upazila",
+    "name_en": "Dohar",
+    "name_bn": "দোহার",
+    "parent_code": "BD3026",
+    "lat": 23.60158,
+    "lng": 90.108406
+  },
+  {
+    "code": "BD30590056",
+    "level": "upazila",
+    "name_en": "Munshiganj Sadar",
+    "name_bn": "মুন্সিগঞ্জ সদর",
+    "parent_code": "BD3059",
+    "lat": 23.487467,
+    "lng": 90.526072
+  },
+  {
+    "code": "BD30590084",
+    "level": "upazila",
+    "name_en": "Sreenagar",
+    "name_bn": "শ্রীনগর",
+    "parent_code": "BD3059",
+    "lat": 23.546373,
+    "lng": 90.263582
+  },
+  {
+    "code": "BD30590074",
+    "level": "upazila",
+    "name_en": "Sirajdikhan",
+    "name_bn": "সিরাজদিখান",
+    "parent_code": "BD3059",
+    "lat": 23.597645,
+    "lng": 90.358025
+  },
+  {
+    "code": "BD30590044",
+    "level": "upazila",
+    "name_en": "Louhajang",
+    "name_bn": "লৌহজং",
+    "parent_code": "BD3059",
+    "lat": 23.46916,
+    "lng": 90.343532
+  },
+  {
+    "code": "BD30590024",
+    "level": "upazila",
+    "name_en": "Gazaria",
+    "name_bn": "গজারিয়া",
+    "parent_code": "BD3059",
+    "lat": 23.547226,
+    "lng": 90.629019
+  },
+  {
+    "code": "BD30590094",
+    "level": "upazila",
+    "name_en": "Tongibari",
+    "name_bn": "টংগীবাড়ি",
+    "parent_code": "BD3059",
+    "lat": 23.474791,
+    "lng": 90.452755
+  },
+  {
+    "code": "BD30820076",
+    "level": "upazila",
+    "name_en": "Rajbari Sadar",
+    "name_bn": "রাজবাড়ী সদর",
+    "parent_code": "BD3082",
+    "lat": 23.717184,
+    "lng": 89.656064
+  },
+  {
+    "code": "BD30820029",
+    "level": "upazila",
+    "name_en": "Goalanda",
+    "name_bn": "গোয়ালন্দ",
+    "parent_code": "BD3082",
+    "lat": 23.755756,
+    "lng": 89.765185
+  },
+  {
+    "code": "BD30820073",
+    "level": "upazila",
+    "name_en": "Pangsha",
+    "name_bn": "পাংশা",
+    "parent_code": "BD3082",
+    "lat": 23.788992,
+    "lng": 89.387776
+  },
+  {
+    "code": "BD30820007",
+    "level": "upazila",
+    "name_en": "Baliakandi",
+    "name_bn": "বালিয়াকান্দি",
+    "parent_code": "BD3082",
+    "lat": 23.650638,
+    "lng": 89.551702
+  },
+  {
+    "code": "BD30820047",
+    "level": "upazila",
+    "name_en": "Kalukhali",
+    "name_bn": "কালুখালী",
+    "parent_code": "BD3082",
+    "lat": 23.741885,
+    "lng": 89.475278
+  },
+  {
+    "code": "BD30540054",
+    "level": "upazila",
+    "name_en": "Madaripur Sadar",
+    "name_bn": "মাদারীপুর সদর",
+    "parent_code": "BD3054",
+    "lat": 23.19122,
+    "lng": 90.178397
+  },
+  {
+    "code": "BD30540087",
+    "level": "upazila",
+    "name_en": "Shibchar",
+    "name_bn": "শিবচর",
+    "parent_code": "BD3054",
+    "lat": 23.3732,
+    "lng": 90.17595
+  },
+  {
+    "code": "BD30540040",
+    "level": "upazila",
+    "name_en": "Kalkini",
+    "name_bn": "কালকিনি",
+    "parent_code": "BD3054",
+    "lat": 23.067021,
+    "lng": 90.28068
+  },
+  {
+    "code": "BD30540080",
+    "level": "upazila",
+    "name_en": "Rajoir",
+    "name_bn": "রাজৈর",
+    "parent_code": "BD3054",
+    "lat": 23.20208,
+    "lng": 90.03857
+  },
+  {
+    "code": "BD30350032",
+    "level": "upazila",
+    "name_en": "Gopalganj Sadar",
+    "name_bn": "গোপালগঞ্জ সদর",
+    "parent_code": "BD3035",
+    "lat": 23.060562,
+    "lng": 89.847674
+  },
+  {
+    "code": "BD30350043",
+    "level": "upazila",
+    "name_en": "Kashiani",
+    "name_bn": "কাশিয়ানী",
+    "parent_code": "BD3035",
+    "lat": 23.191313,
+    "lng": 89.79519
+  },
+  {
+    "code": "BD30350091",
+    "level": "upazila",
+    "name_en": "Tungipara",
+    "name_bn": "টুংগীপাড়া",
+    "parent_code": "BD3035",
+    "lat": 22.923595,
+    "lng": 89.902235
+  },
+  {
+    "code": "BD30350051",
+    "level": "upazila",
+    "name_en": "Kotalipara",
+    "name_bn": "কোটালীপাড়া",
+    "parent_code": "BD3035",
+    "lat": 23.010519,
+    "lng": 90.020199
+  },
+  {
+    "code": "BD30350058",
+    "level": "upazila",
+    "name_en": "Muksudpur",
+    "name_bn": "মুকসুদপুর",
+    "parent_code": "BD3035",
+    "lat": 23.266149,
+    "lng": 89.915757
+  },
+  {
+    "code": "BD30290047",
+    "level": "upazila",
+    "name_en": "Faridpur Sadar",
+    "name_bn": "ফরিদপুর সদর",
+    "parent_code": "BD3029",
+    "lat": 23.597431,
+    "lng": 89.812724
+  },
+  {
+    "code": "BD30290003",
+    "level": "upazila",
+    "name_en": "Alfadanga",
+    "name_bn": "আলফাডাঙ্গা",
+    "parent_code": "BD3029",
+    "lat": 23.295135,
+    "lng": 89.67033
+  },
+  {
+    "code": "BD30290018",
+    "level": "upazila",
+    "name_en": "Boalmari",
+    "name_bn": "বোয়ালমারী",
+    "parent_code": "BD3029",
+    "lat": 23.398676,
+    "lng": 89.692422
+  },
+  {
+    "code": "BD30290084",
+    "level": "upazila",
+    "name_en": "Sadarpur",
+    "name_bn": "সদরপুর",
+    "parent_code": "BD3029",
+    "lat": 23.498412,
+    "lng": 90.050925
+  },
+  {
+    "code": "BD30290062",
+    "level": "upazila",
+    "name_en": "Nagarkanda",
+    "name_bn": "নগরকান্দা",
+    "parent_code": "BD3029",
+    "lat": 23.434332,
+    "lng": 89.895622
+  },
+  {
+    "code": "BD30290010",
+    "level": "upazila",
+    "name_en": "Bhanga",
+    "name_bn": "ভাঙ্গা",
+    "parent_code": "BD3029",
+    "lat": 23.3891,
+    "lng": 90.010002
+  },
+  {
+    "code": "BD30290021",
+    "level": "upazila",
+    "name_en": "Char Bhadrasan",
+    "name_bn": "চরভদ্রাসন",
+    "parent_code": "BD3029",
+    "lat": 23.590051,
+    "lng": 89.980127
+  },
+  {
+    "code": "BD30290056",
+    "level": "upazila",
+    "name_en": "Madhukhali",
+    "name_bn": "মধুখালী",
+    "parent_code": "BD3029",
+    "lat": 23.5411,
+    "lng": 89.611128
+  },
+  {
+    "code": "BD30290090",
+    "level": "upazila",
+    "name_en": "Saltha",
+    "name_bn": "সালথা",
+    "parent_code": "BD3029",
+    "lat": 23.418045,
+    "lng": 89.800786
+  },
+  {
+    "code": "BD55770073",
+    "level": "upazila",
+    "name_en": "Panchagarh Sadar",
+    "name_bn": "পঞ্চগড় সদর",
+    "parent_code": "BD5577",
+    "lat": 26.36478,
+    "lng": 88.591095
+  },
+  {
+    "code": "BD55770034",
+    "level": "upazila",
+    "name_en": "Debiganj",
+    "name_bn": "দেবীগঞ্জ",
+    "parent_code": "BD5577",
+    "lat": 26.126952,
+    "lng": 88.717373
+  },
+  {
+    "code": "BD55770025",
+    "level": "upazila",
+    "name_en": "Boda",
+    "name_bn": "বোদা",
+    "parent_code": "BD5577",
+    "lat": 26.235026,
+    "lng": 88.618819
+  },
+  {
+    "code": "BD55770004",
+    "level": "upazila",
+    "name_en": "Atowari",
+    "name_bn": "আটোয়ারী",
+    "parent_code": "BD5577",
+    "lat": 26.250817,
+    "lng": 88.424599
+  },
+  {
+    "code": "BD55770090",
+    "level": "upazila",
+    "name_en": "Tentulia",
+    "name_bn": "তেতুলিয়া",
+    "parent_code": "BD5577",
+    "lat": 26.512511,
+    "lng": 88.430577
+  },
+  {
+    "code": "BD55270069",
+    "level": "upazila",
+    "name_en": "Nababganj",
+    "name_bn": "নবাবগঞ্জ",
+    "parent_code": "BD5527",
+    "lat": 25.42089,
+    "lng": 89.090557
+  },
+  {
+    "code": "BD55270012",
+    "level": "upazila",
+    "name_en": "Birganj",
+    "name_bn": "বীরগঞ্জ",
+    "parent_code": "BD5527",
+    "lat": 25.929422,
+    "lng": 88.625782
+  },
+  {
+    "code": "BD55270043",
+    "level": "upazila",
+    "name_en": "Ghoraghat",
+    "name_bn": "ঘোড়াঘাট",
+    "parent_code": "BD5527",
+    "lat": 25.287333,
+    "lng": 89.214751
+  },
+  {
+    "code": "BD55270010",
+    "level": "upazila",
+    "name_en": "Birampur",
+    "name_bn": "বিরামপুর",
+    "parent_code": "BD5527",
+    "lat": 25.379938,
+    "lng": 88.963402
+  },
+  {
+    "code": "BD55270077",
+    "level": "upazila",
+    "name_en": "Parbatipur",
+    "name_bn": "পার্বতীপুর",
+    "parent_code": "BD5527",
+    "lat": 25.619768,
+    "lng": 88.922969
+  },
+  {
+    "code": "BD55270021",
+    "level": "upazila",
+    "name_en": "Bochaganj",
+    "name_bn": "বোচাগঞ্জ",
+    "parent_code": "BD5527",
+    "lat": 25.786215,
+    "lng": 88.453324
+  },
+  {
+    "code": "BD55270056",
+    "level": "upazila",
+    "name_en": "Kaharole",
+    "name_bn": "কাহারোল",
+    "parent_code": "BD5527",
+    "lat": 25.802457,
+    "lng": 88.5985
+  },
+  {
+    "code": "BD55270038",
+    "level": "upazila",
+    "name_en": "Fulbari",
+    "name_bn": "ফুলবাড়ী",
+    "parent_code": "BD5527",
+    "lat": 25.471379,
+    "lng": 88.900737
+  },
+  {
+    "code": "BD55270064",
+    "level": "upazila",
+    "name_en": "Dinajpur Sadar",
+    "name_bn": "দিনাজপুর সদর",
+    "parent_code": "BD5527",
+    "lat": 25.608209,
+    "lng": 88.675718
+  },
+  {
+    "code": "BD55270047",
+    "level": "upazila",
+    "name_en": "Hakimpur",
+    "name_bn": "হাকিমপুর",
+    "parent_code": "BD5527",
+    "lat": 25.292767,
+    "lng": 89.061204
+  },
+  {
+    "code": "BD55270060",
+    "level": "upazila",
+    "name_en": "Khansama",
+    "name_bn": "খানসামা",
+    "parent_code": "BD5527",
+    "lat": 25.871701,
+    "lng": 88.7646
+  },
+  {
+    "code": "BD55270017",
+    "level": "upazila",
+    "name_en": "Birol",
+    "name_bn": "বিরল",
+    "parent_code": "BD5527",
+    "lat": 25.646891,
+    "lng": 88.547226
+  },
+  {
+    "code": "BD55270030",
+    "level": "upazila",
+    "name_en": "Chirirbandar",
+    "name_bn": "চিরিরবন্দর",
+    "parent_code": "BD5527",
+    "lat": 25.666732,
+    "lng": 88.783257
+  },
+  {
+    "code": "BD55520055",
+    "level": "upazila",
+    "name_en": "Lalmonirhat Sadar",
+    "name_bn": "লালমনিরহাট সদর",
+    "parent_code": "BD5552",
+    "lat": 25.878702,
+    "lng": 89.453362
+  },
+  {
+    "code": "BD55520039",
+    "level": "upazila",
+    "name_en": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "parent_code": "BD5552",
+    "lat": 25.985613,
+    "lng": 89.241706
+  },
+  {
+    "code": "BD55520033",
+    "level": "upazila",
+    "name_en": "Hatibandha",
+    "name_bn": "হাতীবান্ধা",
+    "parent_code": "BD5552",
+    "lat": 26.120267,
+    "lng": 89.143628
+  },
+  {
+    "code": "BD55520070",
+    "level": "upazila",
+    "name_en": "Patgram",
+    "name_bn": "পাটগ্রাম",
+    "parent_code": "BD5552",
+    "lat": 26.343425,
+    "lng": 89.01952
+  },
+  {
+    "code": "BD55520002",
+    "level": "upazila",
+    "name_en": "Aditmari",
+    "name_bn": "আদিতমারী",
+    "parent_code": "BD5552",
+    "lat": 25.942959,
+    "lng": 89.368193
+  },
+  {
+    "code": "BD55730085",
+    "level": "upazila",
+    "name_en": "Saidpur",
+    "name_bn": "সৈয়দপুর",
+    "parent_code": "BD5573",
+    "lat": 25.803671,
+    "lng": 88.920505
+  },
+  {
+    "code": "BD55730015",
+    "level": "upazila",
+    "name_en": "Domar",
+    "name_bn": "ডোমার",
+    "parent_code": "BD5573",
+    "lat": 26.159586,
+    "lng": 88.825431
+  },
+  {
+    "code": "BD55730012",
+    "level": "upazila",
+    "name_en": "Dimla",
+    "name_bn": "ডিমলা",
+    "parent_code": "BD5573",
+    "lat": 26.17311,
+    "lng": 88.973856
+  },
+  {
+    "code": "BD55730036",
+    "level": "upazila",
+    "name_en": "Jaldhaka",
+    "name_bn": "জলঢাকা",
+    "parent_code": "BD5573",
+    "lat": 26.031192,
+    "lng": 88.993622
+  },
+  {
+    "code": "BD55730045",
+    "level": "upazila",
+    "name_en": "Kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "parent_code": "BD5573",
+    "lat": 25.897999,
+    "lng": 89.033141
+  },
+  {
+    "code": "BD55730064",
+    "level": "upazila",
+    "name_en": "Nilphamari Sadar",
+    "name_bn": "নীলফামারী সদর",
+    "parent_code": "BD5573",
+    "lat": 25.942046,
+    "lng": 88.854741
+  },
+  {
+    "code": "BD55320082",
+    "level": "upazila",
+    "name_en": "Sadullapur",
+    "name_bn": "সাদুল্লাপুর",
+    "parent_code": "BD5532",
+    "lat": 25.394855,
+    "lng": 89.42569
+  },
+  {
+    "code": "BD55320024",
+    "level": "upazila",
+    "name_en": "Gaibandha Sadar",
+    "name_bn": "গাইবান্ধা সদর",
+    "parent_code": "BD5532",
+    "lat": 25.350016,
+    "lng": 89.565615
+  },
+  {
+    "code": "BD55320067",
+    "level": "upazila",
+    "name_en": "Palashbari",
+    "name_bn": "পলাশবাড়ী",
+    "parent_code": "BD5532",
+    "lat": 25.265065,
+    "lng": 89.391751
+  },
+  {
+    "code": "BD55320088",
+    "level": "upazila",
+    "name_en": "Saghata",
+    "name_bn": "সাঘাটা",
+    "parent_code": "BD5532",
+    "lat": 25.125192,
+    "lng": 89.563451
+  },
+  {
+    "code": "BD55320030",
+    "level": "upazila",
+    "name_en": "Gobindaganj",
+    "name_bn": "গোবিন্দগঞ্জ",
+    "parent_code": "BD5532",
+    "lat": 25.157732,
+    "lng": 89.369727
+  },
+  {
+    "code": "BD55320091",
+    "level": "upazila",
+    "name_en": "Sundarganj",
+    "name_bn": "সুন্দরগঞ্জ",
+    "parent_code": "BD5532",
+    "lat": 25.510163,
+    "lng": 89.561826
+  },
+  {
+    "code": "BD55320021",
+    "level": "upazila",
+    "name_en": "Fulchhari",
+    "name_bn": "ফুলছড়ি",
+    "parent_code": "BD5532",
+    "lat": 25.253785,
+    "lng": 89.653259
+  },
+  {
+    "code": "BD55940094",
+    "level": "upazila",
+    "name_en": "Thakurgaon Sadar",
+    "name_bn": "ঠাকুরগাঁও সদর",
+    "parent_code": "BD5594",
+    "lat": 26.071732,
+    "lng": 88.463754
+  },
+  {
+    "code": "BD55940082",
+    "level": "upazila",
+    "name_en": "Pirganj",
+    "name_bn": "পীরগঞ্জ",
+    "parent_code": "BD5594",
+    "lat": 25.842453,
+    "lng": 88.367902
+  },
+  {
+    "code": "BD55940086",
+    "level": "upazila",
+    "name_en": "Ranishankail",
+    "name_bn": "রাণীশংকৈল",
+    "parent_code": "BD5594",
+    "lat": 25.940768,
+    "lng": 88.245873
+  },
+  {
+    "code": "BD55940051",
+    "level": "upazila",
+    "name_en": "Haripur",
+    "name_bn": "হরিপুর",
+    "parent_code": "BD5594",
+    "lat": 25.878819,
+    "lng": 88.154522
+  },
+  {
+    "code": "BD55940008",
+    "level": "upazila",
+    "name_en": "Baliadangi",
+    "name_bn": "বালিয়াডাঙ্গী",
+    "parent_code": "BD5594",
+    "lat": 26.108197,
+    "lng": 88.263477
+  },
+  {
+    "code": "BD55850049",
+    "level": "upazila",
+    "name_en": "Rangpur Sadar",
+    "name_bn": "রংপুর সদর",
+    "parent_code": "BD5585",
+    "lat": 25.75122,
+    "lng": 89.150608
+  },
+  {
+    "code": "BD55850027",
+    "level": "upazila",
+    "name_en": "Gangachara",
+    "name_bn": "গংগাচড়া",
+    "parent_code": "BD5585",
+    "lat": 25.880151,
+    "lng": 89.20096
+  },
+  {
+    "code": "BD55850092",
+    "level": "upazila",
+    "name_en": "Taraganj",
+    "name_bn": "তারাগঞ্জ",
+    "parent_code": "BD5585",
+    "lat": 25.783366,
+    "lng": 89.033312
+  },
+  {
+    "code": "BD55850003",
+    "level": "upazila",
+    "name_en": "Badarganj",
+    "name_bn": "বদরগঞ্জ",
+    "parent_code": "BD5585",
+    "lat": 25.667769,
+    "lng": 89.054924
+  },
+  {
+    "code": "BD55850058",
+    "level": "upazila",
+    "name_en": "Mithapukur",
+    "name_bn": "মিঠাপুকুর",
+    "parent_code": "BD5585",
+    "lat": 25.57212,
+    "lng": 89.260919
+  },
+  {
+    "code": "BD55850076",
+    "level": "upazila",
+    "name_en": "Pirganj",
+    "name_bn": "পীরগঞ্জ",
+    "parent_code": "BD5585",
+    "lat": 25.425799,
+    "lng": 89.274702
+  },
+  {
+    "code": "BD55850042",
+    "level": "upazila",
+    "name_en": "Kaunia",
+    "name_bn": "কাউনিয়া",
+    "parent_code": "BD5585",
+    "lat": 25.766381,
+    "lng": 89.393716
+  },
+  {
+    "code": "BD55850073",
+    "level": "upazila",
+    "name_en": "Pirgachha",
+    "name_bn": "পীরগাছা",
+    "parent_code": "BD5585",
+    "lat": 25.665022,
+    "lng": 89.422271
+  },
+  {
+    "code": "BD55490052",
+    "level": "upazila",
+    "name_en": "Kurigram Sadar",
+    "name_bn": "কুড়িগ্রাম সদর",
+    "parent_code": "BD5549",
+    "lat": 25.827258,
+    "lng": 89.691464
+  },
+  {
+    "code": "BD55490061",
+    "level": "upazila",
+    "name_en": "Nageshwari",
+    "name_bn": "নাগেশ্বরী",
+    "parent_code": "BD5549",
+    "lat": 25.959922,
+    "lng": 89.739544
+  },
+  {
+    "code": "BD55490006",
+    "level": "upazila",
+    "name_en": "Bhurungamari",
+    "name_bn": "ভুরুঙ্গামারী",
+    "parent_code": "BD5549",
+    "lat": 26.115526,
+    "lng": 89.693409
+  },
+  {
+    "code": "BD55490018",
+    "level": "upazila",
+    "name_en": "Phulbari",
+    "name_bn": "ফুলবাড়ী",
+    "parent_code": "BD5549",
+    "lat": 25.94769,
+    "lng": 89.571724
+  },
+  {
+    "code": "BD55490077",
+    "level": "upazila",
+    "name_en": "Rajarhat",
+    "name_bn": "রাজারহাট",
+    "parent_code": "BD5549",
+    "lat": 25.787414,
+    "lng": 89.541597
+  },
+  {
+    "code": "BD55490094",
+    "level": "upazila",
+    "name_en": "Ulipur",
+    "name_bn": "উলিপুর",
+    "parent_code": "BD5549",
+    "lat": 25.689708,
+    "lng": 89.668734
+  },
+  {
+    "code": "BD55490009",
+    "level": "upazila",
+    "name_en": "Chilmari",
+    "name_bn": "চিলমারী",
+    "parent_code": "BD5549",
+    "lat": 25.563938,
+    "lng": 89.71821
+  },
+  {
+    "code": "BD55490079",
+    "level": "upazila",
+    "name_en": "Roumari",
+    "name_bn": "রৌমারী",
+    "parent_code": "BD5549",
+    "lat": 25.593067,
+    "lng": 89.828081
+  },
+  {
+    "code": "BD55490008",
+    "level": "upazila",
+    "name_en": "Rajibpur",
+    "name_bn": "চর রাজিবপুর",
+    "parent_code": "BD5549",
+    "lat": 25.444292,
+    "lng": 89.764208
+  },
+  {
+    "code": "BD45890088",
+    "level": "upazila",
+    "name_en": "Sherpur Sadar",
+    "name_bn": "শেরপুর সদর",
+    "parent_code": "BD4589",
+    "lat": 24.99084,
+    "lng": 90.021635
+  },
+  {
+    "code": "BD45890070",
+    "level": "upazila",
+    "name_en": "Nalitabari",
+    "name_bn": "নালিতাবাড়ী",
+    "parent_code": "BD4589",
+    "lat": 25.117299,
+    "lng": 90.1844
+  },
+  {
+    "code": "BD45890090",
+    "level": "upazila",
+    "name_en": "Sreebardi",
+    "name_bn": "শ্রীবরদী",
+    "parent_code": "BD4589",
+    "lat": 25.164849,
+    "lng": 89.957134
+  },
+  {
+    "code": "BD45890067",
+    "level": "upazila",
+    "name_en": "Nakla",
+    "name_bn": "নকলা",
+    "parent_code": "BD4589",
+    "lat": 24.957981,
+    "lng": 90.184785
+  },
+  {
+    "code": "BD45890037",
+    "level": "upazila",
+    "name_en": "Jhenaigati",
+    "name_bn": "ঝিনাইগাতী",
+    "parent_code": "BD4589",
+    "lat": 25.182411,
+    "lng": 90.054143
+  },
+  {
+    "code": "BD45610020",
+    "level": "upazila",
+    "name_en": "Fulbaria",
+    "name_bn": "ফুলবাড়ীয়া",
+    "parent_code": "BD4561",
+    "lat": 24.586845,
+    "lng": 90.256158
+  },
+  {
+    "code": "BD45610094",
+    "level": "upazila",
+    "name_en": "Trishal",
+    "name_bn": "ত্রিশাল",
+    "parent_code": "BD4561",
+    "lat": 24.563704,
+    "lng": 90.410441
+  },
+  {
+    "code": "BD45610013",
+    "level": "upazila",
+    "name_en": "Bhaluka",
+    "name_bn": "ভালুকা",
+    "parent_code": "BD4561",
+    "lat": 24.381617,
+    "lng": 90.353902
+  },
+  {
+    "code": "BD45610065",
+    "level": "upazila",
+    "name_en": "Muktagachha",
+    "name_bn": "মুক্তাগাছা",
+    "parent_code": "BD4561",
+    "lat": 24.744266,
+    "lng": 90.205544
+  },
+  {
+    "code": "BD45610052",
+    "level": "upazila",
+    "name_en": "Mymensingh Sadar",
+    "name_bn": "ময়মনসিংহ সদর",
+    "parent_code": "BD4561",
+    "lat": 24.846137,
+    "lng": 90.264154
+  },
+  {
+    "code": "BD45610016",
+    "level": "upazila",
+    "name_en": "Dhobaura",
+    "name_bn": "ধোবাউড়া",
+    "parent_code": "BD4561",
+    "lat": 25.101224,
+    "lng": 90.52558
+  },
+  {
+    "code": "BD45610081",
+    "level": "upazila",
+    "name_en": "Fulpur",
+    "name_bn": "ফুলপুর",
+    "parent_code": "BD4561",
+    "lat": 24.952939,
+    "lng": 90.352944
+  },
+  {
+    "code": "BD45610024",
+    "level": "upazila",
+    "name_en": "Haluaghat",
+    "name_bn": "হালুয়াঘাট",
+    "parent_code": "BD4561",
+    "lat": 25.084136,
+    "lng": 90.352083
+  },
+  {
+    "code": "BD45610023",
+    "level": "upazila",
+    "name_en": "Gouripur",
+    "name_bn": "গৌরীপুর",
+    "parent_code": "BD4561",
+    "lat": 24.756539,
+    "lng": 90.586149
+  },
+  {
+    "code": "BD45610022",
+    "level": "upazila",
+    "name_en": "Gafargaon",
+    "name_bn": "গফরগাঁও",
+    "parent_code": "BD4561",
+    "lat": 24.393656,
+    "lng": 90.549927
+  },
+  {
+    "code": "BD45610031",
+    "level": "upazila",
+    "name_en": "Ishwarganj",
+    "name_bn": "ঈশ্বরগঞ্জ",
+    "parent_code": "BD4561",
+    "lat": 24.644754,
+    "lng": 90.599509
+  },
+  {
+    "code": "BD45610072",
+    "level": "upazila",
+    "name_en": "Nandail",
+    "name_bn": "নান্দাইল",
+    "parent_code": "BD4561",
+    "lat": 24.549474,
+    "lng": 90.676778
+  },
+  {
+    "code": "BD45610088",
+    "level": "upazila",
+    "name_en": "Tarakanda",
+    "name_bn": "তারাকান্দা",
+    "parent_code": "BD4561",
+    "lat": 24.864131,
+    "lng": 90.463397
+  },
+  {
+    "code": "BD45390036",
+    "level": "upazila",
+    "name_en": "Jamalpur Sadar",
+    "name_bn": "জামালপুর সদর",
+    "parent_code": "BD4539",
+    "lat": 24.842759,
+    "lng": 90.015241
+  },
+  {
+    "code": "BD45390061",
+    "level": "upazila",
+    "name_en": "Melandaha",
+    "name_bn": "মেলান্দহ",
+    "parent_code": "BD4539",
+    "lat": 24.955993,
+    "lng": 89.827987
+  },
+  {
+    "code": "BD45390029",
+    "level": "upazila",
+    "name_en": "Islampur",
+    "name_bn": "ইসলামপুর",
+    "parent_code": "BD4539",
+    "lat": 25.075644,
+    "lng": 89.763064
+  },
+  {
+    "code": "BD45390015",
+    "level": "upazila",
+    "name_en": "Dewanganj",
+    "name_bn": "দেওয়ানগঞ্জ",
+    "parent_code": "BD4539",
+    "lat": 25.267971,
+    "lng": 89.766309
+  },
+  {
+    "code": "BD45390085",
+    "level": "upazila",
+    "name_en": "Sarishabari",
+    "name_bn": "সরিষাবাড়ী",
+    "parent_code": "BD4539",
+    "lat": 24.721554,
+    "lng": 89.830614
+  },
+  {
+    "code": "BD45390058",
+    "level": "upazila",
+    "name_en": "Madarganj",
+    "name_bn": "মাদারগঞ্জ",
+    "parent_code": "BD4539",
+    "lat": 24.885109,
+    "lng": 89.741789
+  },
+  {
+    "code": "BD45390007",
+    "level": "upazila",
+    "name_en": "Bakshiganj",
+    "name_bn": "বকশীগঞ্জ",
+    "parent_code": "BD4539",
+    "lat": 25.214432,
+    "lng": 89.852166
+  },
+  {
+    "code": "BD45720009",
+    "level": "upazila",
+    "name_en": "Barhatta",
+    "name_bn": "বারহাট্টা",
+    "parent_code": "BD4572",
+    "lat": 24.922341,
+    "lng": 90.885064
+  },
+  {
+    "code": "BD45720018",
+    "level": "upazila",
+    "name_en": "Durgapur",
+    "name_bn": "দুর্গাপুর",
+    "parent_code": "BD4572",
+    "lat": 25.08907,
+    "lng": 90.683343
+  },
+  {
+    "code": "BD45720047",
+    "level": "upazila",
+    "name_en": "Kendua",
+    "name_bn": "কেন্দুয়া",
+    "parent_code": "BD4572",
+    "lat": 24.678043,
+    "lng": 90.802169
+  },
+  {
+    "code": "BD45720004",
+    "level": "upazila",
+    "name_en": "Atpara",
+    "name_bn": "আটপাড়া",
+    "parent_code": "BD4572",
+    "lat": 24.793959,
+    "lng": 90.877069
+  },
+  {
+    "code": "BD45720056",
+    "level": "upazila",
+    "name_en": "Madan",
+    "name_bn": "মদন",
+    "parent_code": "BD4572",
+    "lat": 24.678291,
+    "lng": 90.966987
+  },
+  {
+    "code": "BD45720038",
+    "level": "upazila",
+    "name_en": "Khaliajuri",
+    "name_bn": "খালিয়াজুরী",
+    "parent_code": "BD4572",
+    "lat": 24.704978,
+    "lng": 91.121817
+  },
+  {
+    "code": "BD45720040",
+    "level": "upazila",
+    "name_en": "Kalmakanda",
+    "name_bn": "কলমাকান্দা",
+    "parent_code": "BD4572",
+    "lat": 25.07759,
+    "lng": 90.857612
+  },
+  {
+    "code": "BD45720063",
+    "level": "upazila",
+    "name_en": "Mohanganj",
+    "name_bn": "মোহনগঞ্জ",
+    "parent_code": "BD4572",
+    "lat": 24.827911,
+    "lng": 91.023361
+  },
+  {
+    "code": "BD45720083",
+    "level": "upazila",
+    "name_en": "Purbadhala",
+    "name_bn": "পূর্বধলা",
+    "parent_code": "BD4572",
+    "lat": 24.93402,
+    "lng": 90.602942
+  },
+  {
+    "code": "BD45720074",
+    "level": "upazila",
+    "name_en": "Netrakona Sadar",
+    "name_bn": "নেত্রকোণা সদর",
+    "parent_code": "BD4572",
+    "lat": 24.887187,
+    "lng": 90.738112
+  },
+  {
+    "code": "BD20220032",
+    "level": "upazila",
+    "name_en": "Eidgaon",
+    "name_bn": "ঈদগাঁও",
+    "parent_code": "BD2022",
+    "lat": 21.555821,
+    "lng": 92.059158
+  },
+  {
+    "code": "BD60900063",
+    "level": "upazila",
+    "name_en": "Madhyanagar",
+    "name_bn": "মধ্যনগর",
+    "parent_code": "BD6090",
+    "lat": 25.090202,
+    "lng": 91.013266
+  },
+  {
+    "code": "BD30540018",
+    "level": "upazila",
+    "name_en": "Dasar",
+    "name_bn": "ডাসার",
+    "parent_code": "BD3054",
+    "lat": 23.092038,
+    "lng": 90.160684
+  },
+  {
+    "code": "BD60360087",
+    "level": "upazila",
+    "name_en": "Shayestaganj",
+    "name_bn": "শায়েস্তাগঞ্জ",
+    "parent_code": "BD6036",
+    "lat": 24.274977,
+    "lng": 91.406819
+  }
+]
