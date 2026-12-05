@@ -8,6 +8,14 @@ export interface MockUser {
     full_name?: string;
     avatar_url?: string;
   };
+  app_metadata?: {
+    provider?: string;
+    [key: string]: any;
+  };
+  identities?: Array<{
+    provider?: string;
+    [key: string]: any;
+  }>;
 }
 
 interface MockQueryResult {
@@ -16,7 +24,13 @@ interface MockQueryResult {
   count: number | null;
 }
 
-interface MockQueryBuilder extends PromiseLike<MockQueryResult> {
+interface MockListResult {
+  data: any[];
+  error: Error | null;
+  count: number | null;
+}
+
+interface MockQueryBuilder extends PromiseLike<MockListResult> {
   select: (...args: unknown[]) => MockQueryBuilder;
   insert: (...args: unknown[]) => MockQueryBuilder;
   update: (...args: unknown[]) => MockQueryBuilder;
@@ -32,16 +46,23 @@ interface MockQueryBuilder extends PromiseLike<MockQueryResult> {
   lte: (...args: unknown[]) => MockQueryBuilder;
   order: (...args: unknown[]) => MockQueryBuilder;
   limit: (...args: unknown[]) => MockQueryBuilder;
+  range: (...args: unknown[]) => MockQueryBuilder;
+  not: (...args: unknown[]) => MockQueryBuilder;
+  gt: (...args: unknown[]) => MockQueryBuilder;
+  lt: (...args: unknown[]) => MockQueryBuilder;
+  filter: (...args: unknown[]) => MockQueryBuilder;
   single: () => Promise<MockQueryResult>;
   maybeSingle: () => Promise<MockQueryResult>;
 }
 
 function makeQueryBuilder(): MockQueryBuilder {
-  const emptyResult: MockQueryResult = { data: null, error: null, count: 0 };
-  const resolved = Promise.resolve(emptyResult);
+  const emptyListResult: MockListResult = { data: [], error: null, count: 0 };
+  const resolvedList = Promise.resolve(emptyListResult);
+  const emptySingleResult: MockQueryResult = { data: null, error: null, count: 0 };
+  const resolvedSingle = Promise.resolve(emptySingleResult);
 
   const chain: MockQueryBuilder = {
-    then: (onfulfilled, onrejected) => resolved.then(onfulfilled, onrejected),
+    then: (onfulfilled, onrejected) => resolvedList.then(onfulfilled, onrejected),
     select: () => chain,
     insert: () => chain,
     update: () => chain,
@@ -57,8 +78,13 @@ function makeQueryBuilder(): MockQueryBuilder {
     lte: () => chain,
     order: () => chain,
     limit: () => chain,
-    single: () => resolved,
-    maybeSingle: () => resolved,
+    range: () => chain,
+    not: () => chain,
+    gt: () => chain,
+    lt: () => chain,
+    filter: () => chain,
+    single: () => resolvedSingle,
+    maybeSingle: () => resolvedSingle,
   };
 
   return chain;
@@ -115,12 +141,15 @@ export function createClient() {
       async updateUser(..._args: unknown[]): Promise<{ data: { user: MockUser }; error: Error | null }> {
         return { data: { user: demoUser }, error: null };
       },
-      async signOut(): Promise<{ error: Error | null }> {
+      async signOut(..._args: unknown[]): Promise<{ error: Error | null }> {
         return { error: null };
       },
     },
     from(..._args: unknown[]): MockQueryBuilder {
       return makeQueryBuilder();
+    },
+    async rpc(..._args: unknown[]): Promise<MockQueryResult> {
+      return { data: null, error: null, count: 0 };
     },
     storage: {
       from(..._args: unknown[]) {
@@ -131,12 +160,18 @@ export function createClient() {
           async createSignedUrl(path: string, ..._rest: unknown[]) {
             return { data: { signedUrl: `#preview-${path}` }, error: null as Error | null };
           },
+          async remove(..._rest: unknown[]) {
+            return { data: [], error: null as Error | null };
+          },
+          getPublicUrl(path: string) {
+            return { data: { publicUrl: `#public-${path}` } };
+          },
         };
       },
     },
     channel(..._args: unknown[]) {
       const ch = {
-        on: (..._onArgs: unknown[]) => ch,
+        on: (_event: string, _filter: unknown, _cb?: (payload: any) => void) => ch,
         subscribe: () => ch,
       };
       return ch;
