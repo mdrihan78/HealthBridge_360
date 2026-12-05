@@ -1,0 +1,35 @@
+{
+  "patient": {
+    "home": "Home",
+    "check": "Checkup",
+    "record": "Health Book",
+    "doctors": "Doctors",
+    "more": "More"
+  },
+  "clinic": {
+    "portal": "Send Report",
+    "history": "Sent Reports",
+    "more": "More"
+  },
+  "doctor": {
+    "queue": "Queue",
+    "patients": "Patients",
+    "profile": "Profile",
+    "more": "More"
+  },
+  "admin": {
+    "overview": "Overview",
+    "doctors": "Doctors",
+    "questionTree": "Question tree",
+    "outbreaks": "Outbreaks",
+    "more": "More"
+  },
+  "shared": {
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "logout": "Sign out",
+    "hotspots": "Hotspots",
+    "back": "Back"
+  }
+}

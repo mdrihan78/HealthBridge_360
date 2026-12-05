@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "badge": "Doctor-Verified Healthcare",
+    "title": "Simple healthcare, verified by real doctors",
+    "subtitle": "Check symptoms in minutes, keep your medical records safe, and get care from licensed doctors — easily and securely.",
+    "ctaPrimary": "Check Symptoms Free",
+    "ctaSecondary": "Sign in to Account",
+    "mockupQuestion": "Are you experiencing a persistent fever?",
+    "mockupSubtitle": "Symptom Check",
+    "mockupYes": "Yes, high fever",
+    "mockupNo": "No fever",
+    "mockupNotSure": "Not sure",
+    "trust1": "100% Doctor Verified",
+    "trust2": "Private & Secure",
+    "trust3": "Zero Self-Medication"
+  },
+  "features": {
+    "badge": "Healthcare for All",
+    "title": "Simple and reliable health solutions",
+    "patientCard": {
+      "title": "For Patients",
+      "desc": "Quick symptom checks, lifetime health records, and direct digital prescriptions."
+    },
+    "doctorCard": {
+      "title": "For Doctors",
+      "desc": "Prioritized queue, lifetime patient history overview, and fast digital prescribing."
+    },
+    "communityCard": {
+      "title": "Community Alerts",
+      "desc": "Live district-level outbreak map for dengue and seasonal health trends."
+    }
+  },
+  "howItWorks": {
+    "badge": "3 Simple Steps",
+    "title": "How does it work?",
+    "step1Title": "1. Share Symptoms",
+    "step1Desc": "Answer a few simple questions in Bangla or English.",
+    "step2Title": "2. Doctor Review",
+    "step2Desc": "A licensed doctor reviews your symptoms and past history.",
+    "step3Title": "3. Get Care & Advice",
+    "step3Desc": "Receive verified digital prescriptions and follow-up guidance."
+  },
+  "trust": {
+    "badge": "Trust & Safety",
+    "title": "Our Clinical Safety Promise",
+    "subtitle": "Patient safety and privacy always come first.",
+    "item1Title": "Zero Automated Diagnoses",
+    "item1Desc": "Patients never see raw disease names. Final decisions and prescriptions are strictly made by licensed human doctors.",
+    "item2Title": "Total Privacy & Control",
+    "item2Desc": "Your medical records belong solely to you. Doctors can only view them when you grant explicit consent.",
+    "item3Title": "Emergency Red Flags",
+    "item3Desc": "Critical symptoms immediately trigger urgent guidance to proceed to the nearest hospital and dial 999."
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "q1": "Does HealthBridge 360 diagnose illnesses automatically?",
+    "a1": "No. Patients never receive automated diagnosis labels. Only licensed physicians review your case and prescribe formal care.",
+    "q2": "Are my health records kept private?",
+    "a2": "Yes, absolutely. Your records are encrypted and only accessible to doctors you explicitly grant permission to.",
+    "q3": "How does the symptom check work?",
+    "a3": "Answer a few easy questions in Bangla or English so your consulting doctor can understand your symptoms before you connect.",
+    "q4": "What should I do during an emergency?",
+    "a4": "In an acute medical emergency, do not wait online. Proceed immediately to the nearest hospital emergency room or dial 999."
+  },
+  "outbreakTeaser": {
+    "badge": "Alerts",
+    "title": "Track Local Outbreaks in Real Time",
+    "desc": "Explore district-level disease trends like Dengue across Bangladesh.",
+    "cta": "Explore Hotspot Map"
+  },
+  "footer": {
+    "rights": "© 2026 HealthBridge 360. All rights reserved.",
+    "disclaimer": "Decision support only. Not a diagnosis or replacement for medical care."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Notifications & Alerts",
+  "description": "Clinical consult updates, post-visit follow-up reminders, and community disease alerts.",
+  "markAllRead": "Mark All as Read",
+  "markingAllRead": "Marking...",
+  "filterAll": "All Updates",
+  "filterUnread": "Unread Only",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "earlier": "Earlier",
+  "emptyTitle": "You're All Caught Up",
+  "emptyDescription": "No unread updates right now. We'll alert you whenever your doctor responds or a health notice is issued.",
+  "unread": "Unread",
+  "loadMore": "Load More Notifications",
+  "viewDetails": "View Details",
+  "realtimeConnected": "Live updates active",
+  "types": {
+    "newCase": "New Clinical Case",
+    "doctorApproved": "Doctor Consultation Confirmed",
+    "doctorRejected": "Doctor Update",
+    "followUpDue": "Health Follow-up Check-in Due",
+    "followUpAnswered": "Follow-up Response Recorded",
+    "areaAlert": "Community Outbreak Advisory",
+    "visitSummaryReady": "Prescription & Visit Summary Ready",
+    "prescriptionReady": "Prescription Updated",
+    "documentProcessed": "Medical Document Analyzed",
+    "general": "HealthBridge Notification"
+  }
+}
