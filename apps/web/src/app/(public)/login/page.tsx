@@ -25,6 +25,8 @@ type LoginFormValues = z.infer<typeof loginSchema>;
 function setMockUserCookie(role: "patient" | "doctor" | "clinic" | "admin") {
   if (typeof document !== "undefined") {
     document.cookie = `MOCK_USER_ROLE=${role}; path=/; max-age=86400; SameSite=Lax`;
+    // Ensure demo doctor enters as approved instead of stale pending/rejected cookie
+    document.cookie = "MOCK_DOCTOR_STATUS=; path=/; max-age=0; SameSite=Lax";
   }
 }
 
@@ -115,9 +117,9 @@ export default function LoginPage() {
   const handleMockLogin = (role: "patient" | "doctor" | "clinic" | "admin") => {
     setMockUserCookie(role);
     toast.success(`Logged in as Demo ${role.toUpperCase()}`);
-    const target = redirectTo || `/${role}`;
-    router.push(target);
-    router.refresh();
+    const rolePrefix = `/${role}`;
+    const target = redirectTo && redirectTo.startsWith(rolePrefix) ? redirectTo : rolePrefix;
+    window.location.assign(target);
   };
 
   return (
