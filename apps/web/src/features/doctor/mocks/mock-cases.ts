@@ -1,0 +1,341 @@
+import type { CaseItem } from "../types";
+
+export const MOCK_CASES: CaseItem[] = [
+  // 0. DEMO PATIENT CASE (matches logged-in Demo Patient mock-user-001 for seamless E2E Hackathon demo)
+  {
+    id: "case-anika-001",
+    patient_id: "mock-user-001",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_fever"], text: "Fever and cough" },
+      { node_id: "q_fever_sev", value: 7 },
+    ],
+    symptoms: ["high_fever", "cough", "fatigue", "headache"],
+    absent_symptoms: ["lower_right_abdominal_pain", "yellowish_skin"],
+    not_sure_symptoms: [],
+    symptom_context: {
+      high_fever: { severity: 7, duration_hours: 48 },
+      cough: { severity: 6, duration_hours: 48 },
+    },
+    urgency: "yellow",
+    red_flags: [
+      {
+        id: "rf_asthma_fever",
+        level: "yellow",
+        message: {
+          en: "Patient has Bronchial Asthma baseline — respiratory symptoms with fever require prompt clinical review.",
+          bn: "রোগীর পূর্বের হাঁপানি (অ্যাজমা) আছে — জ্বর ও কাশির জন্য দ্রুত চিকিৎসকের মূল্যায়ন প্রয়োজন।",
+        },
+        reason: {
+          en: "Known asthmatic patient presenting with 48h persistent fever and worsening cough.",
+          bn: "পূর্বের হাঁপানি রোগীর ৪৮ ঘণ্টার জ্বর ও কাশি শ্বাসনালীর প্রদাহ বাড়াতে পারে।",
+        },
+      },
+    ],
+    likelihoods: [],
+    area_code: "BD30260020",
+    status: "new",
+    completed_at: null,
+    created_at: new Date(Date.now() - 12 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 12 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "mock-user-001",
+      full_name: "Anika Rahman",
+      first_name: "Anika",
+      birth_date: "1995-04-12",
+      age: 31,
+      sex: "female",
+      blood_group: "B+",
+      area_name_en: "Dhanmondi, Dhaka",
+      area_name_bn: "ধানমন্ডি, ঢাকা",
+    },
+  },
+
+  // 1. RED CASE: Acute Appendicitis
+  {
+    id: "case-red-001",
+    patient_id: "pat-001",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_belly"], text: "Belly pain" },
+      { node_id: "q_belly_where", option_ids: ["o_rlq"], text: "Lower right abdomen" },
+      { node_id: "q_belly_sev", value: 9 },
+      { node_id: "q_dur", option_ids: ["o_8h"] },
+      { node_id: "q_fever_yn", option_ids: ["o_y"] },
+    ],
+    symptoms: ["lower_right_abdominal_pain", "high_fever", "vomiting", "nausea"],
+    absent_symptoms: ["cough", "runny_nose", "bloody_stool"],
+    not_sure_symptoms: ["itching"],
+    symptom_context: {
+      lower_right_abdominal_pain: { severity: 9, duration_hours: 8 },
+      high_fever: { severity: 8, duration_hours: 8 },
+      vomiting: { severity: 6 },
+    },
+    urgency: "red",
+    red_flags: [
+      {
+        id: "rf_acute_appendicitis",
+        level: "red",
+        message: {
+          en: "Possible acute appendicitis. Severe localized lower right abdominal pain with high fever requires immediate emergency hospital evaluation.",
+          bn: "তীব্র অ্যাপেন্ডিসাইটিসের আশঙ্কা। তলপেটের ডানপাশের তীব্র ব্যথার সাথে জ্বর থাকলে অবিলম্বে জরুরি বিভাগে মূল্যায়ন প্রয়োজন।",
+        },
+        reason: {
+          en: "Severe localized right lower quadrant pain (severity 9/10, acute 8h) combined with fever strongly suggests acute appendiceal inflammation with risk of perforation.",
+          bn: "তলপেটের ডানপাশে তীব্র ব্যথার (তীব্রতা ৯/১০) সাথে জ্বর অ্যাপেন্ডিক্স ফেটে যাওয়ার মতো জীবনঘাতী জটিলতার উচ্চ ঝুঁকি নির্দেশ করে।",
+        },
+      },
+    ],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "new",
+    completed_at: null,
+    // created 18 minutes ago
+    created_at: new Date(Date.now() - 18 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 18 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-001",
+      full_name: "Tanvir Hasan",
+      first_name: "Tanvir",
+      birth_date: "1998-04-12",
+      age: 28,
+      sex: "male",
+      blood_group: "B+",
+      area_name_en: "Dhanmondi, Dhaka",
+      area_name_bn: "ধানমন্ডি, ঢাকা",
+    },
+  },
+
+  // 2. YELLOW CASE 1: Dengue with Warning Signs
+  {
+    id: "case-yel-002",
+    patient_id: "pat-002",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_fever"], text: "Fever" },
+      { node_id: "q_fever_sev", value: 8 },
+      { node_id: "q_eye_pain", option_ids: ["o_retro_orbital"] },
+    ],
+    symptoms: ["high_fever", "pain_behind_the_eyes", "muscle_pain", "joint_pain", "skin_rash"],
+    absent_symptoms: ["cough", "breathlessness"],
+    not_sure_symptoms: [],
+    symptom_context: {
+      high_fever: { severity: 8, duration_hours: 72 },
+      pain_behind_the_eyes: { severity: 7, duration_hours: 48 },
+      muscle_pain: { severity: 7 },
+    },
+    urgency: "yellow",
+    red_flags: [
+      {
+        id: "rf_dengue_warning",
+        level: "yellow",
+        message: {
+          en: "Dengue clinical warning signs present. Persistent high fever > 3 days with thrombocytopenia risk requires close hemodynamic observation.",
+          bn: "ডেঙ্গু জ্বরের সতর্কতামূলক লক্ষণ বিদ্যমান। ৩ দিনের বেশি তীব্র জ্বরের সাথে প্লাটিলেট কমে যাওয়ার ঝুঁকি রয়েছে।",
+        },
+        reason: {
+          en: "High fever accompanied by severe retro-orbital pain and myalgia indicates probable dengue infection entering critical plasma leakage phase.",
+          bn: "তীব্র জ্বরের সাথে চোখের পেছনে ব্যথা ও প্রচণ্ড গায়ে ব্যথা ডেঙ্গু জ্বরের লক্ষণ এবং এটি জটিল পর্যায়ে পৌঁছাতে পারে।",
+        },
+      },
+    ],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "new",
+    completed_at: null,
+    // created 45 minutes ago
+    created_at: new Date(Date.now() - 45 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 45 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-002",
+      full_name: "Nusrat Jahan",
+      first_name: "Nusrat",
+      birth_date: "2004-09-18",
+      age: 22,
+      sex: "female",
+      blood_group: "O+",
+      area_name_en: "Dhanmondi, Dhaka",
+      area_name_bn: "ধানমন্ডি, ঢাকা",
+    },
+  },
+
+  // 3. YELLOW CASE 2: Jaundice & Acute Hepatitis
+  {
+    id: "case-yel-003",
+    patient_id: "pat-003",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_jaundice"], text: "Yellow eyes and skin" },
+      { node_id: "q_urine", option_ids: ["o_dark_urine"] },
+    ],
+    symptoms: ["yellowish_skin", "dark_urine", "abdominal_pain", "loss_of_appetite", "nausea", "fatigue"],
+    absent_symptoms: ["chest_pain", "cough"],
+    not_sure_symptoms: ["fever"],
+    symptom_context: {
+      yellowish_skin: { severity: 7, duration_hours: 240 },
+      dark_urine: { severity: 8, duration_hours: 240 },
+      abdominal_pain: { severity: 5, duration_hours: 120 },
+    },
+    urgency: "yellow",
+    red_flags: [
+      {
+        id: "rf_acute_jaundice",
+        level: "yellow",
+        message: {
+          en: "Acute progressive jaundice with hepatic enzymes derangement requires hepatic ultrasound and viral serology.",
+          bn: "তীব্র জন্ডিস এবং লিভার এনজাইম বৃদ্ধির কারণে হেপাটিক পরীক্ষা ও সতর্কতা জরুরি।",
+        },
+        reason: {
+          en: "Progressive scleral icterus accompanied by dark urine, anorexia, and tender hepatomegaly requires clinical workup to rule out acute fulminant progression.",
+          bn: "চোখ ও ত্বকের হলুদ ভাব বৃদ্ধির সাথে গাঢ় প্রস্রাব এবং ক্ষুধামন্দা তীব্র হেপাটাইটিস নির্দেশ করে।",
+        },
+      },
+    ],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "in_review",
+    completed_at: null,
+    // created 80 minutes ago
+    created_at: new Date(Date.now() - 80 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 30 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-003",
+      full_name: "Abul Kashem",
+      first_name: "Abul",
+      birth_date: "1970-01-10",
+      age: 56,
+      sex: "male",
+      blood_group: "A+",
+      area_name_en: "Mirpur, Dhaka",
+      area_name_bn: "মিরপুর, ঢাকা",
+    },
+  },
+
+  // 4. GREEN CASE 1: Common Cold
+  {
+    id: "case-grn-004",
+    patient_id: "pat-004",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_cold"], text: "Cold and runny nose" },
+      { node_id: "q_cough", option_ids: ["o_dry_cough"] },
+    ],
+    symptoms: ["runny_nose", "sneezing", "cough", "mild_fever", "headache"],
+    absent_symptoms: ["breathlessness", "chest_pain", "high_fever"],
+    not_sure_symptoms: [],
+    symptom_context: {
+      runny_nose: { severity: 5, duration_hours: 48 },
+      sneezing: { severity: 6, duration_hours: 48 },
+      mild_fever: { severity: 4, duration_hours: 24 },
+    },
+    urgency: "green",
+    red_flags: [],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "new",
+    completed_at: null,
+    // created 120 minutes ago
+    created_at: new Date(Date.now() - 120 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 120 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-004",
+      full_name: "Sumona Akter",
+      first_name: "Sumona",
+      birth_date: "1995-07-25",
+      age: 31,
+      sex: "female",
+      blood_group: "A-",
+      area_name_en: "Uttara, Dhaka",
+      area_name_bn: "উত্তরা, ঢাকা",
+    },
+  },
+
+  // 5. GREEN CASE 2: Fungal Infection
+  {
+    id: "case-grn-005",
+    patient_id: "pat-005",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_skin"], text: "Skin rash and itching" },
+    ],
+    symptoms: ["skin_rash", "itching", "fatigue"],
+    absent_symptoms: ["high_fever", "vomiting", "joint_pain"],
+    not_sure_symptoms: [],
+    symptom_context: {
+      itching: { severity: 6, duration_hours: 336 },
+      skin_rash: { severity: 5, duration_hours: 336 },
+    },
+    urgency: "green",
+    red_flags: [],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "new",
+    completed_at: null,
+    // created 180 minutes ago
+    created_at: new Date(Date.now() - 180 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 180 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-005",
+      full_name: "Faruk Ahmed",
+      first_name: "Faruk",
+      birth_date: "1984-12-05",
+      age: 42,
+      sex: "male",
+      blood_group: "B+",
+      area_name_en: "Tejgaon, Dhaka",
+      area_name_bn: "তেজগাঁও, ঢাকা",
+    },
+  },
+
+  // 6. GREEN CASE 3: Allergic Rhinitis
+  {
+    id: "case-grn-006",
+    patient_id: "pat-006",
+    doctor_id: "doc-001",
+    tree_version_id: "tree-v1",
+    answers: [
+      { node_id: "q_main", option_ids: ["o_sneezing"], text: "Continuous sneezing" },
+    ],
+    symptoms: ["sneezing", "runny_nose", "itching", "fatigue"],
+    absent_symptoms: ["high_fever", "chest_pain", "breathlessness"],
+    not_sure_symptoms: [],
+    symptom_context: {
+      sneezing: { severity: 7, duration_hours: 72 },
+      runny_nose: { severity: 6, duration_hours: 72 },
+      itching: { severity: 5, duration_hours: 72 },
+    },
+    urgency: "green",
+    red_flags: [],
+    likelihoods: [],
+    area_code: "BD1004",
+    status: "new",
+    completed_at: null,
+    // created 240 minutes ago
+    created_at: new Date(Date.now() - 240 * 60 * 1000).toISOString(),
+    updated_at: new Date(Date.now() - 240 * 60 * 1000).toISOString(),
+    brief_status: "ready",
+    patient: {
+      id: "pat-006",
+      full_name: "Mehedi Hasan",
+      first_name: "Mehedi",
+      birth_date: "2007-03-14",
+      age: 19,
+      sex: "male",
+      blood_group: "O-",
+      area_name_en: "Mohammadpur, Dhaka",
+      area_name_bn: "মোহাম্মদপুর, ঢাকা",
+    },
+  },
+];

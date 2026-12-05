@@ -1,0 +1,62 @@
+import type { DoctorProfile } from "../types";
+
+export const MOCK_APPROVED_DOCTOR: DoctorProfile = {
+  user_id: "doc-001",
+  full_name: "Dr. Rafiqul Islam",
+  bmdc_number: "A-48291",
+  specialty: "internal_medicine",
+  gender: "male",
+  hospital: "Dhaka Medical College Hospital",
+  chamber_address: "Green Life Hospital, Green Road, Dhanmondi, Dhaka",
+  bio: "Consultant Physician with 12+ years experience in internal medicine, infectious diseases and critical emergency triage.",
+  area_code: "BD1004", // Dhaka Upazila
+  nid_photo_path: "doc-001/nid-verified-card.jpg",
+  status: "approved",
+  reviewed_by: "admin-system",
+  reviewed_at: "2026-10-01T10:00:00Z",
+  avatar_url: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=256&h=256&fit=crop&crop=face",
+  availability_note: "Available 5:00 PM – 9:00 PM (Sat–Thu)",
+  created_at: "2026-09-15T08:00:00Z",
+  updated_at: "2026-10-01T10:00:00Z",
+};
+
+export const MOCK_PENDING_DOCTOR: DoctorProfile = {
+  user_id: "doc-pending-002",
+  full_name: "Dr. Farzana Yasmin",
+  bmdc_number: "A-61920",
+  specialty: "pediatrics",
+  gender: "female",
+  hospital: "Sir Salimullah Medical College Hospital",
+  chamber_address: "Popular Diagnostic Center, Shantinagar, Dhaka",
+  bio: "Pediatric specialist dedicated to child nutrition and infectious disease management.",
+  area_code: "BD1004",
+  nid_photo_path: "doc-pending-002/nid-pending.jpg",
+  status: "pending",
+  reviewed_by: null,
+  reviewed_at: null,
+  avatar_url: null,
+  availability_note: "Available 4:00 PM – 8:00 PM",
+  created_at: "2026-11-12T14:30:00Z",
+  updated_at: "2026-11-12T14:30:00Z",
+};
+
+export const MOCK_REJECTED_DOCTOR: DoctorProfile = {
+  user_id: "doc-rejected-003",
+  full_name: "Dr. Kamrul Ahsan",
+  bmdc_number: "A-99999",
+  specialty: "general_physician",
+  gender: "male",
+  hospital: "Community Clinic",
+  chamber_address: "Mirpur 10, Dhaka",
+  bio: "General practitioner.",
+  area_code: "BD1004",
+  nid_photo_path: "doc-rejected-003/nid-unclear.jpg",
+  status: "rejected",
+  rejection_reason: "BMDC registration document photo was blurred and registration number does not match current BMDC registry database. Please upload a clear photo of your official BMDC registration certificate and National ID card.",
+  reviewed_by: "admin-system",
+  reviewed_at: "2026-11-13T09:15:00Z",
+  avatar_url: null,
+  availability_note: null,
+  created_at: "2026-11-10T11:00:00Z",
+  updated_at: "2026-11-13T09:15:00Z",
+};
