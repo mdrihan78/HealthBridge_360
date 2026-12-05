@@ -1,0 +1,239 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-brand-50: #E8F7F6;
+  --color-brand-100: #C6EBE8;
+  --color-brand-200: #9ADAD5;
+  --color-brand-300: #5CC2BC;
+  --color-brand-400: #2FA8A3;
+  --color-brand-500: #158E8C;
+  --color-brand-600: #0E7378;
+  --color-brand-700: #0C5C62;
+  --color-brand-800: #0B484E;
+  --color-brand-900: #0A3A40;
+
+  --color-ink-50: #F4F8FA;
+  --color-ink-100: #E8EFF2;
+  --color-ink-200: #D3DFE5;
+  --color-ink-300: #A9BCC7;
+  --color-ink-500: #5B7A8C;
+  --color-ink-600: #365A6E;
+  --color-ink-700: #1D4357;
+  --color-ink-800: #12303F;
+  --color-ink-900: #0B1F2A;
+
+  --color-sun-400: #F5B544;
+  --color-sun-500: #E8A200;
+
+  --color-triage-green: #1E9E5A;
+  --color-triage-yellow: #E8A200;
+  --color-triage-red: #D93636;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-sans), var(--font-bengali), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+:root {
+  --background: #F6FAFA;
+  --foreground: #0B1F2A;
+
+  --card: #FFFFFF;
+  --card-foreground: #0B1F2A;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #0B1F2A;
+
+  --primary: #0E7378;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #E8F7F6;
+  --secondary-foreground: #0B1F2A;
+
+  --muted: #E8EFF2;
+  --muted-foreground: #5B7A8C;
+
+  --accent: #C6EBE8;
+  --accent-foreground: #0A3A40;
+
+  --destructive: #D93636;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #DDE7EA;
+  --input: #DDE7EA;
+  --ring: #0E7378;
+
+  --radius: 0.75rem;
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #0B1F2A;
+  --sidebar-primary: #0E7378;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E8F7F6;
+  --sidebar-accent-foreground: #0E7378;
+  --sidebar-border: #DDE7EA;
+  --sidebar-ring: #0E7378;
+
+  --chart-1: #0E7378;
+  --chart-2: #E8A200;
+  --chart-3: #1E9E5A;
+  --chart-4: #365A6E;
+  --chart-5: #D93636;
+}
+
+.dark {
+  --background: #08171D;
+  --foreground: #F4F8FA;
+
+  --card: #0F252D;
+  --card-foreground: #F4F8FA;
+
+  --popover: #0F252D;
+  --popover-foreground: #F4F8FA;
+
+  --primary: #2FA8A3;
+  --primary-foreground: #08171D;
+
+  --secondary: #12303F;
+  --secondary-foreground: #F4F8FA;
+
+  --muted: #12303F;
+  --muted-foreground: #A9BCC7;
+
+  --accent: #1D4357;
+  --accent-foreground: #F4F8FA;
+
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #1D3A45;
+  --input: #1D3A45;
+  --ring: #2FA8A3;
+
+  --sidebar: #0F252D;
+  --sidebar-foreground: #F4F8FA;
+  --sidebar-primary: #2FA8A3;
+  --sidebar-primary-foreground: #08171D;
+  --sidebar-accent: #12303F;
+  --sidebar-accent-foreground: #2FA8A3;
+  --sidebar-border: #1D3A45;
+  --sidebar-ring: #2FA8A3;
+
+  --chart-1: #2FA8A3;
+  --chart-2: #F5B544;
+  --chart-3: #1E9E5A;
+  --chart-4: #5B7A8C;
+  --chart-5: #EF4444;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    min-height: 100vh;
+    overflow-x: hidden;
+    max-width: 100vw;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Safe area utilities for modern mobile web apps */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0rem);
+}
+.pl-safe {
+  padding-left: env(safe-area-inset-left, 0rem);
+}
+.pr-safe {
+  padding-right: env(safe-area-inset-right, 0rem);
+}
+
+/* Native-app smooth View Transitions where supported */
+@supports (view-transition-name: root) {
+  ::view-transition-old(root) {
+    animation: 120ms cubic-bezier(0.4, 0, 1, 1) both fade-out;
+  }
+  ::view-transition-new(root) {
+    animation: 180ms cubic-bezier(0, 0, 0.2, 1) both fade-in;
+  }
+}
+
+/* Bengali font rendering: ensure proper line-height so diacritics/matras do not clip */
+[lang="bn"] h1,
+[lang="bn"] h2,
+[lang="bn"] h3,
+[lang="bn"] p,
+[lang="bn"] span,
+[lang="bn"] button,
+.font-bengali {
+  line-height: 1.5;
+}
+
+/* Accessibility: respect user's reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

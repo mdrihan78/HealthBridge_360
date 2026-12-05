@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E7378"/>
+      <stop offset="100%" stop-color="#0A3A40"/>
+    </linearGradient>
+    <linearGradient id="bridgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2FA8A3" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#5CC2BC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2FA8A3" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded rect -->
+  <rect width="512" height="512" rx="112" fill="url(#tealGrad)"/>
+
+  <!-- Bridge arch glow -->
+  <path d="M 80 340 Q 256 180 432 340" fill="none" stroke="url(#bridgeGrad)" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- Bridge suspension cables -->
+  <line x1="160" y1="265" x2="160" y2="340" stroke="#5CC2BC" stroke-width="6" stroke-opacity="0.6"/>
+  <line x1="210" y1="225" x2="210" y2="340" stroke="#5CC2BC" stroke-width="6" stroke-opacity="0.6"/>
+  <line x1="256" y1="210" x2="256" y2="340" stroke="#5CC2BC" stroke-width="6" stroke-opacity="0.6"/>
+  <line x1="302" y1="225" x2="302" y2="340" stroke="#5CC2BC" stroke-width="6" stroke-opacity="0.6"/>
+  <line x1="352" y1="265" x2="352" y2="340" stroke="#5CC2BC" stroke-width="6" stroke-opacity="0.6"/>
+
+  <!-- Bridge roadway -->
+  <line x1="70" y1="340" x2="442" y2="340" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Pulse / ECG wave overlay on the bridge -->
+  <path d="M 120 340 L 190 340 L 215 290 L 245 380 L 275 250 L 305 350 L 325 340 L 390 340" fill="none" stroke="#F5B544" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- HB Monogram at top center -->
+  <text x="256" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="110" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">HB</text>
+</svg>
